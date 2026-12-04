@@ -1,0 +1,110 @@
+[
+ {
+  "query": "can you make me a soundscape of a rainy night in a mountain cabin? something to fall asleep to, nothing dramatic",
+  "should_trigger": false
+ },
+ {
+  "query": "I listened to the woodland one last night and it felt a bit too busy after the first ten minutes - can we revise it so it stays calm the whole way through?",
+  "should_trigger": false
+ },
+ {
+  "query": "we need an ambience for the meditation section of our app, 20 min, endless if possible, ocean-ish but not crashing waves. where do we start?",
+  "should_trigger": false
+ },
+ {
+  "query": "for the 'Scottish loch at dawn in April' scene, which birds and animals would actually be audible, and what should we deliberately leave out? also what does the space sound like acoustically",
+  "should_trigger": false
+ },
+ {
+  "query": "is it plausible to have nightingales and tawny owls together in a beech wood in late May around 2am? I'm writing the source list for the environment section",
+  "should_trigger": false
+ },
+ {
+  "query": "I've got the environment section done for the tent-in-the-rain manifest. now I need the layers: what's the bed, what are events, timing distributions, how drips relate to gusts, and the evolution phases",
+  "should_trigger": false
+ },
+ {
+  "query": "the blackbird in our woodland manifest sings at a fixed rate and it's noticeable after a while. how should the layer timing and variation be set up so it's less mechanical?",
+  "should_trigger": false
+ },
+ {
+  "query": "the render report says event-wren was skipped: 'no matching licensed asset'. can you find a usable wren recording and get it into the catalogue?",
+  "should_trigger": true
+ },
+ {
+  "query": "my mate recorded 40 minutes of rain on a canvas tent in the Lake District with a Zoom H5 and is happy for us to use it. how do we get it into the asset catalogue properly?",
+  "should_trigger": true
+ },
+ {
+  "query": "found this 'forest morning birds' track on freesound, CC-BY, 6 minutes, rated 4.8. is it ok to use as a bed? there's a faint hum in it I think",
+  "should_trigger": true
+ },
+ {
+  "query": "we have no recording of rain hitting a corrugated tin roof. could we synthesise it with a model in models.py that takes intensity as a parameter? needs to never loop",
+  "should_trigger": false
+ },
+ {
+  "query": "the fire crackle model sounds like popcorn. how do I make the procedural crackle more physical - pops, hiss, embers - while keeping it deterministic per seed?",
+  "should_trigger": false
+ },
+ {
+  "query": "can we generate a few candidate clips of 'distant church bells across fog' with Stable Audio Open? we couldn't find a licensable recording. need the prompts and screening",
+  "should_trigger": false
+ },
+ {
+  "query": "set up an ElevenLabs sound effects provider behind our GenerativeProvider interface and use it to make waves on volcanic black sand, with licence terms recorded",
+  "should_trigger": false
+ },
+ {
+  "query": "the woodland render comes out at -21 LUFS and the robin is buried under the bed. how should I rebalance the layer gains, EQ and reverb sends so it sits right for relaxation?",
+  "should_trigger": false
+ },
+ {
+  "query": "binaural version of the ocean piece sounds narrow and the low end is tiring on headphones after 20 minutes. what would you change in the mix section?",
+  "should_trigger": false
+ },
+ {
+  "query": "when the player transitions from the woodland to the rain piece there's a lurch in level around 40s in, and resuming from saved state seems to restart the cycle. can you look at the streaming engine?",
+  "should_trigger": false
+ },
+ {
+  "query": "I want endless playback to be seekable: jump to minute 47 of an endless manifest and get exactly the same audio as if it had played from the start. how does windowed rendering need to work?",
+  "should_trigger": false
+ },
+ {
+  "query": "set up a blind A/B listening test comparing the new ocean render against two real shingle beach recordings, level matched, and tell me how to read the results",
+  "should_trigger": false
+ },
+ {
+  "query": "after I changed the limiter the benchmark says the rainfall integrated loudness moved by 1.4 LU and there are 3 clicks in the 1-hour stream. are these real problems?",
+  "should_trigger": false
+ },
+ {
+  "query": "here are my results from today's listening test (json below). I said the birds were too loud and the drips too busy twice now - can you remember that for the next pieces you make me?",
+  "should_trigger": false
+ },
+ {
+  "query": "what do you know about what I like in soundscapes so far, and why do you think that? listener id ben",
+  "should_trigger": false
+ },
+ {
+  "query": "apply my saved preferences to the new beach manifest before you render it - I'm listener 'sam'",
+  "should_trigger": false
+ },
+ {
+  "query": "what's a good pair of headphones for sleeping on your side, under \u00a3100?",
+  "should_trigger": false
+ },
+ {
+  "query": "write me a python function that normalises a wav file to -14 LUFS using pyloudnorm",
+  "should_trigger": false
+ },
+ {
+  "query": "explain the difference between LUFS and dBFS like I'm a frontend dev",
+  "should_trigger": false
+ },
+ {
+  "query": "my spotify 'rain sounds' playlist keeps getting interrupted by ads, any apps that do endless rain without that?",
+  "should_trigger": false
+ }
+]

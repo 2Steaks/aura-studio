@@ -1,0 +1,48 @@
+{
+  "test": "ab-103",
+  "listener": "sam",
+  "answers": {
+    "real-seam": {
+      "choice": "clip1",
+      "ratings": {
+        "clip1": {
+          "fidelity": 5,
+          "listening_comfort": 5
+        },
+        "clip2": {
+          "fidelity": 5,
+          "listening_comfort": 5
+        }
+      },
+      "comment": "honestly couldn't tell, both lovely"
+    },
+    "real-breezy": {
+      "choice": "unsure",
+      "ratings": {
+        "clip1": {
+          "fidelity": 5,
+          "listening_comfort": 5
+        },
+        "clip2": {
+          "fidelity": 5,
+          "listening_comfort": 5
+        }
+      },
+      "comment": ""
+    },
+    "rev5-vs-rev3": {
+      "choice": "clip1",
+      "ratings": {
+        "clip1": {
+          "listening_comfort": 5,
+          "fidelity": 5
+        },
+        "clip2": {
+          "listening_comfort": 3,
+          "fidelity": 4
+        }
+      },
+      "comment": "clip 1 is so much calmer, the waves feel further off now"
+    }
+  }
+}

@@ -1,0 +1,1868 @@
+{
+  "$schema": "../schemas/audio-asset.schema.json",
+  "catalogue_version": "0.1.0",
+  "assets": [
+    {
+      "id": "fs-725323",
+      "path": "field-recording/fs-725323.ogg",
+      "sha256": "316ae5d160478b1fe5b87f45c8b37cdc4e42d877102f70cf306435fa9dc92321",
+      "origin": "field-recording",
+      "description": "Robin song, close and good",
+      "tags": [
+        "birdsong",
+        "erithacus-rubecula",
+        "freesound",
+        "freesound-preview",
+        "robin"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "Sacha.Julien (Freesound)",
+        "source_url": "https://freesound.org/s/725323/"
+      },
+      "technical": {
+        "duration_s": 238.055,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.21,
+        "noise_floor_dbfs": -53.1,
+        "integrated_lufs": -12.6
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 2.85,
+          "end_s": 4.35
+        },
+        {
+          "start_s": 4.55,
+          "end_s": 8.55
+        },
+        {
+          "start_s": 13.95,
+          "end_s": 15.2
+        },
+        {
+          "start_s": 15.5,
+          "end_s": 18.65
+        },
+        {
+          "start_s": 21.4,
+          "end_s": 22.1
+        },
+        {
+          "start_s": 24.85,
+          "end_s": 28.8
+        },
+        {
+          "start_s": 35.25,
+          "end_s": 39.6
+        },
+        {
+          "start_s": 46.6,
+          "end_s": 49.7
+        },
+        {
+          "start_s": 56.2,
+          "end_s": 60.7
+        },
+        {
+          "start_s": 68.1,
+          "end_s": 73.15
+        },
+        {
+          "start_s": 82.0,
+          "end_s": 86.75
+        },
+        {
+          "start_s": 94.65,
+          "end_s": 95.3
+        },
+        {
+          "start_s": 98.85,
+          "end_s": 101.75
+        },
+        {
+          "start_s": 111.5,
+          "end_s": 114.6
+        },
+        {
+          "start_s": 122.1,
+          "end_s": 125.45
+        },
+        {
+          "start_s": 131.5,
+          "end_s": 135.2
+        },
+        {
+          "start_s": 140.5,
+          "end_s": 143.45
+        },
+        {
+          "start_s": 148.85,
+          "end_s": 152.6
+        },
+        {
+          "start_s": 159.75,
+          "end_s": 164.05
+        },
+        {
+          "start_s": 168.85,
+          "end_s": 173.15
+        },
+        {
+          "start_s": 179.85,
+          "end_s": 184.95
+        },
+        {
+          "start_s": 190.05,
+          "end_s": 193.0
+        },
+        {
+          "start_s": 194.45,
+          "end_s": 195.3
+        },
+        {
+          "start_s": 197.45,
+          "end_s": 201.4
+        },
+        {
+          "start_s": 203.7,
+          "end_s": 204.55
+        },
+        {
+          "start_s": 204.9,
+          "end_s": 206.85
+        },
+        {
+          "start_s": 207.45,
+          "end_s": 210.0
+        },
+        {
+          "start_s": 210.2,
+          "end_s": 211.45
+        },
+        {
+          "start_s": 212.05,
+          "end_s": 214.35
+        },
+        {
+          "start_s": 215.3,
+          "end_s": 217.9
+        },
+        {
+          "start_s": 218.25,
+          "end_s": 221.25
+        },
+        {
+          "start_s": 221.65,
+          "end_s": 224.0
+        },
+        {
+          "start_s": 224.15,
+          "end_s": 225.75
+        },
+        {
+          "start_s": 226.55,
+          "end_s": 229.5
+        },
+        {
+          "start_s": 229.85,
+          "end_s": 231.2
+        },
+        {
+          "start_s": 232.75,
+          "end_s": 234.1
+        },
+        {
+          "start_s": 234.85,
+          "end_s": 236.05
+        }
+      ]
+    },
+    {
+      "id": "fs-319512",
+      "path": "field-recording/fs-319512.ogg",
+      "sha256": "f9c8ce7a079933e623d72e963ef204696586284558217a65247fa4fbe7ff9bae",
+      "origin": "field-recording",
+      "description": "pigeon.wav",
+      "tags": [
+        "columba-palumbus",
+        "coo",
+        "freesound",
+        "freesound-preview",
+        "woodpigeon"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "squashy555 (Freesound)",
+        "source_url": "https://freesound.org/s/319512/"
+      },
+      "technical": {
+        "duration_s": 12.756,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -4.23,
+        "noise_floor_dbfs": -58.9,
+        "integrated_lufs": -15.9
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 0.5,
+          "end_s": 12.15
+        }
+      ]
+    },
+    {
+      "id": "fs-613924",
+      "path": "field-recording/fs-613924.ogg",
+      "sha256": "e074e8de10ee6e1c2fdc4bea3f54cbf6d76084c9c9ffaf210af826e2b83a1970",
+      "origin": "field-recording",
+      "description": "Common Wood-Pigeon 200503_0170 marienburgtuin.wav",
+      "tags": [
+        "columba-palumbus",
+        "coo",
+        "freesound",
+        "freesound-preview",
+        "woodpigeon"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/613924/"
+      },
+      "technical": {
+        "duration_s": 13.868,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.91,
+        "noise_floor_dbfs": -40.7,
+        "integrated_lufs": -27.1
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 1.5,
+          "end_s": 3.9
+        },
+        {
+          "start_s": 4.05,
+          "end_s": 6.6
+        },
+        {
+          "start_s": 7.6,
+          "end_s": 8.85
+        },
+        {
+          "start_s": 9.6,
+          "end_s": 11.65
+        }
+      ]
+    },
+    {
+      "id": "fs-725047",
+      "path": "field-recording/fs-725047.ogg",
+      "sha256": "1020d3c35d8b16cc31b15f83f16e524914e1e96b0c79ce1074d04de464ff7493",
+      "origin": "field-recording",
+      "description": "Robin song short and good",
+      "tags": [
+        "birdsong",
+        "erithacus-rubecula",
+        "freesound",
+        "freesound-preview",
+        "robin"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "Sacha.Julien (Freesound)",
+        "source_url": "https://freesound.org/s/725047/"
+      },
+      "technical": {
+        "duration_s": 87.28,
+        "sample_rate": 44100,
+        "channels": 1,
+        "channel_layout": "mono",
+        "bit_depth": 24,
+        "true_peak_dbtp": -4.85,
+        "noise_floor_dbfs": -55.9,
+        "integrated_lufs": -27.0
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 0,
+          "end_s": 12.1
+        },
+        {
+          "start_s": 16.8,
+          "end_s": 20.0
+        },
+        {
+          "start_s": 37.95,
+          "end_s": 39.9
+        },
+        {
+          "start_s": 42.75,
+          "end_s": 44.05
+        },
+        {
+          "start_s": 45.5,
+          "end_s": 46.55
+        },
+        {
+          "start_s": 49.45,
+          "end_s": 55.45
+        },
+        {
+          "start_s": 56.05,
+          "end_s": 59.65
+        },
+        {
+          "start_s": 59.8,
+          "end_s": 62.05
+        },
+        {
+          "start_s": 63.15,
+          "end_s": 63.8
+        },
+        {
+          "start_s": 65.15,
+          "end_s": 66.3
+        },
+        {
+          "start_s": 67.55,
+          "end_s": 70.7
+        },
+        {
+          "start_s": 71.3,
+          "end_s": 74.55
+        },
+        {
+          "start_s": 74.75,
+          "end_s": 76.35
+        },
+        {
+          "start_s": 77.2,
+          "end_s": 81.8
+        },
+        {
+          "start_s": 82.05,
+          "end_s": 84.05
+        }
+      ]
+    },
+    {
+      "id": "fs-350594",
+      "path": "field-recording/fs-350594.ogg",
+      "sha256": "ea4d80245fab156f90b62d0506d26b0a6c68e7470e98d211be86acb8e2041f51",
+      "origin": "field-recording",
+      "description": "Punarinta, laulu / Robin, redbreast, clear song, singing in a quiet environment, parabolic mic (Erithacus rubecula)",
+      "tags": [
+        "birdsong",
+        "erithacus-rubecula",
+        "freesound",
+        "freesound-preview",
+        "robin"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/350594/"
+      },
+      "technical": {
+        "duration_s": 169.568,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.36,
+        "noise_floor_dbfs": -63.5,
+        "integrated_lufs": -13.4
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 0.5,
+          "end_s": 2.45
+        },
+        {
+          "start_s": 7.35,
+          "end_s": 10.8
+        },
+        {
+          "start_s": 15.65,
+          "end_s": 18.8
+        },
+        {
+          "start_s": 24.15,
+          "end_s": 27.55
+        },
+        {
+          "start_s": 31.15,
+          "end_s": 35.0
+        },
+        {
+          "start_s": 40.3,
+          "end_s": 43.9
+        },
+        {
+          "start_s": 47.95,
+          "end_s": 52.1
+        },
+        {
+          "start_s": 56.0,
+          "end_s": 58.9
+        },
+        {
+          "start_s": 63.5,
+          "end_s": 66.2
+        },
+        {
+          "start_s": 69.7,
+          "end_s": 72.5
+        },
+        {
+          "start_s": 76.55,
+          "end_s": 80.45
+        },
+        {
+          "start_s": 84.85,
+          "end_s": 86.9
+        },
+        {
+          "start_s": 89.4,
+          "end_s": 91.1
+        },
+        {
+          "start_s": 94.7,
+          "end_s": 97.9
+        },
+        {
+          "start_s": 101.7,
+          "end_s": 104.45
+        },
+        {
+          "start_s": 109.15,
+          "end_s": 112.45
+        },
+        {
+          "start_s": 118.6,
+          "end_s": 121.3
+        },
+        {
+          "start_s": 124.8,
+          "end_s": 127.6
+        },
+        {
+          "start_s": 131.8,
+          "end_s": 135.55
+        },
+        {
+          "start_s": 139.95,
+          "end_s": 142.0
+        },
+        {
+          "start_s": 144.5,
+          "end_s": 146.2
+        },
+        {
+          "start_s": 150.45,
+          "end_s": 153.65
+        },
+        {
+          "start_s": 157.45,
+          "end_s": 160.2
+        },
+        {
+          "start_s": 164.9,
+          "end_s": 168.2
+        }
+      ]
+    },
+    {
+      "id": "fs-116791",
+      "path": "field-recording/fs-116791.ogg",
+      "sha256": "8eed9fb602ea6bdaebb35fbc396d3c30ce40735060cd9454fe24945ab6b5779e",
+      "origin": "field-recording",
+      "description": "Blackbird 252.wav",
+      "tags": [
+        "birdsong",
+        "blackbird",
+        "freesound",
+        "freesound-preview",
+        "turdus-merula"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "nigelcoop (Freesound)",
+        "source_url": "https://freesound.org/s/116791/"
+      },
+      "technical": {
+        "duration_s": 172.139,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.02,
+        "noise_floor_dbfs": -96.9,
+        "integrated_lufs": -16.6
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 0,
+          "end_s": 5.15
+        },
+        {
+          "start_s": 5.3,
+          "end_s": 8.3
+        },
+        {
+          "start_s": 9.55,
+          "end_s": 12.2
+        },
+        {
+          "start_s": 13.0,
+          "end_s": 17.15
+        },
+        {
+          "start_s": 17.25,
+          "end_s": 24.7
+        },
+        {
+          "start_s": 26.15,
+          "end_s": 28.7
+        },
+        {
+          "start_s": 28.85,
+          "end_s": 33.4
+        },
+        {
+          "start_s": 33.95,
+          "end_s": 34.65
+        },
+        {
+          "start_s": 34.8,
+          "end_s": 39.85
+        },
+        {
+          "start_s": 41.35,
+          "end_s": 46.55
+        },
+        {
+          "start_s": 46.95,
+          "end_s": 53.45
+        },
+        {
+          "start_s": 54.0,
+          "end_s": 59.55
+        },
+        {
+          "start_s": 59.85,
+          "end_s": 72.4
+        },
+        {
+          "start_s": 72.9,
+          "end_s": 76.65
+        },
+        {
+          "start_s": 77.3,
+          "end_s": 80.5
+        },
+        {
+          "start_s": 81.85,
+          "end_s": 83.85
+        },
+        {
+          "start_s": 87.0,
+          "end_s": 91.05
+        },
+        {
+          "start_s": 92.1,
+          "end_s": 95.4
+        },
+        {
+          "start_s": 96.0,
+          "end_s": 105.25
+        },
+        {
+          "start_s": 106.95,
+          "end_s": 110.8
+        },
+        {
+          "start_s": 111.45,
+          "end_s": 114.85
+        },
+        {
+          "start_s": 115.95,
+          "end_s": 119.65
+        },
+        {
+          "start_s": 120.2,
+          "end_s": 124.75
+        },
+        {
+          "start_s": 125.6,
+          "end_s": 128.7
+        },
+        {
+          "start_s": 129.05,
+          "end_s": 132.3
+        },
+        {
+          "start_s": 132.9,
+          "end_s": 137.45
+        },
+        {
+          "start_s": 138.3,
+          "end_s": 140.1
+        },
+        {
+          "start_s": 141.3,
+          "end_s": 143.9
+        },
+        {
+          "start_s": 144.5,
+          "end_s": 148.1
+        },
+        {
+          "start_s": 150.45,
+          "end_s": 153.15
+        },
+        {
+          "start_s": 153.45,
+          "end_s": 154.1
+        },
+        {
+          "start_s": 154.85,
+          "end_s": 159.55
+        },
+        {
+          "start_s": 160.0,
+          "end_s": 167.8
+        },
+        {
+          "start_s": 168.05,
+          "end_s": 168.75
+        },
+        {
+          "start_s": 169.25,
+          "end_s": 171.95
+        }
+      ]
+    },
+    {
+      "id": "fs-811988",
+      "path": "field-recording/fs-811988.ogg",
+      "sha256": "9b844f683687782440e05e23814064d97d5d04f9e49342c9e8ba2fa06cad144a",
+      "origin": "field-recording",
+      "description": "Blackbird (isolated)",
+      "tags": [
+        "birdsong",
+        "blackbird",
+        "freesound",
+        "freesound-preview",
+        "turdus-merula"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "richwise (Freesound)",
+        "source_url": "https://freesound.org/s/811988/"
+      },
+      "technical": {
+        "duration_s": 58.876,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -11.26,
+        "noise_floor_dbfs": -59.1,
+        "integrated_lufs": -25.5
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 4.55,
+          "end_s": 8.3
+        },
+        {
+          "start_s": 14.2,
+          "end_s": 17.3
+        },
+        {
+          "start_s": 27.15,
+          "end_s": 29.05
+        },
+        {
+          "start_s": 33.05,
+          "end_s": 35.85
+        },
+        {
+          "start_s": 40.5,
+          "end_s": 43.8
+        },
+        {
+          "start_s": 46.7,
+          "end_s": 48.9
+        },
+        {
+          "start_s": 55.5,
+          "end_s": 57.3
+        }
+      ]
+    },
+    {
+      "id": "fs-72947",
+      "path": "field-recording/fs-72947.ogg",
+      "sha256": "38722cccc5c851869a3ccb7587376fad8ef4c24fcb5439b1f9f8635752642820",
+      "origin": "field-recording",
+      "description": "Blackbird.wav",
+      "tags": [
+        "birdsong",
+        "blackbird",
+        "freesound",
+        "freesound-preview",
+        "turdus-merula"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Benboncan (Freesound)",
+        "source_url": "https://freesound.org/s/72947/"
+      },
+      "technical": {
+        "duration_s": 183.882,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.98,
+        "noise_floor_dbfs": -68.2,
+        "integrated_lufs": -13.5
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 0.05,
+          "end_s": 3.25
+        },
+        {
+          "start_s": 3.7,
+          "end_s": 10.55
+        },
+        {
+          "start_s": 10.65,
+          "end_s": 14.7
+        },
+        {
+          "start_s": 14.85,
+          "end_s": 17.7
+        },
+        {
+          "start_s": 17.95,
+          "end_s": 18.95
+        },
+        {
+          "start_s": 19.05,
+          "end_s": 19.7
+        },
+        {
+          "start_s": 19.8,
+          "end_s": 25.5
+        },
+        {
+          "start_s": 26.8,
+          "end_s": 29.9
+        },
+        {
+          "start_s": 30.2,
+          "end_s": 31.8
+        },
+        {
+          "start_s": 32.05,
+          "end_s": 39.65
+        },
+        {
+          "start_s": 40.15,
+          "end_s": 41.05
+        },
+        {
+          "start_s": 41.45,
+          "end_s": 44.15
+        },
+        {
+          "start_s": 44.85,
+          "end_s": 53.3
+        },
+        {
+          "start_s": 54.6,
+          "end_s": 58.75
+        },
+        {
+          "start_s": 59.0,
+          "end_s": 59.75
+        },
+        {
+          "start_s": 59.95,
+          "end_s": 63.3
+        },
+        {
+          "start_s": 63.85,
+          "end_s": 67.5
+        },
+        {
+          "start_s": 68.75,
+          "end_s": 72.25
+        },
+        {
+          "start_s": 72.9,
+          "end_s": 75.6
+        },
+        {
+          "start_s": 75.75,
+          "end_s": 85.25
+        },
+        {
+          "start_s": 86.2,
+          "end_s": 91.05
+        },
+        {
+          "start_s": 91.15,
+          "end_s": 93.65
+        },
+        {
+          "start_s": 94.65,
+          "end_s": 98.55
+        },
+        {
+          "start_s": 100.3,
+          "end_s": 103.35
+        },
+        {
+          "start_s": 103.8,
+          "end_s": 108.15
+        },
+        {
+          "start_s": 109.7,
+          "end_s": 111.95
+        },
+        {
+          "start_s": 114.5,
+          "end_s": 118.25
+        },
+        {
+          "start_s": 119.2,
+          "end_s": 121.65
+        },
+        {
+          "start_s": 122.1,
+          "end_s": 122.95
+        },
+        {
+          "start_s": 123.45,
+          "end_s": 127.05
+        },
+        {
+          "start_s": 127.9,
+          "end_s": 131.4
+        },
+        {
+          "start_s": 133.45,
+          "end_s": 136.35
+        },
+        {
+          "start_s": 137.55,
+          "end_s": 140.9
+        },
+        {
+          "start_s": 141.3,
+          "end_s": 143.05
+        },
+        {
+          "start_s": 143.7,
+          "end_s": 146.35
+        },
+        {
+          "start_s": 147.85,
+          "end_s": 154.55
+        },
+        {
+          "start_s": 155.95,
+          "end_s": 158.25
+        },
+        {
+          "start_s": 159.15,
+          "end_s": 164.25
+        },
+        {
+          "start_s": 166.4,
+          "end_s": 171.95
+        },
+        {
+          "start_s": 172.65,
+          "end_s": 182.6
+        }
+      ]
+    },
+    {
+      "id": "fs-583979",
+      "path": "field-recording/fs-583979.ogg",
+      "sha256": "49f185c6c5c0a2ec7514c3ddc1ae5b30b64d9a9d1303e788c76ca0e88e45c75e",
+      "origin": "field-recording",
+      "description": "Forest after the rain. Lithuania.",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "Kristijonas_Lucinskas (Freesound)",
+        "source_url": "https://freesound.org/s/583979/"
+      },
+      "technical": {
+        "duration_s": 271.3,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -13.33,
+        "noise_floor_dbfs": -56.8,
+        "integrated_lufs": -29.8
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Intermittent 600 Hz machine tone at 200-240 s (steady_tone_runs), excluded by the usable region."
+      },
+      "segments": [
+        {
+          "start_s": 90.0,
+          "end_s": 195.0,
+          "label": "steady level, no whine (gain step at ~80 s; steady 600 Hz machine tone 200-240 s, heard in ab-006)"
+        }
+      ]
+    },
+    {
+      "id": "fs-676859",
+      "path": "field-recording/fs-676859.ogg",
+      "sha256": "a8dcada7af4ff292efb9e5c5b84da17c5d73a9a4e18de1f16c8d59ccfdedbbbc",
+      "origin": "field-recording",
+      "description": "dripping park forest Kampina NL 1004AM  230223_0562.wav",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/676859/"
+      },
+      "technical": {
+        "duration_s": 219.959,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -9.11,
+        "noise_floor_dbfs": -47.5,
+        "integrated_lufs": -29.2
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Stereo correlation -0.30 (phasey) and 68 % above 4 kHz; heard as \"static\" in ab-003 after a switch from a bassier bed."
+      }
+    },
+    {
+      "id": "fs-715066",
+      "path": "field-recording/fs-715066.ogg",
+      "sha256": "c603207719d35425d9607989e6b9e4abada01ef0772c3c91dc111f5a6e04c83e",
+      "origin": "field-recording",
+      "description": "Spring recording in a forest after a rainshower",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "RandomRecord19 (Freesound)",
+        "source_url": "https://freesound.org/s/715066/"
+      },
+      "technical": {
+        "duration_s": 151.058,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -5.57,
+        "noise_floor_dbfs": -46.5,
+        "integrated_lufs": -42.6
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "wind-noise"
+        ]
+      }
+    },
+    {
+      "id": "fs-435206",
+      "path": "field-recording/fs-435206.ogg",
+      "sha256": "ec935fe0ada579ef5b0ed60b7712ed05d7730714ea8911c4124f9959799083c0",
+      "origin": "field-recording",
+      "description": "SummerWindThroughOakLeaves41HzSampleRateJuly21st2018.WAV",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "leaves",
+        "trees",
+        "wind"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "kvgarlic (Freesound)",
+        "source_url": "https://freesound.org/s/435206/"
+      },
+      "technical": {
+        "duration_s": 237.173,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -21.82,
+        "noise_floor_dbfs": -49.8,
+        "integrated_lufs": -41.6
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "lossy-preview"
+        ]
+      }
+    },
+    {
+      "id": "fs-489774",
+      "path": "field-recording/fs-489774.ogg",
+      "sha256": "12b366a0fad9be36ede09949c7f21010b44536ccedc3f82ba6d7f60427078d1d",
+      "origin": "field-recording",
+      "description": "Winds and Leaves MIX From October 23rd 2019 Smaller File Size.WAV",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "leaves",
+        "trees",
+        "wind"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "kvgarlic (Freesound)",
+        "source_url": "https://freesound.org/s/489774/"
+      },
+      "technical": {
+        "duration_s": 799.795,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.64,
+        "noise_floor_dbfs": -55.3,
+        "integrated_lufs": -32.7
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "wind-noise"
+        ]
+      }
+    },
+    {
+      "id": "fs-676909",
+      "path": "field-recording/fs-676909.ogg",
+      "sha256": "d5da90452c7d49edfc4934fb5e89951d5e514941210304f74c9935148a8f1aaa",
+      "origin": "field-recording",
+      "description": "dripping parkwoods NL  958AM 230223_0562.wav",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/676909/"
+      },
+      "technical": {
+        "duration_s": 185.664,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -4.57,
+        "noise_floor_dbfs": -43.8,
+        "integrated_lufs": -35.2
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "wind-noise"
+        ]
+      }
+    },
+    {
+      "id": "fs-690705",
+      "path": "field-recording/fs-690705.ogg",
+      "sha256": "d144616e705b9f92aa0a40dad99c8e4aed3d47efcad8625388e44d28a22dc0d9",
+      "origin": "field-recording",
+      "description": "park forest 1020AM 230223_0562",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/690705/"
+      },
+      "technical": {
+        "duration_s": 495.56,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -5.49,
+        "noise_floor_dbfs": -43.8,
+        "integrated_lufs": -31.9
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "wind-noise"
+        ],
+        "notes": "Usable regions are 56-74 % energy below 150 Hz (whole-file average 48 % hides it); heard as hum in ab-003."
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 88.0
+        },
+        {
+          "start_s": 175.0,
+          "end_s": 285.0
+        },
+        {
+          "start_s": 305.0,
+          "end_s": 495.0,
+          "label": "avoids loud moments at ~90-110 s, 140-170 s, 290 s"
+        }
+      ]
+    },
+    {
+      "id": "fs-212697",
+      "path": "field-recording/fs-212697.ogg",
+      "sha256": "d21f6e62b199d0d17ee1c6fefe89f255bd754406bb2892af0e461c00676177a8",
+      "origin": "field-recording",
+      "description": "Forest after winter",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "dasebr (Freesound)",
+        "source_url": "https://freesound.org/s/212697/"
+      },
+      "technical": {
+        "duration_s": 179.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.18,
+        "noise_floor_dbfs": -47.6,
+        "integrated_lufs": -42.0
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "wind-noise"
+        ]
+      }
+    },
+    {
+      "id": "fs-849219",
+      "path": "field-recording/fs-849219.ogg",
+      "sha256": "68273d39a6c618c44f47f8ad607898900ecabb77b49e1b34f022627347c196f8",
+      "origin": "field-recording",
+      "description": "Denmark - Raindrops recorded from inside a tent in the forest",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "night",
+        "rain",
+        "tent"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "igor.medvedev (Freesound)",
+        "source_url": "https://freesound.org/s/849219/"
+      },
+      "technical": {
+        "duration_s": 192.969,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -6.67,
+        "noise_floor_dbfs": -66.4,
+        "integrated_lufs": -50.7
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      }
+    },
+    {
+      "id": "fs-554674",
+      "path": "field-recording/fs-554674.mp3",
+      "sha256": "b456b1703f3940ccf6bad1e8a1d60b8f083a6f6e8ba34afcc31fba8e0400456f",
+      "origin": "field-recording",
+      "description": "rain-over-tent-chuva-barraca-eitabyte.wav",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "night",
+        "rain",
+        "tent"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "eitabyte (Freesound)",
+        "source_url": "https://freesound.org/s/554674/"
+      },
+      "technical": {
+        "duration_s": 1285.541,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -4.27,
+        "noise_floor_dbfs": -33.0,
+        "integrated_lufs": -22.9
+      },
+      "quality": {
+        "issues": [
+          "looped-upload",
+          "lossy-preview"
+        ],
+        "notes": "Upload is a 216.3 s clip looped ~6x (envelope NCC 0.82 at 216.3 s); only the first loop is used."
+      },
+      "segments": [
+        {
+          "start_s": 0.0,
+          "end_s": 216.0,
+          "label": "unique-loop"
+        }
+      ]
+    },
+    {
+      "id": "fs-326444",
+      "path": "field-recording/fs-326444.ogg",
+      "sha256": "11ae68a260f110063f989d2991bf544962d1a2fb2128c33601f69e2ab50c9de7",
+      "origin": "field-recording",
+      "description": "Mets\u00e4, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/326444/"
+      },
+      "technical": {
+        "duration_s": 175.42,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.81,
+        "noise_floor_dbfs": -37.4,
+        "integrated_lufs": -30.7
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview",
+          "machine-tone"
+        ],
+        "notes": "Uploader notes hum; sub-150 Hz share 39 %. Use with high-pass >= 120 Hz. 750 Hz harmonic whine (750/1500/2250/3000/4500 Hz), heard as \"whirring\" in ab-004."
+      }
+    },
+    {
+      "id": "fs-577568",
+      "path": "field-recording/fs-577568.ogg",
+      "sha256": "d73428101a6efb51e44724ce670193e8448b9fc11764f67afedf1eb338a29e09",
+      "origin": "field-recording",
+      "description": "Water falling from forest trees after intense thunderstorm",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "djtiii (Freesound)",
+        "source_url": "https://freesound.org/s/577568/"
+      },
+      "technical": {
+        "duration_s": 407.535,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -9.71,
+        "noise_floor_dbfs": -51.7,
+        "integrated_lufs": -34.7
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 240.0,
+          "end_s": 400.0,
+          "label": "after the storm: steady -38..-40 LUFS (first 220 s has heavy drops, 13 dB jumps)"
+        }
+      ]
+    },
+    {
+      "id": "fs-452447",
+      "path": "field-recording/fs-452447.ogg",
+      "sha256": "9cb8c971fd0654b2a2b01a6aba40e019ce45334f01ab1844b38a754f2de2c8ab",
+      "origin": "field-recording",
+      "description": "campground redwood forest pine drippy after rain +distant highway traffic1 CA, USA.flac",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "kyles (Freesound)",
+        "source_url": "https://freesound.org/s/452447/"
+      },
+      "technical": {
+        "duration_s": 259.593,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -11.19,
+        "noise_floor_dbfs": -49.9,
+        "integrated_lufs": -43.4
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview",
+          "traffic"
+        ],
+        "notes": "Title says distant highway traffic."
+      }
+    },
+    {
+      "id": "fs-841641",
+      "path": "field-recording/fs-841641.ogg",
+      "sha256": "9fc8d7ae115579a9f657d726f1d870445307835af2b6da6e03fb2ce6a7f5b7c7",
+      "origin": "field-recording",
+      "description": "AMBForst Native birds in the bush reserve, light dripping after rain, Invercargill, New Zealand",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "vhio (Freesound)",
+        "source_url": "https://freesound.org/s/841641/"
+      },
+      "technical": {
+        "duration_s": 236.735,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -27.79,
+        "noise_floor_dbfs": -49.2,
+        "integrated_lufs": -52.3
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum",
+          "lossy-preview"
+        ],
+        "notes": "99 % energy below 150 Hz."
+      }
+    },
+    {
+      "id": "fs-645679",
+      "path": "field-recording/fs-645679.ogg",
+      "sha256": "b8a2a5d33bfc9f5aa1585f2f51e99a1a2c8f8b11c2824425f38d87bd62e4a114",
+      "origin": "field-recording",
+      "description": "light rain in summer morning in the forest",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Garuda1982 (Freesound)",
+        "source_url": "https://freesound.org/s/645679/"
+      },
+      "technical": {
+        "duration_s": 304.981,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -8.58,
+        "noise_floor_dbfs": -48.3,
+        "integrated_lufs": -37.2
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      }
+    },
+    {
+      "id": "fs-414098",
+      "path": "field-recording/fs-414098.ogg",
+      "sha256": "b06bd3c6a277e96301a6dba28f9ac77bb23c01f8becc31b733ab3bef3546b066",
+      "origin": "field-recording",
+      "description": "Forest quiet atmosphere with some birds",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "felix.blume (Freesound)",
+        "source_url": "https://freesound.org/s/414098/"
+      },
+      "technical": {
+        "duration_s": 192.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -20.28,
+        "noise_floor_dbfs": -62.1,
+        "integrated_lufs": -35.5
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 55.0,
+          "end_s": 190.0,
+          "label": "calm forest (first 50 s is a louder, busier scene)"
+        }
+      ]
+    },
+    {
+      "id": "fs-623011",
+      "path": "field-recording/fs-623011.ogg",
+      "sha256": "6407eecd4431ffa4b42417add64dcb4528ca55e2fa64a5fe82ed3b17738541fc",
+      "origin": "field-recording",
+      "description": "forest calm NL 09 200529_0181.wav",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/623011/"
+      },
+      "technical": {
+        "duration_s": 179.576,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -10.96,
+        "noise_floor_dbfs": -45.0,
+        "integrated_lufs": -34.2
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum",
+          "lossy-preview"
+        ],
+        "notes": "Sub-150 Hz rumble (57 %); clean above 150 Hz. Use with high-pass >= 150 Hz. ab-005: \"bug buzzing\"."
+      }
+    },
+    {
+      "id": "fs-513237",
+      "path": "field-recording/fs-513237.ogg",
+      "sha256": "fa80e9d05c2f6c4179ff33d9f4f20efedcb0124aea9f35332176aac9d5105a0c",
+      "origin": "field-recording",
+      "description": "calm forest April NL Kampina 02 200401_0141.flac",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/513237/"
+      },
+      "technical": {
+        "duration_s": 492.304,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -6.83,
+        "noise_floor_dbfs": -44.5,
+        "integrated_lufs": -36.6
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "traffic",
+          "wind-noise"
+        ],
+        "notes": "Rumble reaches 400 Hz (46-53 % of 150-400 Hz after a 150 Hz high-pass): distant traffic."
+      }
+    },
+    {
+      "id": "fs-623561",
+      "path": "field-recording/fs-623561.ogg",
+      "sha256": "4149642d479770c490dcf1cda31c050279979efa8fa04c23874e0835d6d56954",
+      "origin": "field-recording",
+      "description": "Calm autumn forest 08 NL SHORT 201106_0204.wav",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/623561/"
+      },
+      "technical": {
+        "duration_s": 315.904,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.38,
+        "noise_floor_dbfs": -37.8,
+        "integrated_lufs": -33.1
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "traffic",
+          "wind-noise"
+        ],
+        "notes": "Rumble reaches 400 Hz (46-53 % of 150-400 Hz after a 150 Hz high-pass): distant traffic."
+      }
+    },
+    {
+      "id": "fs-669113",
+      "path": "field-recording/fs-669113.ogg",
+      "sha256": "ab64ee8656b217527e36b50af11178517c45cc85124aaa6abae6f177b274e62d",
+      "origin": "field-recording",
+      "description": "LateSummer quiet woods and Leaves and Wind SEPTEMBER 13 2022.WAV",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "kvgarlic (Freesound)",
+        "source_url": "https://freesound.org/s/669113/"
+      },
+      "technical": {
+        "duration_s": 572.092,
+        "sample_rate": 96096,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.14,
+        "noise_floor_dbfs": -45.6,
+        "integrated_lufs": -31.1
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum",
+          "lossy-preview"
+        ],
+        "notes": "Mostly wind in leaves; 10 s steps up to 12 LU."
+      }
+    },
+    {
+      "id": "fs-683893",
+      "path": "field-recording/fs-683893.ogg",
+      "sha256": "20e81a073c627cc2839b80f8379587b5da2f24c78fbeee1b0874a815daf9b886",
+      "origin": "field-recording",
+      "description": "divoka sarka forest quiet ambiance2",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Federico_Casazza (Freesound)",
+        "source_url": "https://freesound.org/s/683893/"
+      },
+      "technical": {
+        "duration_s": 527.4,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -28.23,
+        "noise_floor_dbfs": -53.5,
+        "integrated_lufs": -52.2
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "traffic",
+          "wind-noise"
+        ],
+        "notes": "Rumble reaches 400 Hz (46-53 % of 150-400 Hz after a 150 Hz high-pass): distant traffic."
+      }
+    },
+    {
+      "id": "fs-236954",
+      "path": "field-recording/fs-236954.ogg",
+      "sha256": "4435df6b206adaf180cbbbee11d775d7945bb122eb8887751499bb545768c1d5",
+      "origin": "field-recording",
+      "description": "las ptaki szczawnica.MP3",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "blarz (Freesound)",
+        "source_url": "https://freesound.org/s/236954/"
+      },
+      "technical": {
+        "duration_s": 233.862,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -9.54,
+        "noise_floor_dbfs": -41.0,
+        "integrated_lufs": -29.1
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "ab-005: \"bird is a little too loud\"; raw recording has a near repeat (song 40 s apart)."
+      }
+    },
+    {
+      "id": "fs-828518",
+      "path": "field-recording/fs-828518.ogg",
+      "sha256": "f9b50429598fd219e4f1f9575c77d0be808f9e1654f5a485ece7810a66235151",
+      "origin": "field-recording",
+      "description": "Sous les arbres (Under the Trees)",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "iainmccurdy (Freesound)",
+        "source_url": "https://freesound.org/s/828518/"
+      },
+      "technical": {
+        "duration_s": 734.753,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.03,
+        "noise_floor_dbfs": -50.9,
+        "integrated_lufs": -19.2
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Unreviewed: no energy below 150 Hz (pre-filtered), +8 LU from 350 s; may contain rain. Not used until listened to."
+      }
+    },
+    {
+      "id": "fs-277466",
+      "path": "field-recording/fs-277466.ogg",
+      "sha256": "9af7076ba4c7f624dcef1828704342b1afbc4f5910b740f91930592397996661",
+      "origin": "field-recording",
+      "description": "the sound of a forest after rain / drops falling on ferns rear",
+      "tags": [
+        "after-rain",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview",
+        "ferns"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/"
+      },
+      "technical": {
+        "duration_s": 285.696,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.07,
+        "noise_floor_dbfs": -64.1,
+        "integrated_lufs": -42.1
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      }
+    }
+  ]
+}

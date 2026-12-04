@@ -1,0 +1,45 @@
+{
+  "id": "ab-102",
+  "trials": {
+    "real-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "label": "real (ref-9402)"
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 4"
+      }
+    },
+    "real-2": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "label": "real (ref-9402)"
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 4"
+      }
+    },
+    "gulls": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "label": "rev 4 with distant gulls"
+      },
+      "b": {
+        "label": "rev 4 without gulls"
+      }
+    },
+    "quiet-vs-full": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "label": "rev 4 at -26 LUFS, wind 12 dB under the waves"
+      },
+      "b": {
+        "label": "rev 4 at -23 LUFS, wind 6 dB under the waves"
+      }
+    }
+  }
+}

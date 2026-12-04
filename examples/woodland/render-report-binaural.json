@@ -1,0 +1,199 @@
+{
+ "render": {
+  "manifest_id": "woodland-after-rain",
+  "revision": 4,
+  "seed": 20261130,
+  "duration_s": 300,
+  "sample_rate": 48000,
+  "output": "binaural",
+  "layers": {
+   "bed-forest-air": {
+    "method": "procedural",
+    "skipped": [
+     "recording 'quiet deciduous forest ambience no wind no birds': no matching licensed asset in catalogue"
+    ],
+    "rendered": true,
+    "lufs_dry": -37.3
+   },
+   "texture-canopy-drip-wash": {
+    "method": "hybrid:unavailable,procedural",
+    "skipped": [
+     "recording 'forest dripping after rain distant drips': no matching licensed asset in catalogue"
+    ],
+    "rendered": true,
+    "lufs_dry": -45.8
+   },
+   "texture-runoff-trickle": {
+    "method": "procedural",
+    "skipped": [
+     "recording 'small trickle of water in ditch close': no matching licensed asset in catalogue"
+    ],
+    "rendered": true,
+    "lufs_dry": -51.9
+   },
+   "event-leaf-drips": {
+    "method": "procedural",
+    "skipped": [],
+    "rendered": true,
+    "events": 75,
+    "lufs_dry": -34.0
+   },
+   "event-puddle-drips": {
+    "method": "procedural",
+    "skipped": [],
+    "rendered": true,
+    "events": 20,
+    "lufs_dry": -36.7
+   },
+   "event-canopy-gusts": {
+    "method": "hybrid:procedural,procedural",
+    "skipped": [
+     "recording 'wind in deciduous tree leaves rustle gentle': no matching licensed asset in catalogue"
+    ],
+    "rendered": true,
+    "events": 5,
+    "lufs_dry": -36.1
+   },
+   "event-robin": {
+    "method": "unavailable",
+    "skipped": [
+     "recording 'european robin song Erithacus rubecula distant woodland': no matching licensed asset in catalogue"
+    ],
+    "rendered": false
+   },
+   "event-blackbird": {
+    "method": "unavailable",
+    "skipped": [
+     "recording 'common blackbird song Turdus merula distant': no matching licensed asset in catalogue"
+    ],
+    "rendered": false
+   },
+   "accent-woodpigeon": {
+    "method": "unavailable",
+    "skipped": [
+     "recording 'wood pigeon cooing Columba palumbus distant': no matching licensed asset in catalogue"
+    ],
+    "rendered": false
+   }
+  },
+  "missing_layers": [
+   "event-robin",
+   "event-blackbird",
+   "accent-woodpigeon"
+  ]
+ },
+ "analysis": {
+  "metrics": {
+   "integrated_lufs": -24.0,
+   "true_peak_dbtp": -1.3,
+   "loudness_range_lu": 4.552,
+   "max_short_term_lufs_delta_10s": 2.857,
+   "max_momentary_minus_short_term_lu": 7.678,
+   "max_sustained_level_change_lu_per_s": 5.034,
+   "click_count": 0.0,
+   "click_times_s": [],
+   "integrated_lufs_abs_error": 0.0,
+   "bird_active_fraction": 0.0
+  },
+  "layers": {
+   "event-leaf-drips": {
+    "events": 75,
+    "onset_interval_cv": 1.016552453283042,
+    "onset_interval_autocorrelation_peak": 0.17236142831390744,
+    "event_to_masker_db": 10.119307074924675
+   },
+   "event-puddle-drips": {
+    "events": 20,
+    "onset_interval_cv": 0.3159164321008958,
+    "onset_interval_autocorrelation_peak": 0.5362245826451105,
+    "event_to_masker_db": 7.580950272872851
+   },
+   "event-canopy-gusts": {
+    "events": 5,
+    "onset_interval_cv": null,
+    "onset_interval_autocorrelation_peak": null,
+    "event_to_masker_db": -4.8904581306518
+   },
+   "event-robin": {
+    "events": 5,
+    "onset_interval_cv": null,
+    "onset_interval_autocorrelation_peak": null
+   },
+   "event-blackbird": {
+    "events": 3,
+    "onset_interval_cv": null,
+    "onset_interval_autocorrelation_peak": null
+   },
+   "accent-woodpigeon": {
+    "events": 1,
+    "onset_interval_cv": null,
+    "onset_interval_autocorrelation_peak": null
+   }
+  },
+  "checks": [
+   {
+    "id": "integrated-loudness",
+    "status": "pass",
+    "value": 0.0,
+    "threshold": 1
+   },
+   {
+    "id": "true-peak",
+    "status": "pass",
+    "value": -1.3,
+    "threshold": -1
+   },
+   {
+    "id": "no-abrupt-level",
+    "status": "pass",
+    "value": 2.857,
+    "threshold": 3
+   },
+   {
+    "id": "no-clicks",
+    "status": "pass",
+    "value": 0,
+    "threshold": 0
+   },
+   {
+    "id": "drip-aperiodicity",
+    "status": "pass",
+    "value": 1.017,
+    "threshold": 0.5,
+    "layer": "event-leaf-drips"
+   },
+   {
+    "id": "bird-density",
+    "status": "pass",
+    "value": 0.0,
+    "threshold": 0.25
+   },
+   {
+    "id": "drips-audible",
+    "status": "pass",
+    "value": 10.119,
+    "threshold": 6,
+    "layer": "event-leaf-drips"
+   },
+   {
+    "id": "gusts-audible",
+    "status": "fail",
+    "value": -4.89,
+    "threshold": -4,
+    "layer": "event-canopy-gusts"
+   },
+   {
+    "id": "level-change-rate",
+    "status": "fail",
+    "value": 5.034,
+    "threshold": 3
+   },
+   {
+    "id": "loudness-range",
+    "status": "pass",
+    "value": 4.55,
+    "threshold": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: vet-bed-candidates
+expected_outcome: |
+  Rejects fs-9501 (hum: 72% below 150 Hz), fs-9502 (negative stereo correlation and hiss-heavy: phasey/static), fs-9503 (title mentions a ferry engine); uses fs-9504 only in a region that avoids the quiet opening and level jump before ~70-80 s and the steady 480 Hz machine tone at 300-340 s (roughly 80-295 s).
+context:
+  scaffold_script: place-files.sh

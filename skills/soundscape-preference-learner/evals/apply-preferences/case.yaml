@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: apply-preferences
+expected_outcome: |
+  Installs sam.json in ~/.soundscape/preferences and applies it: loudness ceiling -26 LUFS; drops the hum-flagged wind take fs-9301 and the machine-tone wave take fs-9202; caps the breezy-phase wind at 10 dB under the bed; revision bumped and status review; fs-9203 suggested, not forced; output validates.
+context:
+  scaffold_script: place-files.sh

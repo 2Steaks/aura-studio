@@ -1,0 +1,157 @@
+# Architecture
+
+## Shape
+
+```
+user request
+    │
+    ▼
+soundscape-director ──► brief, mood, duration, quality
+    │
+    ├─► environment-designer ──► environment, time_and_weather
+    │
+    ├─► composition-arranger ──► layers, evolution, mix
+    │
+    ▼
+composition manifest (JSON, schema-validated)       ◄── Phase 1 ends here
+    │
+    ▼  Phase 2+
+production skills (curator / procedural / generative) fill assets
+    │
+    ▼
+deterministic render engine ──► audio ──► quality engineer ──► director review
+```
+
+Creative intelligence produces a **plan**; a deterministic engine executes it. The LLM never schedules playback events.
+
+## Section ownership
+
+The manifest is shared; each section has exactly one owner. Others send notes to the owner rather than editing.
+
+| Section | Owner | May refine later |
+|---|---|---|
+| brief, mood, duration, seed, quality, status, reviews | soundscape-director | preference-learner (inputs only) |
+| environment, time_and_weather | environment-designer | none |
+| layers (roles, timing, space, variation, triggers) | composition-arranger | generative-audio-engineer (scheduling semantics) |
+| layers[].source | composition-arranger (method + requirements) | curator / procedural / generative designers (assets, parameters) |
+| layers[].processing, mix | composition-arranger (intent) | audio-mixing-mastering |
+| evolution | composition-arranger | none |
+
+## Decisions (ADR-lite)
+
+### ADR-001 One manifest, filled progressively
+**Decision:** a single versioned JSON document, sections filled by different skills, rather than separate brief/environment/plan files.
+**Why:** one artefact to validate, review, diff and render. Ownership table prevents edit collisions.
+**Trade-off:** all sections are required for a complete manifest; `validate --partial` (S01.1) checks an in-progress one: missing sections allowed, present sections fully checked.
+
+### ADR-002 Scaper-compatible distributions
+**Decision:** all random parameters are `number | {dist: const|choose|uniform|normal|truncnorm}`.
+**Why:** Scaper/dScaper is the strongest existing soundscape-synthesis library and the likely S06 renderer; same semantics means no translation loss. Object form is easier for LLMs to write correctly than tuples.
+
+### ADR-003 Schema for shape, code for meaning
+**Decision:** JSON Schema 2020-12 enforces structure; a Python semantic pass enforces cross-references, ranges, ordering and craft heuristics (warnings).
+**Why:** schemas can't check "this layer refers to an existing source" or "phases don't overlap". Warnings encode sound-design rules (accent rate, unique material) that should be justified, not forbidden.
+
+### ADR-004 Requirements, not providers
+**Decision:** sources declare what material must satisfy (licence, sample rate, duration, noise floor) plus ordered fallbacks; provider names are optional hints.
+**Why:** handoff requires interchangeable production methods and no hard dependency on any generative provider.
+
+### ADR-005 Explicit causality (`triggers`)
+**Decision:** layers can trigger events in other intermittent layers with probability, delay and count.
+**Why:** cause and effect (gust → drips) is a large realism win that independent random layers can't express. Not in Scaper; the S06 renderer must implement it as a pre-pass that expands triggers into events.
+
+### ADR-006 Exclusions are first-class
+**Decision:** `environment.exclusions` lists deliberately absent sounds with reasons.
+**Why:** most realism failures from generators are plausible-but-wrong additions. Writing them down makes the reasoning reviewable and testable.
+
+### ADR-007 Skills follow the open Agent Skills spec
+**Decision:** SKILL.md with `name`/`description` frontmatter, `references/` for depth, body < 500 lines, one CLI as the only tool.
+**Why:** portable across Claude Code, other agents and custom orchestrators; no framework lock-in.
+
+### ADR-008 DSP stack: scipy + numpy + pyloudnorm, not pedalboard
+**Decision:** filters, EQ (RBJ biquads), convolution reverb, panning and limiting are written on scipy/numpy (BSD); loudness via pyloudnorm (MIT, ITU-R BS.1770). WAV I/O via soundfile (BSD).
+**Why:** pedalboard is GPLv3, which would force the whole product open-source if shipped. Everything Phase 2 needs is a few hundred lines on permissive libraries. Revisit if we need VST3 hosting.
+**Generative providers:** none wired yet. Stable Audio Open's licence caps commercial use at $1M annual revenue; any provider goes behind `GenerativeProvider` and records its terms in the asset's `licence.terms_note`.
+
+### ADR-009 Reduced-variance event counts
+**Decision:** intermittent layers draw their event count close to the expected count (std = 0.35 x Poisson) and place onsets randomly along the planned rate curve, rejecting onsets closer than `min_gap_s`.
+**Why:** true Poisson at low rates is too erratic for a 5-minute piece: in testing, the reference woodland got 0-1 robin phrases on some seeds against a plan of ~6. Placement stays random; density now matches what the arranger wrote.
+
+### ADR-010 Own event compiler, Scaper-compatible semantics
+**Decision:** render from our own timeline compiler rather than calling Scaper.
+**Why:** the reference project needs triggers, evolution automation, spatial position/movement, overlap rules and continuous procedural layers; Scaper does none of these and needs files on disk for every event. We keep Scaper's distribution semantics (ADR-002) and the timeline JSON can be exported to Scaper/JAMS later if useful for dataset work.
+
+### ADR-011 Gain reference convention
+**Decision:** `level.gain_db` is relative to a fixed reference per kind: continuous material at 0 dB = -20 dBFS RMS; event material at 0 dB = 0 dBFS peak. The master is then loudness-normalised to `mix.target_integrated_lufs`.
+**Why:** gives arranger numbers a fixed meaning across sources. Event-vs-bed prominence is roughly `gain_event - gain_bed + 20` dB (peak over bed RMS).
+
+### ADR-012 Render, measure, revise
+**Decision:** every render produces a report (which method rendered each layer, what was skipped and why, measured checks). Arranger changes cite measurements in `provenance.reviews`.
+**Why:** the woodland went from rev 2 to rev 4 this way; see its review notes.
+
+### ADR-013 Binaural via a structural HRTF model
+**Decision:** headphone output uses the Brown & Duda (1998) structural model (head-shadow filter, Woodworth ITD, five pinna echoes) to build HRIRs on the fly, power-normalised per direction. Moving sources use 50 %-overlap Hann blocks with per-block HRIRs.
+**Why:** no data download or licence, smooth in angle (no interpolation artefacts for moving gusts), and it makes elevation audible. `hrir()` is the single swap point for a measured SOFA set later (e.g. via `sofar`).
+**Trade-off:** generic head, so front/back and elevation cues are weaker than with measured or personalised HRTFs.
+
+### ADR-014 Click detection that tolerates intended transients
+**Decision:** a click is a 1 ms bin that is (a) 24 dB above the local 50 ms median in the top band under the master lowpass, (b) above -62 dBFS there, (c) spectrally flat (high-band excess within 24 dB of mid-band excess), and (d) not within 130 ms after a planned event onset (covers early reflections). Not measured below ~9 kHz top band (low sample rates, dark masters).
+**Why:** the obvious detectors flag every drip. Tuned on the three fixed examples plus long streams: 0 false positives; 3-sample impulses at -34 dBFS found 20/20, at -40 dBFS 16/20. Building it exposed real defects, all fixed: instant onsets in the models, the limiter's attack, and a full-band reverb tail that turned soft transients into bright splashes (the synthetic IR is now low-passed by absorption: 8/11/14 kHz).
+
+### ADR-015 Stateless windowed rendering
+**Decision:** the engine renders any time window [t0, t1) from the manifest, seed and assets alone. Windows render over [t0 − (reverb length + 1 s), t1 + 10 ms] and are sliced; events are found by a lookback; continuous layers are 60 s segments seeded by index and joined by 4 s equal-power crossfades (10 s and eased since ab-003; sample-exact for sequential takes, ADR-024); drift curves live on an absolute time grid.
+**Why:** endless playback with bounded memory, exact seek/resume, and one code path for fixed and endless pieces. Verified: windowed output equals one-shot output to ~1e-13; resume is bit-exact.
+**Cost:** ~10 % extra work per 30 s window (pre-roll); fixed renders changed slightly because continuous layers are now segmented.
+
+### ADR-016 Endless cycles and calibrated loudness
+**Decision:** an endless manifest's evolution is one cycle; each cycle compiles its own timeline (cycle index in RNG keys). Loudness is calibrated once (first ≤ 300 s) to a constant gain; only the true-peak limiter runs continuously.
+**Why:** structure from the arranger, detail never repeating; no AGC pumping. The validator warns when a cycle doesn't end at its start values.
+
+### ADR-017 Role-staggered transitions
+**Decision:** handing from piece A to B over D seconds: A's events/accents fade out over the first half, textures in the middle, beds last; B's beds fade in first, textures in the middle, events last. Equal-power, each piece at its own calibrated gain, peak ceiling = the stricter of the two.
+**Why:** a plain crossfade sounds like two recordings overlapping; real places change their foreground first and their atmosphere last.
+
+### ADR-018 Repetition scan on band envelopes
+**Decision:** detect reused material by normalised cross-correlation of detrended 20 ms log-envelopes in three bands, ≥ 30 s apart, computed incrementally during streaming (no audio kept).
+**Why:** spectra of steady textures are always similar (useless for loop detection); the fine temporal pattern of events is what listeners recognise. Independent material scores ~0.3–0.5; reused passages ~0.9+ even with other sounds on top.
+
+### ADR-019 Judge renders against the range of several real recordings
+**Decision:** a reference library per scene (≥ 2 real recordings, never used as layer sources); a render is flagged only where a level-independent feature (octave balance, onset rate, envelope modulation, stereo correlation, LRA) falls outside the references' range plus a margin.
+**Why:** two real "wood after rain" recordings differed by up to 29 dB per octave band. One reference would make every difference look like an error.
+
+### ADR-020 Blind, level-matched A/B tests as a static page
+**Decision:** A/B tests are built from a JSON spec into MP3 clips with opaque names, a self-contained listening page (results copied back as JSON) and a private key. Pairs are matched to the quieter clip after peak limiting. Analysis uses exact binomial tests.
+**Why:** no server or accounts needed; works on a phone; "louder is better" and label bias removed by construction.
+
+### ADR-021 Phrase pools and near-repeat policy
+**Decision:** recorded event phrases are drawn from each layer's whole pool (all assets × segments), never reusing a phrase until about half the pool has played. Streams fail on reuse within 120 s; reuse further apart is reported.
+**Why:** the first real-bird stream showed the engine only ever used 10 phrases per bird. Real birds repeat phrase types; what gives a recording away is hearing the same take again soon.
+
+### ADR-022 Audio regression benchmarks
+**Decision:** fixed 120 s renders of each example are measured and compared with committed baselines (tolerances per metric; any check going pass → fail; newly missing layers; reference fit dropping). Intended changes are accepted with `benchmark --update` and reviewed as a diff.
+**Why:** model/engine/mix changes are easy to make and hard to hear in review.
+
+### ADR-023 Recordings first; thresholds from references
+**Decision:** scenes are built from field recordings (beds, textures, animal voices). Synthesis stays in the engine, tested via a frozen fixture (`tests/fixtures/woodland-synthetic.json`), and is used only to fill gaps that pass a listening test. Quality thresholds that judge "naturalness" (10 s jumps, loudness range) are calibrated from the scene's reference recordings, not set by hand. Click detection on recordings looks only where the engine edits (synthesised layers, phrase cuts, segment joins). Continuous recordings can be limited to curator-marked usable regions.
+**Why:** ab-001: the listener identified the real recording in both trials and rated synthesised renders 1/5 although they passed most checks; real recordings fail the hand-set thresholds (10 s jumps 4.4–7.2 LU vs limit 3; LRA 15–18 vs 8; 7–22 natural "clicks"). Rev 7 woodland: 94 % of reference features inside the real range (was 76 %).
+### ADR-024 Sequential playback for a single loved take
+**Decision:** continuous recording layers can set `continuity.order: "sequential"`: the take plays straight through in back-to-back 70 s slices and wraps only after a full pass. Default stays `random` (regions picked at random, avoiding recent ones).
+**Why:** ab-005: the listener singled out one real recording (fs-277466, 285 s) as the sound he wants. As the only bed, random picking produced 38 near repeats in 30 minutes; sequential produces none and halves the loop-point jump (0.52 → 0.26 LU). Using it retires it as a reference (a reference must never be inside the render it judges).
+### ADR-025 Listener preferences live outside the skill
+**Decision:** each listener's tastes are one JSON file in `~/.soundscape/preferences/` (schema `preferences.schema.json`), never inside the skill folder. Each preference quotes the listener, has one rule from a small vocabulary, evidence for and against, and a status (active / tentative / retired). `prefs apply` turns active rules into manifest changes (ceilings, not offsets, so it is idempotent), reports tentative ones only when they would change something, and sends changed pieces back to `review`.
+**Why:** the skill is distributable: installs can be read-only and updates replace the folder. Seven listening rounds on one listener produced tastes ("gentle", "occasional droplet", "no mechanical noise") that took five rounds to learn by hand.
+
+## Known limitations
+
+- **Recordings:** woodland, endless woodland and rain are recordings-only (Freesound previews, lossy). Ocean still renders only its synthesised swell. Rain is 2 dB darker at 4 kHz and narrower than the tent references (71 % of features inside range); awaiting ab-003.
+- **Woodland reference gap:** fs-277466 moved from reference to bed (ADR-024); the remaining woodland reference (ref-554417) is weak (traffic). Find a new independent after-rain reference before the next real-vs-render test.
+- **Looped uploads:** fs-554674 is a 216 s clip looped six times; only its first pass is used (`looped-upload` issue). Check long uploads for loops before cataloguing.
+- **Review sign-off:** woodland, endless woodland and rain now carry Ben's approval. Ocean (and older revisions) carry approvals written by the agent in the director role; new revisions go to `review` until a person signs off.
+- **Stereo:** azimuth via equal-power pan + ITD; rear sources fold forward (slightly darkened); elevation ignored. **Binaural** (`--binaural` or `channels: binaural`) uses a generic structural HRTF (ADR-013); mixes need tuning per output (woodland binaural: gusts 2 dB less audible).
+- Implemented procedural models: `drip.leaf-impact`, `drip.resonant-plop`, `drip.membrane-thud`, `drip.granular-cloud`, `wind.canopy-gust`, `foliage.rustle`, `water.bubble-stream`, `rain.membrane-patter`, `sea.swell-rumble`, `ambience.pink-noise-bed`.
+- `width` evolution and `random-walk` movement are parsed but rendered as static.
+- Loudness targets and the 3 LU/s level-change-rate limit are provisional until calibrated on reference recordings (S10).
+- No generative provider adapter yet (interface only).
+- Rendering is single-threaded, ~8–10x real time at 48 kHz stereo on 2 cores. A real-time host (app/audio worklet) that consumes `Player.read()` blocks isn't built yet.
+- Freesound previews only (no OAuth): lossy, some band-limited. Swap for originals before release.
+- Open listening decision: in the sparser endless woodland, audible gust swells move 10 s loudness by ~4 LU (limit 3). See its review notes.

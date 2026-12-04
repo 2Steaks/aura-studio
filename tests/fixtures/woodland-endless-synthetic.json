@@ -1,0 +1,1573 @@
+{
+  "$schema": "../../schemas/composition.schema.json",
+  "manifest_version": "0.1.0",
+  "id": "woodland-after-rain-endless",
+  "title": "Woodland after rainfall (endless)",
+  "status": "approved",
+  "brief": {
+    "request": "The woodland after rain, but endless, for relaxing to for an hour or more.",
+    "interpretation": "The same saturated broadleaf wood after a heavy shower, held in that state indefinitely: the drips never quite stop, birds come and go, a breezier spell passes through every so often. Nothing builds or resolves; the wood just breathes in slow cycles that never repeat exactly.",
+    "use_context": "relaxation",
+    "must_include": [
+      "continuous forest ambience",
+      "water dripping from leaves",
+      "distant birds",
+      "occasional wind through the canopy",
+      "subtle environmental movement",
+      "natural spatial depth"
+    ],
+    "must_avoid": [
+      "excessive bird activity",
+      "obvious repetition",
+      "artificially uniform rainfall",
+      "abrupt changes in volume",
+      "unnatural sound positioning"
+    ],
+    "assumptions": [
+      "UK temperate broadleaf wood (oak, beech, hazel understorey) in late spring, chosen because the bird species then follow naturally.",
+      "Late afternoon: thrush-family birds sing after rain at this time of day without a full dawn chorus.",
+      "No human sounds, to keep the piece peaceful.",
+      "Endless pieces cannot dry out over time, so drip density cycles gently instead of decaying."
+    ]
+  },
+  "environment": {
+    "name": "Broadleaf wood, small clearing",
+    "biome": "temperate-broadleaf-woodland",
+    "description": "Mature oak and beech with a hazel understorey. The listener stands at the edge of a small clearing on soaked leaf litter. A shallow ditch to the left carries runoff.",
+    "acoustic_space": {
+      "type": "open-forest",
+      "reverb": {
+        "rt60_s": 1.4,
+        "pre_delay_ms": 18,
+        "early_reflections": "sparse",
+        "diffuseness": 0.85
+      },
+      "absorption": "high",
+      "ground": "wet leaf litter and moss; absorbent, no hard reflections",
+      "notes": "Trunks scatter rather than reflect: long, diffuse, low-level tail with no discrete echoes. Starting values; tune against reference recordings."
+    },
+    "listener": {
+      "position": "edge of a small clearing",
+      "height_m": 1.7,
+      "orientation": "facing into the clearing"
+    },
+    "sound_sources": [
+      {
+        "id": "forest-air",
+        "name": "Distant forest air and far-off diffuse ambience",
+        "category": "geophony",
+        "zone": "all-around",
+        "behaviour": "continuous",
+        "plausibility": "Every wood has a low, diffuse ambience of distant air movement and far leaf rustle.",
+        "activity": "Always present; very low level after rain as wind has dropped.",
+        "frequency_range_hz": [
+          60,
+          6000
+        ]
+      },
+      {
+        "id": "canopy-drip-wash",
+        "name": "Dense mass of distant drips from the canopy",
+        "category": "geophony",
+        "zone": "mid",
+        "behaviour": "continuous",
+        "plausibility": "After heavy rain, thousands of leaves shed water; at distance this fuses into a soft, irregular wash.",
+        "activity": "Strongest immediately after rain; decays over tens of minutes.",
+        "frequency_range_hz": [
+          800,
+          10000
+        ]
+      },
+      {
+        "id": "leaf-drips",
+        "name": "Individual drips onto leaves and leaf litter",
+        "category": "geophony",
+        "zone": "near",
+        "behaviour": "intermittent",
+        "plausibility": "Water collecting on leaf tips falls onto lower leaves, ferns and litter close to the listener.",
+        "activity": "Irregular; bursts when wind shakes branches.",
+        "frequency_range_hz": [
+          400,
+          12000
+        ]
+      },
+      {
+        "id": "puddle-drips",
+        "name": "Drips into a small puddle",
+        "category": "geophony",
+        "zone": "near",
+        "behaviour": "intermittent",
+        "plausibility": "Water pools in hollows after heavy rain; drips into it have a pitched, resonant plop.",
+        "activity": "Sparse; a few per minute from one overhanging branch.",
+        "frequency_range_hz": [
+          300,
+          6000
+        ]
+      },
+      {
+        "id": "runoff-trickle",
+        "name": "Runoff trickling along a ditch",
+        "category": "geophony",
+        "zone": "mid",
+        "behaviour": "continuous",
+        "plausibility": "Heavy rain drains through ditches for some time after it stops.",
+        "activity": "Steady, slowly weakening.",
+        "frequency_range_hz": [
+          200,
+          8000
+        ]
+      },
+      {
+        "id": "canopy-wind",
+        "name": "Wind gusts moving through the canopy",
+        "category": "geophony",
+        "zone": "far",
+        "behaviour": "intermittent",
+        "plausibility": "After a front passes, wind often arrives in occasional gusts rather than a steady blow.",
+        "activity": "Roughly one soft gust every one to two minutes, travelling across the canopy.",
+        "frequency_range_hz": [
+          80,
+          5000
+        ]
+      },
+      {
+        "id": "robin-song",
+        "name": "European robin song, distant",
+        "category": "biophony",
+        "zone": "far",
+        "behaviour": "intermittent",
+        "plausibility": "Robins sing through the day and readily resume after rain; common in UK woodland.",
+        "activity": "Phrases of a few seconds in short bouts, with long silences.",
+        "frequency_range_hz": [
+          2000,
+          8000
+        ]
+      },
+      {
+        "id": "blackbird-song",
+        "name": "Common blackbird song, distant",
+        "category": "biophony",
+        "zone": "far",
+        "behaviour": "intermittent",
+        "plausibility": "Blackbirds sing in late spring afternoons and evenings, notably after rain.",
+        "activity": "Mellow phrases with pauses; one bird, far away.",
+        "frequency_range_hz": [
+          1500,
+          5000
+        ]
+      },
+      {
+        "id": "woodpigeon-coo",
+        "name": "Wood pigeon cooing, very distant",
+        "category": "biophony",
+        "zone": "far",
+        "behaviour": "episodic",
+        "plausibility": "Ubiquitous in UK woods; its low five-note coo is a quiet, characterful soundmark.",
+        "activity": "Rare; one phrase every few minutes.",
+        "frequency_range_hz": [
+          250,
+          1200
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "sound": "falling rain",
+        "reason": "Contradicts 'after rainfall'. Drips must read as residue, not rain."
+      },
+      {
+        "sound": "thunder",
+        "reason": "Storm has passed; also breaks the peaceful brief."
+      },
+      {
+        "sound": "dawn chorus / many bird species",
+        "reason": "Brief forbids excessive bird activity; late afternoon has no chorus."
+      },
+      {
+        "sound": "buzzing insects",
+        "reason": "Cool and wet after heavy rain; insects are largely inactive."
+      },
+      {
+        "sound": "owls",
+        "reason": "Wrong time of day."
+      },
+      {
+        "sound": "traffic, aircraft, voices",
+        "reason": "Anthrophony breaks the peaceful, immersive intent."
+      }
+    ]
+  },
+  "time_and_weather": {
+    "time_of_day": "afternoon",
+    "season": "spring",
+    "region": "southern England",
+    "weather": {
+      "condition": "post-rain",
+      "precipitation_intensity": 0,
+      "ground_wetness": 0.95,
+      "wind": {
+        "mean_speed_ms": 2,
+        "gustiness": 0.4
+      },
+      "temperature_c": 13
+    }
+  },
+  "mood": {
+    "descriptors": [
+      "peaceful",
+      "fresh",
+      "hushed",
+      "spacious",
+      "gently alive"
+    ],
+    "energy": 0.2,
+    "tension": 0.05,
+    "brightness": 0.45,
+    "notes": "Close detail (drips) gives intimacy; distant birds give space. Nothing should startle."
+  },
+  "duration": {
+    "mode": "endless",
+    "cycle_seconds": 900
+  },
+  "seed": 20261130,
+  "layers": [
+    {
+      "id": "bed-forest-air",
+      "name": "Forest air bed",
+      "role": "bed",
+      "behaviour": "continuous",
+      "source_ref": "forest-air",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "quiet deciduous forest ambience no wind no birds",
+          "tags": [
+            "forest",
+            "ambience",
+            "quiet",
+            "stereo"
+          ],
+          "exclude_tags": [
+            "rain",
+            "traffic",
+            "voices",
+            "wind-heavy"
+          ]
+        },
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "stereo",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 240,
+          "max_noise_floor_dbfs": -70
+        },
+        "fallbacks": [
+          {
+            "type": "procedural",
+            "model": "ambience.pink-noise-bed",
+            "parameters": {
+              "tilt_db_per_octave": -1.5,
+              "lowpass_hz": 5000,
+              "slow_modulation_depth_db": 1.5,
+              "highpass_hz": 120
+            }
+          }
+        ]
+      },
+      "spatial": {
+        "zone": "far",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 60,
+          "max": 200
+        },
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -20
+      },
+      "continuity": {
+        "min_unique_material_s": 240,
+        "crossfade_s": 8,
+        "gain_drift_db": 1.5,
+        "drift_period_s": {
+          "dist": "uniform",
+          "min": 40,
+          "max": 90
+        }
+      },
+      "processing": {
+        "highpass_hz": 40,
+        "lowpass_hz": 7000,
+        "reverb_send": 0.2
+      },
+      "rationale": "Sets the noise floor and sense of a large space. Without it, drips sound like they're in a studio."
+    },
+    {
+      "id": "texture-canopy-drip-wash",
+      "name": "Canopy drip wash",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "canopy-drip-wash",
+      "source": {
+        "type": "hybrid",
+        "combine": "sum",
+        "rationale": "Recordings give organic irregularity; a granular procedural layer adds density control so the wash can thin out over the piece without a crossfade to new material.",
+        "components": [
+          {
+            "source": {
+              "type": "recording",
+              "search": {
+                "text": "forest dripping after rain distant drips",
+                "tags": [
+                  "drips",
+                  "forest",
+                  "after-rain"
+                ],
+                "exclude_tags": [
+                  "rain",
+                  "storm"
+                ]
+              },
+              "requirements": {
+                "min_sample_rate": 48000,
+                "channels": "stereo",
+                "licence": [
+                  "CC0",
+                  "CC-BY",
+                  "owned"
+                ],
+                "min_duration_s": 120
+              }
+            },
+            "gain_db": 0,
+            "purpose": "organic irregularity"
+          },
+          {
+            "source": {
+              "type": "procedural",
+              "model": "drip.granular-cloud",
+              "parameters": {
+                "grains_per_second": {
+                  "dist": "uniform",
+                  "min": 15,
+                  "max": 40
+                },
+                "grain_pitch_hz": {
+                  "dist": "truncnorm",
+                  "mean": 2500,
+                  "std": 900,
+                  "min": 900,
+                  "max": 6000
+                },
+                "rate_modulation_depth": 0.5,
+                "rate_modulation_period_s": {
+                  "dist": "uniform",
+                  "min": 20,
+                  "max": 60
+                }
+              }
+            },
+            "gain_db": -6,
+            "band_hz": [
+              1000,
+              9000
+            ],
+            "purpose": "controllable density"
+          }
+        ]
+      },
+      "spatial": {
+        "zone": "mid",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 15,
+          "max": 50
+        },
+        "azimuth_deg": 0,
+        "elevation_deg": {
+          "dist": "uniform",
+          "min": 10,
+          "max": 40
+        },
+        "width": 0.9,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -21
+      },
+      "continuity": {
+        "min_unique_material_s": 120,
+        "crossfade_s": 6,
+        "gain_drift_db": 2,
+        "drift_period_s": {
+          "dist": "uniform",
+          "min": 20,
+          "max": 50
+        }
+      },
+      "processing": {
+        "highpass_hz": 600,
+        "lowpass_hz": 9000,
+        "reverb_send": 0.35
+      },
+      "constraints": {
+        "frequency_band_hz": [
+          800,
+          9000
+        ]
+      },
+      "rationale": "Says 'the whole wood is dripping' without placing every drip. Its slow density modulation prevents the uniform-rain feel the brief forbids."
+    },
+    {
+      "id": "texture-runoff-trickle",
+      "name": "Runoff trickle in ditch",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "runoff-trickle",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "small trickle of water in ditch close",
+          "tags": [
+            "trickle",
+            "water",
+            "small",
+            "stream"
+          ],
+          "exclude_tags": [
+            "river",
+            "waterfall",
+            "rapids"
+          ]
+        },
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "any",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 90
+        },
+        "fallbacks": [
+          {
+            "type": "procedural",
+            "model": "water.bubble-stream",
+            "parameters": {
+              "bubbles_per_second": {
+                "dist": "uniform",
+                "min": 20,
+                "max": 60
+              },
+              "bubble_radius_mm": {
+                "dist": "truncnorm",
+                "mean": 3,
+                "std": 1.2,
+                "min": 1,
+                "max": 8
+              }
+            }
+          }
+        ]
+      },
+      "spatial": {
+        "zone": "mid",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 10,
+          "max": 14
+        },
+        "azimuth_deg": -70,
+        "elevation_deg": -10,
+        "width": 0.3,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -30
+      },
+      "continuity": {
+        "min_unique_material_s": 90,
+        "crossfade_s": 4,
+        "gain_drift_db": 1,
+        "drift_period_s": {
+          "dist": "uniform",
+          "min": 30,
+          "max": 70
+        }
+      },
+      "processing": {
+        "highpass_hz": 250,
+        "lowpass_hz": 8000,
+        "reverb_send": 0.3
+      },
+      "constraints": {
+        "frequency_band_hz": [
+          250,
+          8000
+        ]
+      },
+      "rationale": "A fixed, off-centre anchor that gives the stereo field a landmark and tells the story of recent rain. Kept low so it never becomes 'a stream'."
+    },
+    {
+      "id": "event-leaf-drips",
+      "name": "Near leaf drips",
+      "role": "event",
+      "behaviour": "intermittent",
+      "source_ref": "leaf-drips",
+      "source": {
+        "type": "procedural",
+        "model": "drip.leaf-impact",
+        "parameters": {
+          "surface": "broad-leaf",
+          "impact_decay_ms": {
+            "dist": "uniform",
+            "min": 20,
+            "max": 90
+          },
+          "resonance_hz": {
+            "dist": "truncnorm",
+            "mean": 1800,
+            "std": 600,
+            "min": 600,
+            "max": 4500
+          },
+          "drop_size_mm": {
+            "dist": "truncnorm",
+            "mean": 4,
+            "std": 1,
+            "min": 2,
+            "max": 6
+          }
+        },
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "mono"
+        },
+        "fallbacks": [
+          {
+            "type": "recording",
+            "search": {
+              "text": "single water drip on leaf close up",
+              "tags": [
+                "drip",
+                "leaf",
+                "single",
+                "close"
+              ]
+            },
+            "requirements": {
+              "min_sample_rate": 48000,
+              "channels": "mono",
+              "licence": [
+                "CC0",
+                "CC-BY",
+                "owned"
+              ]
+            }
+          }
+        ]
+      },
+      "spatial": {
+        "zone": "near",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 1,
+          "max": 8
+        },
+        "azimuth_deg": {
+          "dist": "uniform",
+          "min": -170,
+          "max": 170
+        },
+        "elevation_deg": {
+          "dist": "uniform",
+          "min": -30,
+          "max": 20
+        },
+        "width": 0,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": {
+          "dist": "truncnorm",
+          "mean": -18,
+          "std": 4,
+          "min": -28,
+          "max": -13
+        }
+      },
+      "timing": {
+        "events_per_minute": {
+          "dist": "uniform",
+          "min": 8,
+          "max": 16
+        },
+        "pattern": "poisson",
+        "min_gap_s": 0.15,
+        "event_duration_s": {
+          "dist": "uniform",
+          "min": 0.08,
+          "max": 0.4
+        }
+      },
+      "variation": {
+        "min_variants": 24,
+        "no_repeat_within": 12,
+        "pitch_semitones": {
+          "dist": "uniform",
+          "min": -3,
+          "max": 3
+        },
+        "gain_jitter_db": {
+          "dist": "uniform",
+          "min": -3,
+          "max": 3
+        }
+      },
+      "processing": {
+        "highpass_hz": 300,
+        "reverb_send": 0.2
+      },
+      "constraints": {
+        "max_simultaneous": 3,
+        "frequency_band_hz": [
+          400,
+          12000
+        ]
+      },
+      "rationale": "The intimate foreground. Every drip is synthesised fresh, so no two are identical, which is what makes 'obvious repetition' impossible here."
+    },
+    {
+      "id": "event-puddle-drips",
+      "name": "Puddle drips",
+      "role": "event",
+      "behaviour": "intermittent",
+      "source_ref": "puddle-drips",
+      "source": {
+        "type": "procedural",
+        "model": "drip.resonant-plop",
+        "parameters": {
+          "bubble_resonance_hz": {
+            "dist": "truncnorm",
+            "mean": 1100,
+            "std": 250,
+            "min": 600,
+            "max": 1800
+          },
+          "pitch_glide_ratio": {
+            "dist": "uniform",
+            "min": 1.1,
+            "max": 1.5
+          },
+          "decay_ms": {
+            "dist": "uniform",
+            "min": 40,
+            "max": 120
+          }
+        },
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "mono"
+        },
+        "fallbacks": [
+          {
+            "type": "recording",
+            "search": {
+              "text": "water drop into puddle plop",
+              "tags": [
+                "drop",
+                "puddle",
+                "plop"
+              ]
+            },
+            "requirements": {
+              "licence": [
+                "CC0",
+                "CC-BY",
+                "owned"
+              ]
+            }
+          }
+        ]
+      },
+      "spatial": {
+        "zone": "near",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 3,
+          "max": 4
+        },
+        "azimuth_deg": {
+          "dist": "uniform",
+          "min": 30,
+          "max": 40
+        },
+        "elevation_deg": -25,
+        "width": 0,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": {
+          "dist": "uniform",
+          "min": -27,
+          "max": -21
+        }
+      },
+      "timing": {
+        "events_per_minute": {
+          "dist": "uniform",
+          "min": 2,
+          "max": 5
+        },
+        "pattern": "jittered-periodic",
+        "min_gap_s": 4,
+        "event_duration_s": {
+          "dist": "uniform",
+          "min": 0.1,
+          "max": 0.3
+        }
+      },
+      "variation": {
+        "min_variants": 12,
+        "no_repeat_within": 6,
+        "pitch_semitones": {
+          "dist": "uniform",
+          "min": -1.5,
+          "max": 1.5
+        }
+      },
+      "processing": {
+        "highpass_hz": 250,
+        "reverb_send": 0.15
+      },
+      "rationale": "One fixed spot that drips semi-regularly, as a single overhanging branch does. The pitched plop is a small, recognisable 'place' in the scene. Fixed azimuth is deliberate: real puddles don't move."
+    },
+    {
+      "id": "event-canopy-gusts",
+      "name": "Canopy wind gusts",
+      "role": "event",
+      "behaviour": "intermittent",
+      "source_ref": "canopy-wind",
+      "source": {
+        "type": "hybrid",
+        "combine": "spectral-split",
+        "rationale": "Procedural wind gives a controllable gust envelope; a recorded leaf-rustle layer supplies the high-frequency detail synthesis struggles with.",
+        "components": [
+          {
+            "source": {
+              "type": "procedural",
+              "model": "wind.canopy-gust",
+              "parameters": {
+                "gust_attack_s": {
+                  "dist": "uniform",
+                  "min": 4,
+                  "max": 7
+                },
+                "gust_release_s": {
+                  "dist": "uniform",
+                  "min": 6,
+                  "max": 11
+                },
+                "turbulence": 0.4,
+                "band_centre_hz": {
+                  "dist": "uniform",
+                  "min": 700,
+                  "max": 1400
+                }
+              }
+            },
+            "gain_db": 0,
+            "band_hz": [
+              150,
+              3000
+            ],
+            "purpose": "body and envelope"
+          },
+          {
+            "source": {
+              "type": "recording",
+              "search": {
+                "text": "wind in deciduous tree leaves rustle gentle",
+                "tags": [
+                  "wind",
+                  "leaves",
+                  "rustle",
+                  "trees"
+                ],
+                "exclude_tags": [
+                  "storm",
+                  "microphone-wind"
+                ]
+              },
+              "requirements": {
+                "min_sample_rate": 48000,
+                "licence": [
+                  "CC0",
+                  "CC-BY",
+                  "owned"
+                ],
+                "min_duration_s": 20
+              },
+              "fallbacks": [
+                {
+                  "type": "procedural",
+                  "model": "foliage.rustle",
+                  "parameters": {
+                    "grains_per_second_max": 900
+                  }
+                }
+              ]
+            },
+            "gain_db": 0,
+            "band_hz": [
+              1500,
+              9000
+            ],
+            "purpose": "leaf detail"
+          }
+        ]
+      },
+      "spatial": {
+        "zone": "far",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 30,
+          "max": 80
+        },
+        "azimuth_deg": {
+          "dist": "uniform",
+          "min": -120,
+          "max": 120
+        },
+        "elevation_deg": {
+          "dist": "uniform",
+          "min": 15,
+          "max": 45
+        },
+        "width": 0.7,
+        "movement": {
+          "type": "drift",
+          "speed_deg_per_s": {
+            "dist": "uniform",
+            "min": 3,
+            "max": 10
+          }
+        }
+      },
+      "level": {
+        "gain_db": {
+          "dist": "uniform",
+          "min": -26,
+          "max": -20
+        }
+      },
+      "timing": {
+        "events_per_minute": {
+          "dist": "uniform",
+          "min": 0.4,
+          "max": 1
+        },
+        "pattern": "poisson",
+        "min_gap_s": 35,
+        "event_duration_s": {
+          "dist": "uniform",
+          "min": 10,
+          "max": 18
+        },
+        "fade_in_s": 3
+      },
+      "variation": {
+        "min_variants": 8,
+        "no_repeat_within": 4,
+        "lowpass_hz": {
+          "dist": "uniform",
+          "min": 4000,
+          "max": 9000
+        }
+      },
+      "triggers": [
+        {
+          "layer": "event-leaf-drips",
+          "probability": 0.8,
+          "delay_s": {
+            "dist": "uniform",
+            "min": 1.5,
+            "max": 4
+          },
+          "count": {
+            "dist": "uniform",
+            "min": 3,
+            "max": 7
+          }
+        }
+      ],
+      "processing": {
+        "highpass_hz": 60,
+        "lowpass_hz": 9000,
+        "reverb_send": 0.45
+      },
+      "rationale": "Movement and life. Gusts travel across the canopy (drift) and shake loose a burst of near drips a moment later: cause and effect is what makes an environment feel real."
+    },
+    {
+      "id": "event-robin",
+      "name": "Distant robin",
+      "role": "event",
+      "behaviour": "intermittent",
+      "source_ref": "robin-song",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "european robin song Erithacus rubecula distant woodland",
+          "tags": [
+            "robin",
+            "erithacus-rubecula",
+            "birdsong"
+          ],
+          "exclude_tags": [
+            "dawn-chorus",
+            "multiple-species"
+          ]
+        },
+        "requirements": {
+          "min_sample_rate": 44100,
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "max_noise_floor_dbfs": -60
+        }
+      },
+      "spatial": {
+        "zone": "far",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 50,
+          "max": 90
+        },
+        "azimuth_deg": {
+          "dist": "uniform",
+          "min": 40,
+          "max": 75
+        },
+        "elevation_deg": {
+          "dist": "uniform",
+          "min": 10,
+          "max": 25
+        },
+        "width": 0.1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": {
+          "dist": "uniform",
+          "min": -25,
+          "max": -20
+        }
+      },
+      "timing": {
+        "events_per_minute": {
+          "dist": "uniform",
+          "min": 0.8,
+          "max": 1.6
+        },
+        "pattern": "clustered",
+        "cluster": {
+          "size": {
+            "dist": "choose",
+            "choices": [
+              1,
+              2,
+              3
+            ]
+          },
+          "gap_s": {
+            "dist": "uniform",
+            "min": 4,
+            "max": 9
+          }
+        },
+        "min_gap_s": 3,
+        "event_duration_s": {
+          "dist": "uniform",
+          "min": 2,
+          "max": 4
+        }
+      },
+      "variation": {
+        "min_variants": 10,
+        "no_repeat_within": 6,
+        "gain_jitter_db": {
+          "dist": "uniform",
+          "min": -2,
+          "max": 2
+        }
+      },
+      "processing": {
+        "highpass_hz": 1500,
+        "lowpass_hz": 7000,
+        "reverb_send": 0.5
+      },
+      "constraints": {
+        "avoid_overlap_with": [
+          "event-blackbird"
+        ],
+        "frequency_band_hz": [
+          2000,
+          8000
+        ]
+      },
+      "rationale": "One bird, one territory: the robin stays on the right at a fixed distance. Bouts with silences sound like a real bird, not a loop."
+    },
+    {
+      "id": "event-blackbird",
+      "name": "Distant blackbird",
+      "role": "event",
+      "behaviour": "intermittent",
+      "source_ref": "blackbird-song",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "common blackbird song Turdus merula distant",
+          "tags": [
+            "blackbird",
+            "turdus-merula",
+            "birdsong"
+          ],
+          "exclude_tags": [
+            "alarm-call",
+            "dawn-chorus"
+          ]
+        },
+        "requirements": {
+          "min_sample_rate": 44100,
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "max_noise_floor_dbfs": -60
+        }
+      },
+      "spatial": {
+        "zone": "far",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 80,
+          "max": 140
+        },
+        "azimuth_deg": {
+          "dist": "uniform",
+          "min": -110,
+          "max": -80
+        },
+        "elevation_deg": {
+          "dist": "uniform",
+          "min": 10,
+          "max": 20
+        },
+        "width": 0.1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": {
+          "dist": "uniform",
+          "min": -28,
+          "max": -23
+        }
+      },
+      "timing": {
+        "events_per_minute": {
+          "dist": "uniform",
+          "min": 0.5,
+          "max": 1.2
+        },
+        "pattern": "clustered",
+        "cluster": {
+          "size": {
+            "dist": "choose",
+            "choices": [
+              1,
+              2
+            ]
+          },
+          "gap_s": {
+            "dist": "uniform",
+            "min": 6,
+            "max": 12
+          }
+        },
+        "min_gap_s": 5,
+        "event_duration_s": {
+          "dist": "uniform",
+          "min": 2,
+          "max": 4
+        }
+      },
+      "variation": {
+        "min_variants": 8,
+        "no_repeat_within": 5
+      },
+      "processing": {
+        "highpass_hz": 1200,
+        "lowpass_hz": 6000,
+        "reverb_send": 0.55
+      },
+      "constraints": {
+        "avoid_overlap_with": [
+          "event-robin"
+        ],
+        "frequency_band_hz": [
+          1500,
+          5000
+        ]
+      },
+      "rationale": "A second, further voice on the opposite side gives depth and a call-and-response feel. Two birds total keeps activity well short of 'excessive'."
+    },
+    {
+      "id": "accent-woodpigeon",
+      "name": "Very distant wood pigeon",
+      "role": "accent",
+      "behaviour": "intermittent",
+      "source_ref": "woodpigeon-coo",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "wood pigeon cooing Columba palumbus distant",
+          "tags": [
+            "woodpigeon",
+            "columba-palumbus",
+            "coo"
+          ]
+        },
+        "requirements": {
+          "min_sample_rate": 44100,
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ]
+        }
+      },
+      "spatial": {
+        "zone": "far",
+        "distance_m": {
+          "dist": "uniform",
+          "min": 120,
+          "max": 200
+        },
+        "azimuth_deg": {
+          "dist": "uniform",
+          "min": 140,
+          "max": 170
+        },
+        "elevation_deg": 15,
+        "width": 0.15,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": {
+          "dist": "uniform",
+          "min": -30,
+          "max": -26
+        }
+      },
+      "timing": {
+        "events_per_minute": {
+          "dist": "uniform",
+          "min": 0.15,
+          "max": 0.35
+        },
+        "pattern": "poisson",
+        "min_gap_s": 90,
+        "event_duration_s": {
+          "dist": "uniform",
+          "min": 3,
+          "max": 5
+        }
+      },
+      "variation": {
+        "min_variants": 4,
+        "no_repeat_within": 3
+      },
+      "processing": {
+        "highpass_hz": 200,
+        "lowpass_hz": 3500,
+        "reverb_send": 0.6
+      },
+      "constraints": {
+        "avoid_overlap_with": [
+          "event-robin",
+          "event-blackbird"
+        ]
+      },
+      "rationale": "A low, far-behind voice that fills the bottom of the bird register and the space behind the listener. Rare on purpose: once or twice in five minutes."
+    }
+  ],
+  "evolution": {
+    "phases": [
+      {
+        "id": "steady",
+        "start_s": 0,
+        "end_s": 240,
+        "description": "Baseline: steady drips, occasional birds and gusts."
+      },
+      {
+        "id": "breezier",
+        "start_s": 240,
+        "end_s": 480,
+        "description": "A breezier spell: more gusts, more drips shaken down.",
+        "modulations": [
+          {
+            "layer": "event-canopy-gusts",
+            "parameter": "events_per_minute_scale",
+            "to": 1.8,
+            "ramp_s": 90,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "event-leaf-drips",
+            "parameter": "events_per_minute_scale",
+            "to": 1.25,
+            "ramp_s": 90,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "texture-canopy-drip-wash",
+            "parameter": "gain_db",
+            "to": -20,
+            "ramp_s": 90,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "birds-return",
+        "start_s": 480,
+        "end_s": 720,
+        "description": "Wind eases; birds more active.",
+        "modulations": [
+          {
+            "layer": "event-canopy-gusts",
+            "parameter": "events_per_minute_scale",
+            "to": 1.0,
+            "ramp_s": 120,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "event-robin",
+            "parameter": "events_per_minute_scale",
+            "to": 1.4,
+            "ramp_s": 90,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "event-blackbird",
+            "parameter": "events_per_minute_scale",
+            "to": 1.4,
+            "ramp_s": 90,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "event-leaf-drips",
+            "parameter": "events_per_minute_scale",
+            "to": 0.85,
+            "ramp_s": 120,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "texture-canopy-drip-wash",
+            "parameter": "gain_db",
+            "to": -22,
+            "ramp_s": 120,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "settle",
+        "start_s": 720,
+        "end_s": 900,
+        "description": "Back to baseline so the cycle joins invisibly.",
+        "modulations": [
+          {
+            "layer": "event-robin",
+            "parameter": "events_per_minute_scale",
+            "to": 1.0,
+            "ramp_s": 150,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "event-blackbird",
+            "parameter": "events_per_minute_scale",
+            "to": 1.0,
+            "ramp_s": 150,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "event-leaf-drips",
+            "parameter": "events_per_minute_scale",
+            "to": 1.0,
+            "ramp_s": 150,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "texture-canopy-drip-wash",
+            "parameter": "gain_db",
+            "to": -21,
+            "ramp_s": 150,
+            "curve": "s-curve"
+          }
+        ]
+      }
+    ]
+  },
+  "mix": {
+    "target_integrated_lufs": -24,
+    "lufs_tolerance_db": 1,
+    "max_true_peak_dbtp": -1,
+    "max_loudness_range_lu": 8,
+    "output": {
+      "channels": "stereo",
+      "sample_rate": 48000,
+      "bit_depth": 24
+    },
+    "master": {
+      "highpass_hz": 30,
+      "lowpass_hz": 16000,
+      "spectral_tilt_db_per_octave": -0.5
+    },
+    "frequency_plan": [
+      {
+        "band_hz": [
+          40,
+          400
+        ],
+        "owners": [
+          "bed-forest-air",
+          "event-canopy-gusts",
+          "accent-woodpigeon"
+        ],
+        "notes": "Keep sparse; low end is what fatigues on long listens."
+      },
+      {
+        "band_hz": [
+          400,
+          2000
+        ],
+        "owners": [
+          "event-leaf-drips",
+          "event-puddle-drips",
+          "texture-runoff-trickle"
+        ],
+        "notes": "Foreground detail lives here."
+      },
+      {
+        "band_hz": [
+          2000,
+          8000
+        ],
+        "owners": [
+          "event-robin",
+          "event-blackbird",
+          "texture-canopy-drip-wash"
+        ],
+        "notes": "Birds and wash share this band; wash ducks implicitly by being lower and wider."
+      }
+    ]
+  },
+  "quality": {
+    "dimension_targets": {
+      "fidelity": 4,
+      "coherence": 4.2,
+      "spatial_realism": 4,
+      "temporal_realism": 4,
+      "listening_comfort": 4.3
+    },
+    "avoid": [
+      "any sound that reads as falling rain",
+      "more than two bird species audible at once",
+      "a drip pattern that sounds periodic",
+      "level jumps greater than 3 LU short-term between adjacent 10 s windows",
+      "birds moving position between phrases"
+    ],
+    "checks": [
+      {
+        "id": "integrated-loudness",
+        "description": "Integrated loudness on target",
+        "metric": "integrated_lufs_abs_error",
+        "threshold": 1,
+        "comparison": "<="
+      },
+      {
+        "id": "true-peak",
+        "description": "No true-peak overs",
+        "metric": "true_peak_dbtp",
+        "threshold": -1,
+        "comparison": "<="
+      },
+      {
+        "id": "no-abrupt-level",
+        "description": "No abrupt loudness changes between adjacent 10 s windows",
+        "metric": "max_short_term_lufs_delta_10s",
+        "threshold": 3,
+        "comparison": "<="
+      },
+      {
+        "id": "no-clicks",
+        "description": "No clicks at loop/crossfade points",
+        "metric": "click_count",
+        "threshold": 0,
+        "comparison": "=="
+      },
+      {
+        "id": "drip-aperiodicity",
+        "description": "Drip onsets irregular (CV ~1 = random, ~0 = periodic)",
+        "metric": "onset_interval_cv",
+        "threshold": 0.5,
+        "comparison": ">=",
+        "layer": "event-leaf-drips"
+      },
+      {
+        "id": "bird-density",
+        "description": "Bird activity stays modest",
+        "metric": "bird_active_fraction",
+        "threshold": 0.25,
+        "comparison": "<="
+      },
+      {
+        "id": "drips-audible",
+        "description": "Foreground drips clearly audible over the beds",
+        "layer": "event-leaf-drips",
+        "metric": "event_to_masker_db",
+        "threshold": 6,
+        "comparison": ">="
+      },
+      {
+        "id": "gusts-audible",
+        "description": "Gusts perceptible as a swell in the texture, not dominating it (brief: 'subtle movement')",
+        "layer": "event-canopy-gusts",
+        "metric": "event_to_masker_db",
+        "threshold": -4,
+        "comparison": ">="
+      },
+      {
+        "id": "cycle-seam",
+        "description": "Cycle boundary no louder/quieter jump than ordinary moments: seam delta minus the 95th percentile of other 3 s boundary deltas (streams only)",
+        "metric": "cycle_seam_excess_lu",
+        "threshold": 0.5,
+        "comparison": "<="
+      },
+      {
+        "id": "no-repetition",
+        "description": "No reused passage within 2 minutes of its first use (repetition scan). Distant reuse of a short recorded phrase is reported, not failed.",
+        "metric": "near_repeat_count",
+        "threshold": 0,
+        "comparison": "=="
+      },
+      {
+        "id": "birds-audible",
+        "description": "Distant robin audible but soft: not far under the scene",
+        "layer": "event-robin",
+        "metric": "event_to_masker_db",
+        "threshold": -4,
+        "comparison": ">="
+      }
+    ]
+  },
+  "provenance": {
+    "created_by": "soundscape-director",
+    "created_at": "2026-12-01T08:00:00Z",
+    "revision": 6,
+    "parent_id": "woodland-after-rain",
+    "contributors": [
+      {
+        "skill": "soundscape-director",
+        "sections": [
+          "brief",
+          "mood",
+          "duration",
+          "seed",
+          "quality"
+        ]
+      },
+      {
+        "skill": "environment-designer",
+        "sections": [
+          "environment",
+          "time_and_weather"
+        ]
+      },
+      {
+        "skill": "composition-arranger",
+        "sections": [
+          "layers",
+          "evolution",
+          "mix"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "approved",
+        "revision": 1,
+        "notes": "Derived from woodland-after-rain rev 4 (same layers and levels). Evolution rewritten as a 15-minute cycle that returns to its start; drying-out arc removed because an endless piece can't progress forever. Provisional level-change-rate check dropped pending calibration."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "approved",
+        "revision": 2,
+        "notes": "Bird layers accept 44.1 kHz material: they are far, low-passed at 3.5-7 kHz, and Freesound previews are 44.1 kHz. Nothing above 7 kHz is lost."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "approved",
+        "revision": 3,
+        "notes": "Cycle-seam check now relative: a 1-hour stream showed 1-2.3 LU 3 s deltas at seams, but ordinary moments vary as much (gusts, drip showers). The seam must not stand out from them."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "approved",
+        "revision": 4,
+        "notes": "Endless mix: drip wash +2 dB for a steadier saturated bed. Gusts kept at the fixed piece's level (-26 to -20 dB). Known conflict, needs a listening decision: in this sparser endless scene any audible gust swell (plus the drip shower it triggers) moves 10 s loudness by ~4 LU, over the 3 LU 'no-abrupt-level' limit; lowering gusts until it passes makes them inaudible (-5 dB vs -4 target). The swells take 4-7 s to rise, so they are large rather than abrupt."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "approved",
+        "revision": 5,
+        "notes": "First render with real bird recordings (Freesound previews, CC0/CC-BY): robin -8.2, blackbird -9.3, wood pigeon -13.1 dB under the scene, i.e. effectively inaudible. Robin and blackbird +5 dB, pigeon +5 dB; added a birds-audible check (robin >= -4 dB)."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "approved",
+        "revision": 6,
+        "notes": "With real bird recordings the repetition scan finds reused phrases. Phrase reuse minutes apart is how real birds behave; reuse within 2 minutes is the tell. Check changed to near repeats (< 120 s) = 0; the engine now spreads phrases across each bird's whole pool."
+      }
+    ]
+  }
+}

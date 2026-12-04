@@ -1,0 +1,183 @@
+{
+  "test": "ab-005",
+  "trials": {
+    "switch-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/6ae8a6f622.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 40,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/71b0c18b5a.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 9,
+        "start_s": 50,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-236954",
+          "fs-414098",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979",
+          "fs-623011"
+        ],
+        "lufs": -23.0,
+        "label": "render woodland-endless rev 9, base switch 414098 -> 623011 at 60-70 s"
+      }
+    },
+    "switch-2": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/4cad61621d.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/c6bf719fc5.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 9,
+        "start_s": 110,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-236954",
+          "fs-414098",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979",
+          "fs-623011"
+        ],
+        "lufs": -23.0,
+        "label": "render woodland-endless rev 9, base switch 623011 -> 236954 at 120-130 s"
+      }
+    },
+    "polish-bed": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/ab45a0d636.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 180,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/2b9bc47b0f.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 9,
+        "start_s": 140,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-236954",
+          "fs-414098",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979",
+          "fs-623011"
+        ],
+        "lufs": -23.0,
+        "label": "render woodland-endless rev 9, inside 236954"
+      }
+    },
+    "loop-point": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/271a4c1bb8.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 230,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/c48175e4da.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 9,
+        "start_s": 885,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-236954",
+          "fs-414098",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979",
+          "fs-623011"
+        ],
+        "lufs": -23.0,
+        "label": "render woodland-endless rev 9, spans the 900 s cycle seam"
+      }
+    },
+    "gentle-vs-rev8": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/4081c6fa02.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 9,
+        "start_s": 200,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-236954",
+          "fs-414098",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979",
+          "fs-623011"
+        ],
+        "lufs": -23.0,
+        "label": "rev 9 (calm base, occasional drops)"
+      },
+      "b": {
+        "file": "clips/c2b099f45a.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 8,
+        "start_s": 200,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-326444",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "lufs": -23.0,
+        "label": "rev 8 (dripping beds)"
+      }
+    }
+  }
+}

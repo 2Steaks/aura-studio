@@ -1,0 +1,42 @@
+{
+  "id": "ab-006",
+  "title": "Soundscape listening test #6",
+  "intro": "Four comparisons, about 30 seconds per clip, level-matched and in random order. The endless woodland is now built on the recording you described as 'nice and gentle with the occasional droplet'. Two trials put it next to that raw recording: can you tell which one the system has added drips, wind and joins to? Two trials ask which version you'd rather listen to.",
+  "clip_seconds": 30,
+  "loudness_lufs": -23,
+  "seed": 6,
+  "trials": [
+    {
+      "id": "vs-raw-join", "kind": "identify",
+      "question": "Which clip is the raw, untouched recording?",
+      "context": "The other is the system's endless woodland, built on that recording, here across a join.",
+      "rate": ["fidelity", "listening_comfort"],
+      "a": {"label": "raw recording (Freesound 277466)", "reference": "ref-277466", "start_s": 150},
+      "b": {"label": "render woodland-endless rev 10, join at 60-70 s", "manifest": "examples/woodland-endless/manifest.json", "start_s": 50}
+    },
+    {
+      "id": "vs-raw-loop", "kind": "identify",
+      "question": "Which clip is the raw, untouched recording?",
+      "context": "The other is the system's endless woodland, built on that recording, here across its 15-minute loop point.",
+      "rate": ["fidelity", "listening_comfort"],
+      "a": {"label": "raw recording (Freesound 277466)", "reference": "ref-277466", "start_s": 20},
+      "b": {"label": "render woodland-endless rev 10, spans the 900 s cycle seam", "manifest": "examples/woodland-endless/manifest.json", "start_s": 885}
+    },
+    {
+      "id": "rev10-vs-rev8", "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are generated: two versions of the endless woodland.",
+      "rate": ["listening_comfort", "fidelity"],
+      "a": {"label": "rev 10 (277466 bed + quiet drips)", "manifest": "examples/woodland-endless/manifest.json", "start_s": 200},
+      "b": {"label": "rev 8 (dripping beds)", "manifest": "evaluations/listening-tests/ab-005/woodland-endless-rev8.json", "start_s": 200}
+    },
+    {
+      "id": "rev10-vs-rev8-later", "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are generated: two versions of the endless woodland, later in the cycle.",
+      "rate": ["listening_comfort", "fidelity"],
+      "a": {"label": "rev 10 (277466 bed + quiet drips)", "manifest": "examples/woodland-endless/manifest.json", "start_s": 600},
+      "b": {"label": "rev 8 (dripping beds)", "manifest": "evaluations/listening-tests/ab-005/woodland-endless-rev8.json", "start_s": 600}
+    }
+  ]
+}

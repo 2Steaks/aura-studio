@@ -1,0 +1,599 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/2Steaks/soundscape-skills/schemas/composition.schema.json",
+  "title": "Soundscape composition manifest",
+  "description": "Contract between the AI creative skills and the audio rendering engine. Version 0.1.0. Distributions follow Scaper semantics (const, choose, uniform, normal, truncnorm).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manifest_version", "id", "title", "status", "brief", "environment",
+    "time_and_weather", "mood", "duration", "seed", "layers", "mix",
+    "quality", "provenance"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "manifest_version": { "const": "0.1.0" },
+    "id": { "$ref": "#/$defs/slug" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "status": {
+      "description": "draft: being built. review: awaiting director review. approved: renderable.",
+      "enum": ["draft", "review", "approved"]
+    },
+    "brief": { "$ref": "#/$defs/brief" },
+    "environment": { "$ref": "#/$defs/environment" },
+    "time_and_weather": { "$ref": "#/$defs/timeAndWeather" },
+    "mood": { "$ref": "#/$defs/mood" },
+    "duration": { "$ref": "#/$defs/duration" },
+    "seed": {
+      "description": "Master seed. Same manifest + same seed + same assets = same render.",
+      "type": "integer", "minimum": 0
+    },
+    "layers": {
+      "type": "array", "minItems": 1, "maxItems": 24,
+      "items": { "$ref": "#/$defs/layer" }
+    },
+    "evolution": { "$ref": "#/$defs/evolution" },
+    "mix": { "$ref": "#/$defs/mix" },
+    "quality": { "$ref": "#/$defs/quality" },
+    "provenance": { "$ref": "#/$defs/provenance" }
+  },
+
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
+    "unit": { "type": "number", "minimum": 0, "maximum": 1 },
+    "hz": { "type": "number", "minimum": 10, "maximum": 24000 },
+    "bandHz": {
+      "type": "array", "prefixItems": [{ "$ref": "#/$defs/hz" }, { "$ref": "#/$defs/hz" }],
+      "minItems": 2, "maxItems": 2
+    },
+
+    "distribution": {
+      "description": "A number (constant) or a Scaper-style distribution. Scaper tuple mapping: {dist:'uniform',min,max} -> ('uniform',min,max), etc.",
+      "oneOf": [
+        { "type": "number" },
+        {
+          "type": "object", "additionalProperties": false, "required": ["dist", "value"],
+          "properties": { "dist": { "const": "const" }, "value": { "type": "number" } }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["dist", "choices"],
+          "properties": {
+            "dist": { "const": "choose" },
+            "choices": { "type": "array", "minItems": 1, "items": { "type": "number" } }
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["dist", "min", "max"],
+          "properties": {
+            "dist": { "const": "uniform" }, "min": { "type": "number" }, "max": { "type": "number" }
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["dist", "mean", "std"],
+          "properties": {
+            "dist": { "const": "normal" }, "mean": { "type": "number" }, "std": { "type": "number", "minimum": 0 }
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["dist", "mean", "std", "min", "max"],
+          "properties": {
+            "dist": { "const": "truncnorm" }, "mean": { "type": "number" },
+            "std": { "type": "number", "minimum": 0 }, "min": { "type": "number" }, "max": { "type": "number" }
+          }
+        }
+      ]
+    },
+
+    "brief": {
+      "description": "Owned by soundscape-director.",
+      "type": "object", "additionalProperties": false,
+      "required": ["request", "interpretation", "use_context", "must_include", "must_avoid"],
+      "properties": {
+        "request": { "type": "string", "minLength": 1, "description": "User's words, verbatim." },
+        "interpretation": { "type": "string", "minLength": 1, "description": "Director's reading of intent, including any assumptions made." },
+        "use_context": { "enum": ["sleep", "relaxation", "focus", "meditation", "background", "immersion"] },
+        "must_include": { "type": "array", "items": { "type": "string" } },
+        "must_avoid": { "type": "array", "items": { "type": "string" } },
+        "assumptions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+
+    "environment": {
+      "description": "Owned by environment-designer.",
+      "type": "object", "additionalProperties": false,
+      "required": ["name", "biome", "description", "acoustic_space", "listener", "sound_sources", "exclusions"],
+      "properties": {
+        "name": { "type": "string" },
+        "biome": { "type": "string", "description": "e.g. temperate-broadleaf-woodland" },
+        "description": { "type": "string" },
+        "acoustic_space": {
+          "type": "object", "additionalProperties": false,
+          "required": ["type", "reverb", "absorption"],
+          "properties": {
+            "type": {
+              "enum": ["open-field", "open-forest", "dense-forest", "coastline", "valley", "canyon",
+                       "enclosed-small", "enclosed-large", "semi-enclosed", "urban-street", "cave", "underwater"]
+            },
+            "reverb": {
+              "type": "object", "additionalProperties": false, "required": ["rt60_s"],
+              "properties": {
+                "rt60_s": { "type": "number", "minimum": 0, "maximum": 12 },
+                "pre_delay_ms": { "type": "number", "minimum": 0, "maximum": 300 },
+                "early_reflections": { "enum": ["none", "sparse", "dense"] },
+                "diffuseness": { "$ref": "#/$defs/unit" }
+              }
+            },
+            "absorption": { "enum": ["low", "medium", "high"] },
+            "ground": { "type": "string" },
+            "notes": { "type": "string" }
+          }
+        },
+        "listener": {
+          "type": "object", "additionalProperties": false, "required": ["position"],
+          "properties": {
+            "position": { "type": "string" },
+            "height_m": { "type": "number", "minimum": 0, "maximum": 100 },
+            "orientation": { "type": "string" }
+          }
+        },
+        "sound_sources": {
+          "description": "Inventory of plausible sources. Layers reference these by id.",
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "name", "category", "zone", "behaviour", "plausibility"],
+            "properties": {
+              "id": { "$ref": "#/$defs/slug" },
+              "name": { "type": "string" },
+              "category": { "enum": ["geophony", "biophony", "anthrophony"], "description": "Krause's soundscape-ecology taxonomy." },
+              "zone": { "enum": ["near", "mid", "far", "all-around"] },
+              "behaviour": { "enum": ["continuous", "intermittent", "episodic"] },
+              "plausibility": { "type": "string", "description": "Why this sound exists here, now." },
+              "activity": { "type": "string", "description": "When/how often it is active in reality." },
+              "frequency_range_hz": { "$ref": "#/$defs/bandHz" }
+            }
+          }
+        },
+        "exclusions": {
+          "description": "Sounds deliberately left out, with reasons. Guards against contradictory sources.",
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["sound", "reason"],
+            "properties": { "sound": { "type": "string" }, "reason": { "type": "string" } }
+          }
+        }
+      }
+    },
+
+    "timeAndWeather": {
+      "description": "Owned by environment-designer.",
+      "type": "object", "additionalProperties": false,
+      "required": ["time_of_day", "season", "weather"],
+      "properties": {
+        "time_of_day": { "enum": ["pre-dawn", "dawn", "morning", "midday", "afternoon", "dusk", "evening", "night", "late-night"] },
+        "season": { "enum": ["spring", "summer", "autumn", "winter", "wet-season", "dry-season"] },
+        "region": { "type": "string" },
+        "weather": {
+          "type": "object", "additionalProperties": false, "required": ["condition"],
+          "properties": {
+            "condition": { "enum": ["clear", "overcast", "light-rain", "steady-rain", "heavy-rain", "post-rain", "fog", "snow", "storm", "windy"] },
+            "precipitation_intensity": { "$ref": "#/$defs/unit" },
+            "ground_wetness": { "$ref": "#/$defs/unit" },
+            "wind": {
+              "type": "object", "additionalProperties": false,
+              "properties": {
+                "mean_speed_ms": { "type": "number", "minimum": 0, "maximum": 40 },
+                "gustiness": { "$ref": "#/$defs/unit" }
+              }
+            },
+            "temperature_c": { "type": "number", "minimum": -60, "maximum": 60 }
+          }
+        }
+      }
+    },
+
+    "mood": {
+      "description": "Owned by soundscape-director.",
+      "type": "object", "additionalProperties": false,
+      "required": ["descriptors", "energy", "tension", "brightness"],
+      "properties": {
+        "descriptors": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "energy": { "$ref": "#/$defs/unit" },
+        "tension": { "$ref": "#/$defs/unit" },
+        "brightness": { "$ref": "#/$defs/unit", "description": "Spectral tilt intent: 0 dark/warm, 1 bright/airy." },
+        "notes": { "type": "string" }
+      }
+    },
+
+    "duration": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false, "required": ["mode", "seconds"],
+          "properties": { "mode": { "const": "fixed" }, "seconds": { "type": "number", "minimum": 10, "maximum": 86400 } }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["mode", "cycle_seconds"],
+          "properties": {
+            "mode": { "const": "endless" },
+            "cycle_seconds": { "type": "number", "minimum": 60, "description": "Length of one evolution cycle; phases are defined within it." }
+          }
+        }
+      ]
+    },
+
+    "source": {
+      "oneOf": [
+        { "$ref": "#/$defs/recordingSource" },
+        { "$ref": "#/$defs/proceduralSource" },
+        { "$ref": "#/$defs/generativeSource" },
+        { "$ref": "#/$defs/hybridSource" }
+      ]
+    },
+    "sourceRequirements": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "min_sample_rate": { "enum": [44100, 48000, 96000] },
+        "channels": { "enum": ["mono", "stereo", "ambisonic", "any"] },
+        "licence": {
+          "type": "array", "minItems": 1,
+          "items": { "enum": ["CC0", "CC-BY", "commercial-generated", "owned", "licensed"] },
+          "description": "Acceptable licences. NC licences are never acceptable."
+        },
+        "min_duration_s": { "type": "number", "minimum": 0 },
+        "max_noise_floor_dbfs": { "type": "number", "maximum": 0 }
+      }
+    },
+    "recordingSource": {
+      "type": "object", "additionalProperties": false, "required": ["type", "search"],
+      "properties": {
+        "type": { "const": "recording" },
+        "search": {
+          "type": "object", "additionalProperties": false, "required": ["text"],
+          "properties": {
+            "text": { "type": "string" },
+            "tags": { "type": "array", "items": { "type": "string" } },
+            "exclude_tags": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "asset_ids": { "type": "array", "items": { "type": "string" }, "description": "Pinned catalogue assets, filled by field-recording-curator." },
+        "requirements": { "$ref": "#/$defs/sourceRequirements" },
+        "fallbacks": { "type": "array", "items": { "$ref": "#/$defs/leafSource" } }
+      }
+    },
+    "proceduralSource": {
+      "type": "object", "additionalProperties": false, "required": ["type", "model", "parameters"],
+      "properties": {
+        "type": { "const": "procedural" },
+        "model": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "description": "Engine-neutral model name, e.g. drip.resonant-impulse." },
+        "parameters": { "type": "object", "additionalProperties": { "$ref": "#/$defs/paramValue" } },
+        "requirements": { "$ref": "#/$defs/sourceRequirements" },
+        "fallbacks": { "type": "array", "items": { "$ref": "#/$defs/leafSource" } }
+      }
+    },
+    "generativeSource": {
+      "type": "object", "additionalProperties": false, "required": ["type", "prompt"],
+      "properties": {
+        "type": { "const": "generative" },
+        "prompt": { "type": "string", "minLength": 1 },
+        "negative_prompt": { "type": "string" },
+        "clip_duration_s": { "type": "number", "minimum": 0.1, "maximum": 300 },
+        "candidates": { "type": "integer", "minimum": 1, "maximum": 32, "description": "Generate N, keep the best after QA." },
+        "provider_hint": { "type": "string", "description": "Non-binding. Providers are interchangeable." },
+        "requirements": { "$ref": "#/$defs/sourceRequirements" },
+        "fallbacks": { "type": "array", "items": { "$ref": "#/$defs/leafSource" } }
+      }
+    },
+    "hybridSource": {
+      "type": "object", "additionalProperties": false, "required": ["type", "combine", "components", "rationale"],
+      "properties": {
+        "type": { "const": "hybrid" },
+        "combine": { "enum": ["sum", "crossfade", "convolve", "spectral-split"] },
+        "rationale": { "type": "string" },
+        "components": {
+          "type": "array", "minItems": 2,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["source", "gain_db"],
+            "properties": {
+              "source": { "$ref": "#/$defs/leafSource" },
+              "gain_db": { "type": "number", "maximum": 12 },
+              "band_hz": { "$ref": "#/$defs/bandHz" },
+              "purpose": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "leafSource": {
+      "description": "Any non-hybrid source (no nesting).",
+      "oneOf": [
+        { "$ref": "#/$defs/recordingSource" },
+        { "$ref": "#/$defs/proceduralSource" },
+        { "$ref": "#/$defs/generativeSource" }
+      ]
+    },
+    "paramValue": {
+      "oneOf": [
+        { "$ref": "#/$defs/distribution" },
+        { "type": "string" },
+        { "type": "boolean" }
+      ]
+    },
+
+    "layer": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "name", "role", "behaviour", "source_ref", "source", "spatial", "level", "rationale"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "name": { "type": "string" },
+        "role": {
+          "enum": ["bed", "texture", "event", "accent"],
+          "description": "bed: continuous foundation (Schafer keynote). texture: continuous secondary detail. event: recurring intermittent signal. accent: rare, characterful soundmark."
+        },
+        "behaviour": { "enum": ["continuous", "intermittent"] },
+        "source_ref": { "$ref": "#/$defs/slug", "description": "environment.sound_sources[].id" },
+        "source": { "$ref": "#/$defs/source" },
+        "spatial": {
+          "type": "object", "additionalProperties": false, "required": ["zone", "azimuth_deg"],
+          "properties": {
+            "zone": { "enum": ["near", "mid", "far"] },
+            "distance_m": { "$ref": "#/$defs/distribution" },
+            "azimuth_deg": { "$ref": "#/$defs/distribution", "description": "-180..180, 0 = front, negative = left." },
+            "elevation_deg": { "$ref": "#/$defs/distribution", "description": "-90..90." },
+            "width": { "$ref": "#/$defs/unit", "description": "0 point source, 1 fully diffuse." },
+            "movement": {
+              "type": "object", "additionalProperties": false, "required": ["type"],
+              "properties": {
+                "type": { "enum": ["static", "drift", "pass-by", "random-walk"] },
+                "speed_deg_per_s": { "$ref": "#/$defs/distribution" }
+              }
+            }
+          }
+        },
+        "level": {
+          "type": "object", "additionalProperties": false, "required": ["gain_db"],
+          "properties": {
+            "gain_db": { "$ref": "#/$defs/distribution", "description": "Relative to the reference (ADR-011): continuous 0 dB = -20 dBFS RMS, events 0 dB = 0 dBFS peak. Usually <= 0." }
+          }
+        },
+        "timing": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "events_per_minute": { "$ref": "#/$defs/distribution" },
+            "pattern": { "enum": ["poisson", "clustered", "jittered-periodic"] },
+            "cluster": {
+              "type": "object", "additionalProperties": false, "required": ["size", "gap_s"],
+              "properties": {
+                "size": { "$ref": "#/$defs/distribution" },
+                "gap_s": { "$ref": "#/$defs/distribution" }
+              }
+            },
+            "min_gap_s": { "type": "number", "minimum": 0 },
+            "event_duration_s": { "$ref": "#/$defs/distribution" },
+            "fade_in_s": { "type": "number", "minimum": 0 }
+          }
+        },
+        "continuity": {
+          "description": "For continuous layers: how to avoid audible looping.",
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "min_unique_material_s": { "type": "number", "minimum": 0 },
+            "crossfade_s": { "type": "number", "minimum": 0 },
+            "order": { "enum": ["random", "sequential"], "description": "random (default): regions picked at random, avoiding recent ones. sequential: the take plays straight through in slices, so material recurs only once per pass; use for a single short take." },
+            "gain_drift_db": { "type": "number", "minimum": 0, "maximum": 12 },
+            "drift_period_s": { "$ref": "#/$defs/distribution" }
+          }
+        },
+        "variation": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "min_variants": { "type": "integer", "minimum": 1 },
+            "no_repeat_within": { "type": "integer", "minimum": 0, "description": "Don't reuse a variant within the last N events." },
+            "pitch_semitones": { "$ref": "#/$defs/distribution" },
+            "time_stretch": { "$ref": "#/$defs/distribution" },
+            "gain_jitter_db": { "$ref": "#/$defs/distribution" },
+            "lowpass_hz": { "$ref": "#/$defs/distribution" }
+          }
+        },
+        "triggers": {
+          "description": "Causal links: this layer's events cause events in another layer (e.g. gust shakes drips loose).",
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["layer", "probability", "delay_s"],
+            "properties": {
+              "layer": { "$ref": "#/$defs/slug" },
+              "probability": { "$ref": "#/$defs/unit" },
+              "delay_s": { "$ref": "#/$defs/distribution" },
+              "count": { "$ref": "#/$defs/distribution" }
+            }
+          }
+        },
+        "processing": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "highpass_hz": { "$ref": "#/$defs/hz" },
+            "lowpass_hz": { "$ref": "#/$defs/hz" },
+            "reverb_send": { "$ref": "#/$defs/unit" },
+            "eq": {
+              "type": "array",
+              "items": {
+                "type": "object", "additionalProperties": false, "required": ["type", "freq_hz", "gain_db"],
+                "properties": {
+                  "type": { "enum": ["lowshelf", "highshelf", "peak", "notch"] },
+                  "freq_hz": { "$ref": "#/$defs/hz" },
+                  "gain_db": { "type": "number", "minimum": -48, "maximum": 12 },
+                  "q": { "type": "number", "minimum": 0.1, "maximum": 30 }
+                }
+              }
+            }
+          }
+        },
+        "constraints": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "max_simultaneous": { "type": "integer", "minimum": 1 },
+            "frequency_band_hz": { "$ref": "#/$defs/bandHz" },
+            "avoid_overlap_with": { "type": "array", "items": { "$ref": "#/$defs/slug" } }
+          }
+        },
+        "rationale": { "type": "string", "minLength": 1, "description": "Why this layer exists and what it contributes." }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "behaviour": { "const": "intermittent" } } },
+          "then": {
+            "required": ["timing"],
+            "properties": { "timing": { "required": ["events_per_minute", "pattern"] } }
+          }
+        },
+        {
+          "if": { "properties": { "behaviour": { "const": "continuous" } } },
+          "then": { "required": ["continuity"] }
+        },
+        {
+          "if": { "properties": { "timing": { "properties": { "pattern": { "const": "clustered" } }, "required": ["pattern"] } }, "required": ["timing"] },
+          "then": { "properties": { "timing": { "required": ["cluster"] } } }
+        }
+      ]
+    },
+
+    "evolution": {
+      "description": "Owned by composition-arranger. Phases across a fixed piece, or across one cycle of an endless piece.",
+      "type": "object", "additionalProperties": false, "required": ["phases"],
+      "properties": {
+        "phases": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["id", "start_s", "end_s", "description"],
+            "properties": {
+              "id": { "$ref": "#/$defs/slug" },
+              "start_s": { "type": "number", "minimum": 0 },
+              "end_s": { "type": "number", "minimum": 0 },
+              "description": { "type": "string" },
+              "modulations": {
+                "type": "array",
+                "items": {
+                  "type": "object", "additionalProperties": false, "required": ["layer", "parameter", "to", "ramp_s"],
+                  "properties": {
+                    "layer": { "$ref": "#/$defs/slug" },
+                    "parameter": { "enum": ["gain_db", "events_per_minute_scale", "lowpass_hz", "reverb_send", "width"] },
+                    "to": { "type": "number" },
+                    "ramp_s": { "type": "number", "minimum": 0 },
+                    "curve": { "enum": ["linear", "exponential", "s-curve"] }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "mix": {
+      "description": "Owned by composition-arranger (intent). Refined later by audio-mixing-mastering.",
+      "type": "object", "additionalProperties": false,
+      "required": ["target_integrated_lufs", "max_true_peak_dbtp", "output"],
+      "properties": {
+        "target_integrated_lufs": { "type": "number", "minimum": -40, "maximum": -10 },
+        "lufs_tolerance_db": { "type": "number", "minimum": 0, "maximum": 6 },
+        "max_true_peak_dbtp": { "type": "number", "minimum": -12, "maximum": 0 },
+        "max_loudness_range_lu": { "type": "number", "minimum": 0, "maximum": 30 },
+        "output": {
+          "type": "object", "additionalProperties": false, "required": ["channels", "sample_rate", "bit_depth"],
+          "properties": {
+            "channels": { "enum": ["stereo", "binaural"] },
+            "sample_rate": { "enum": [44100, 48000, 96000] },
+            "bit_depth": { "enum": [16, 24, 32] }
+          }
+        },
+        "master": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "highpass_hz": { "$ref": "#/$defs/hz" },
+            "lowpass_hz": { "$ref": "#/$defs/hz" },
+            "spectral_tilt_db_per_octave": { "type": "number", "minimum": -6, "maximum": 6 }
+          }
+        },
+        "frequency_plan": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["band_hz", "owners"],
+            "properties": {
+              "band_hz": { "$ref": "#/$defs/bandHz" },
+              "owners": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/slug" } },
+              "notes": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "quality": {
+      "description": "Owned by soundscape-director. Targets for Phase 4 evaluation.",
+      "type": "object", "additionalProperties": false,
+      "required": ["dimension_targets", "avoid", "checks"],
+      "properties": {
+        "dimension_targets": {
+          "description": "Minimum mean listener score (1-5) per dimension.",
+          "type": "object", "additionalProperties": false,
+          "required": ["fidelity", "coherence", "spatial_realism", "temporal_realism", "listening_comfort"],
+          "properties": {
+            "fidelity": { "$ref": "#/$defs/score" },
+            "coherence": { "$ref": "#/$defs/score" },
+            "spatial_realism": { "$ref": "#/$defs/score" },
+            "temporal_realism": { "$ref": "#/$defs/score" },
+            "listening_comfort": { "$ref": "#/$defs/score" }
+          }
+        },
+        "avoid": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["id", "description"],
+            "properties": {
+              "id": { "$ref": "#/$defs/slug" },
+              "description": { "type": "string" },
+              "layer": { "$ref": "#/$defs/slug", "description": "Scope a per-layer metric (e.g. onset_interval_cv) to one layer." },
+              "metric": { "type": "string" },
+              "threshold": { "type": "number" },
+              "comparison": { "enum": ["<", "<=", ">", ">=", "=="] }
+            }
+          }
+        }
+      }
+    },
+    "score": { "type": "number", "minimum": 1, "maximum": 5 },
+
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["created_by", "revision"],
+      "properties": {
+        "created_by": { "type": "string" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "revision": { "type": "integer", "minimum": 1 },
+        "parent_id": { "type": "string" },
+        "contributors": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["skill", "sections"],
+            "properties": {
+              "skill": { "type": "string" },
+              "sections": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        },
+        "reviews": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["reviewer", "verdict", "notes"],
+            "properties": {
+              "reviewer": { "type": "string" },
+              "verdict": { "enum": ["approved", "changes-requested", "ready-for-sign-off"], "description": "ready-for-sign-off: an agent's review found the revision ready; only a person's `approved` review can set status approved." },
+              "notes": { "type": "string" },
+              "revision": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

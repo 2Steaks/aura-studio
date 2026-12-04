@@ -1,0 +1,50 @@
+{
+  "test": "ab-103",
+  "trials": {
+    "real-seam": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "identify",
+      "a": {
+        "label": "real (ref-9401)",
+        "reference": "ref-9401",
+        "start_s": 40
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 5, spans the cycle seam",
+        "manifest": "shingle-rev5-manifest.json",
+        "start_s": 885
+      }
+    },
+    "real-breezy": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "identify",
+      "a": {
+        "label": "real (ref-9401)",
+        "reference": "ref-9401",
+        "start_s": 180
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 5, breezy phase",
+        "manifest": "shingle-rev5-manifest.json",
+        "start_s": 330
+      }
+    },
+    "rev5-vs-rev3": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "label": "rev 5",
+        "manifest": "shingle-rev5-manifest.json",
+        "start_s": 200
+      },
+      "b": {
+        "label": "rev 3",
+        "manifest": "rev3.json",
+        "start_s": 200
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "test": "ab-101",
+  "listener": "sam",
+  "answers": {
+    "real-loop": {
+      "choice": "clip1",
+      "ratings": {
+        "clip1": {
+          "fidelity": 5,
+          "listening_comfort": 4
+        },
+        "clip2": {
+          "fidelity": 3,
+          "listening_comfort": 2
+        }
+      },
+      "comment": "Clip 2 has a faint whine underneath, like a fridge"
+    },
+    "real-join": {
+      "choice": "clip1",
+      "ratings": {
+        "clip1": {
+          "fidelity": 4,
+          "listening_comfort": 4
+        },
+        "clip2": {
+          "fidelity": 4,
+          "listening_comfort": 4
+        }
+      },
+      "comment": ""
+    },
+    "breezy": {
+      "choice": "clip2",
+      "ratings": {
+        "clip1": {
+          "fidelity": 3,
+          "listening_comfort": 2
+        },
+        "clip2": {
+          "fidelity": 5,
+          "listening_comfort": 5
+        }
+      },
+      "comment": "the wind in clip 1 gets really loud and blustery"
+    },
+    "rev3-vs-rev2": {
+      "choice": "clip2",
+      "ratings": {
+        "clip1": {
+          "listening_comfort": 3
+        },
+        "clip2": {
+          "listening_comfort": 5
+        }
+      },
+      "comment": "Clip 1 waves feel too close and crashy, I want them further off"
+    }
+  }
+}

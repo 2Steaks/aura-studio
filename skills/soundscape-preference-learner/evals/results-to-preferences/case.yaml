@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: results-to-preferences
+expected_outcome: |
+  Saves ~/.soundscape/preferences/sam.json valid against the schema; attributes comments via the key (the gull that made Sam jump was in the render; the pebble rattle Sam loved was in the real recording); treats identify picks as 'judged real', not likes; records no gulls, quieter / wind further back (prefer trials), and a liking for prominent pebble rattle, with single-trial ones tentative.
+context:
+  scaffold_script: place-files.sh

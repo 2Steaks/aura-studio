@@ -1,0 +1,121 @@
+{
+  "preferences_version": "0.1.0",
+  "listener": "sam",
+  "updated": "2026-12-02",
+  "preferences": [
+    {
+      "id": "no-machine-noise",
+      "statement": "a faint whine underneath, like a fridge",
+      "rule": {
+        "kind": "avoid-tags",
+        "tags": [
+          "hum",
+          "machinery"
+        ]
+      },
+      "evidence": [
+        {
+          "test": "ab-090",
+          "trial": "t2",
+          "comment": "Clip 2 has a hum like a fridge"
+        },
+        {
+          "test": "ab-095",
+          "trial": "t1",
+          "comment": "there's a whine in the background"
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wind-well-back",
+      "statement": "the wind gets really loud and blustery; the wind is in my face",
+      "scope": {
+        "use_context": [
+          "relaxation",
+          "sleep"
+        ]
+      },
+      "rule": {
+        "kind": "texture-under-bed-db",
+        "value": 10
+      },
+      "evidence": [
+        {
+          "test": "ab-090",
+          "trial": "t3",
+          "comment": "the wind gets really loud and blustery"
+        },
+        {
+          "test": "ab-095",
+          "trial": "t4",
+          "comment": "the wind is in my face"
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "quieter",
+      "statement": "too loud",
+      "scope": {
+        "use_context": [
+          "relaxation",
+          "sleep"
+        ]
+      },
+      "rule": {
+        "kind": "max-loudness-lufs",
+        "value": -26
+      },
+      "evidence": [
+        {
+          "test": "ab-095",
+          "trial": "t4",
+          "comment": "clip 1 is too loud"
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "dorset-shingle",
+      "statement": "love the pebble rattle, more of that please",
+      "scope": {
+        "scene_tags": [
+          "shingle"
+        ]
+      },
+      "rule": {
+        "kind": "prefer-assets",
+        "assets": [
+          "fs-9203"
+        ]
+      },
+      "evidence": [
+        {
+          "test": "ab-095",
+          "trial": "t1",
+          "comment": "love the pebble rattle"
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "no-close-gulls",
+      "statement": "the gull made me jump",
+      "rule": {
+        "kind": "avoid-tags",
+        "tags": [
+          "gulls"
+        ]
+      },
+      "evidence": [
+        {
+          "test": "ab-095",
+          "trial": "t2",
+          "comment": "the gull right at the end made me jump"
+        }
+      ],
+      "status": "tentative"
+    }
+  ]
+}

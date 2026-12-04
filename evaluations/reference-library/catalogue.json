@@ -1,0 +1,223 @@
+{
+  "$schema": "../../schemas/audio-asset.schema.json",
+  "catalogue_version": "0.1.0",
+  "assets": [
+    {
+      "id": "ref-277466",
+      "path": "field-recording/ref-277466.ogg",
+      "sha256": "9af7076ba4c7f624dcef1828704342b1afbc4f5910b740f91930592397996661",
+      "origin": "field-recording",
+      "description": "the sound of a forest after rain / drops falling on ferns rear",
+      "tags": [
+        "after-rain",
+        "drips",
+        "forest",
+        "freesound",
+        "retired-reference"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/"
+      },
+      "technical": {
+        "duration_s": 285.696,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.07,
+        "noise_floor_dbfs": -64.1,
+        "integrated_lufs": -42.2
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Retired 2026-12-03: now the bed of woodland-endless rev 10 (as fs-277466). Never use it as the real clip in identify trials for pieces that contain it."
+      }
+    },
+    {
+      "id": "ref-554417",
+      "path": "field-recording/ref-554417.ogg",
+      "sha256": "4fbaaea716072ebcd67334760bab1950042734c32c11db4b8a442928dd0c0dab",
+      "origin": "field-recording",
+      "description": "after rain.wav",
+      "tags": [
+        "after-rain",
+        "drips",
+        "forest",
+        "freesound",
+        "reference",
+        "scene-woodland-after-rain"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "bruno.auzet (Freesound)",
+        "source_url": "https://freesound.org/s/554417/"
+      },
+      "technical": {
+        "duration_s": 258.669,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -18.55,
+        "noise_floor_dbfs": -53.2,
+        "integrated_lufs": -42.1
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "lossy-preview",
+          "traffic"
+        ],
+        "rating": 2,
+        "reviewed_by": "BS (ab-002): 'intense, like a small room with a generator'"
+      }
+    },
+    {
+      "id": "ref-872091",
+      "path": "field-recording/ref-872091.ogg",
+      "sha256": "d63de831a0254fd9bfc35d4dac20858bdebf25b269d231285e0fb9c8c6033c32",
+      "origin": "field-recording",
+      "description": "260816_034926_FR_Rain_on_tent_and_foliage",
+      "tags": [
+        "freesound",
+        "night",
+        "rain",
+        "reference",
+        "scene-rain-on-tent",
+        "tent"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "kevp888 (Freesound)",
+        "source_url": "https://freesound.org/s/872091/"
+      },
+      "technical": {
+        "duration_s": 389.755,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -4.84,
+        "noise_floor_dbfs": -59.5,
+        "integrated_lufs": -44.8
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "lossy-preview"
+        ]
+      }
+    },
+    {
+      "id": "ref-164875",
+      "path": "field-recording/ref-164875.ogg",
+      "sha256": "86d659876420359fcd67ea2cc225f57e6771b551b99bea679845531d6047f1b5",
+      "origin": "field-recording",
+      "description": "08.Rainy-Night-in-a-Tent.wav",
+      "tags": [
+        "freesound",
+        "night",
+        "rain",
+        "reference",
+        "scene-rain-on-tent",
+        "tent"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "LolitaPerdurabo (Freesound)",
+        "source_url": "https://freesound.org/s/164875/"
+      },
+      "technical": {
+        "duration_s": 365.3,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.36,
+        "noise_floor_dbfs": -36.9,
+        "integrated_lufs": -27.2
+      },
+      "quality": {
+        "issues": [
+          "looped-upload",
+          "lossy-preview"
+        ],
+        "notes": "Looped upload: a 182.7 s clip repeated (loop_period NCC 1.0). Only 0-182 s is a genuine single take; ab-003 real-rain-2 used 150-180 s, inside the first pass."
+      }
+    },
+    {
+      "id": "ref-653396",
+      "path": "field-recording/ref-653396.ogg",
+      "sha256": "ff321a2672e50e41388c7939817bafcef9ec64a2cf82b846b235119da69c42c1",
+      "origin": "field-recording",
+      "description": "Waves Hallsands Beach Mid Afternoon.wav",
+      "tags": [
+        "coast",
+        "freesound",
+        "reference",
+        "scene-shingle-beach",
+        "shingle",
+        "waves"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "leesparey (Freesound)",
+        "source_url": "https://freesound.org/s/653396/"
+      },
+      "technical": {
+        "duration_s": 436.875,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.03,
+        "noise_floor_dbfs": -35.7,
+        "integrated_lufs": -23.2
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      }
+    },
+    {
+      "id": "ref-800900",
+      "path": "field-recording/ref-800900.ogg",
+      "sha256": "497890b7faa9b4a69f22c50673de1b7208fde9f6f557b65c9fd7ff9f44837a7e",
+      "origin": "field-recording",
+      "description": "Waves_on_a_Shingle_Beach",
+      "tags": [
+        "coast",
+        "freesound",
+        "reference",
+        "scene-shingle-beach",
+        "shingle",
+        "waves"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "Mr_Lamppost (Freesound)",
+        "source_url": "https://freesound.org/s/800900/"
+      },
+      "technical": {
+        "duration_s": 134.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.52,
+        "noise_floor_dbfs": -34.9,
+        "integrated_lufs": -19.0
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      }
+    }
+  ]
+}

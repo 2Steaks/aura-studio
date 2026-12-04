@@ -1,0 +1,434 @@
+{
+  "$schema": "../../schemas/composition.schema.json",
+  "manifest_version": "0.1.0",
+  "id": "shingle-dusk-endless",
+  "title": "Shingle beach at dusk (endless)",
+  "status": "review",
+  "brief": {
+    "request": "A shingle beach at dusk, gentle waves rolling the pebbles, for winding down after work.",
+    "interpretation": "Sitting a few metres up a steep shingle beach on the south coast in late summer, light onshore breeze, small waves drawing back through the stones.",
+    "use_context": "relaxation",
+    "must_include": [
+      "waves on shingle",
+      "pebble draw-back",
+      "light sea breeze"
+    ],
+    "must_avoid": [
+      "storm surf",
+      "gulls close by",
+      "boats or engines"
+    ],
+    "assumptions": [
+      "Small swell, not storm waves.",
+      "Dusk on a dry, clear summer evening.",
+      "Listener sits on the shingle bank a few metres above the waterline."
+    ]
+  },
+  "environment": {
+    "name": "Steep shingle beach",
+    "biome": "coast",
+    "description": "A steep shingle bank on a south-coast beach at dusk. Soundmark: the hiss and rattle of pebbles drawn back by each wave.",
+    "acoustic_space": {
+      "type": "coastline",
+      "reverb": {
+        "rt60_s": 0.6,
+        "pre_delay_ms": 8,
+        "early_reflections": "sparse",
+        "diffuseness": 0.6
+      },
+      "absorption": "high",
+      "ground": "rounded flint shingle; hard, reflective, no vegetation",
+      "notes": "Open coast: almost no reflections, a short diffuse tail off the shingle bank. Starting values; tune against reference recordings."
+    },
+    "listener": {
+      "position": "seated on the shingle bank, about 4 m up from the waterline",
+      "height_m": 1.0,
+      "orientation": "facing the sea"
+    },
+    "sound_sources": [
+      {
+        "id": "shingle-waves",
+        "name": "Small waves on shingle (field recordings)",
+        "category": "geophony",
+        "zone": "mid",
+        "behaviour": "continuous",
+        "plausibility": "Recorded on steep shingle beaches in calm weather: breaking wavelets and the pebble draw-back.",
+        "activity": "Continuous; a wave every 6-10 s.",
+        "frequency_range_hz": [
+          40,
+          16000
+        ]
+      },
+      {
+        "id": "sea-breeze",
+        "name": "Light onshore breeze (field recordings)",
+        "category": "geophony",
+        "zone": "far",
+        "behaviour": "continuous",
+        "plausibility": "A light onshore breeze is usual on clear summer evenings on this coast.",
+        "activity": "Mostly steady; a gentler spell of breeze now and then.",
+        "frequency_range_hz": [
+          100,
+          10000
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "sound": "storm surf",
+        "reason": "Calm evening; the brief asks for winding down."
+      },
+      {
+        "sound": "close gulls",
+        "reason": "Must-avoid in the brief; they startle."
+      },
+      {
+        "sound": "boats and engines",
+        "reason": "Must-avoid in the brief."
+      },
+      {
+        "sound": "traffic, voices",
+        "reason": "Breaks the winding-down intent."
+      },
+      {
+        "sound": "thunder",
+        "reason": "Clear evening."
+      }
+    ]
+  },
+  "time_and_weather": {
+    "time_of_day": "dusk",
+    "season": "summer",
+    "region": "south coast of England",
+    "weather": {
+      "condition": "clear",
+      "precipitation_intensity": 0,
+      "ground_wetness": 0.2,
+      "wind": {
+        "mean_speed_ms": 3,
+        "gustiness": 0.2
+      },
+      "temperature_c": 18
+    }
+  },
+  "mood": {
+    "descriptors": [
+      "peaceful",
+      "unhurried",
+      "open",
+      "soft",
+      "gently rhythmic"
+    ],
+    "energy": 0.2,
+    "tension": 0.05,
+    "brightness": 0.45,
+    "notes": "Steady wave rhythm; the breeze gives space. Nothing should startle."
+  },
+  "duration": {
+    "mode": "endless",
+    "cycle_seconds": 900
+  },
+  "seed": 20261130,
+  "layers": [
+    {
+      "id": "bed-shingle-waves",
+      "name": "Waves on shingle (recorded)",
+      "role": "bed",
+      "behaviour": "continuous",
+      "source_ref": "shingle-waves",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "waves shingle beach",
+          "tags": [
+            "waves",
+            "shingle"
+          ]
+        },
+        "asset_ids": [
+          "fs-9201",
+          "fs-9203"
+        ],
+        "requirements": {
+          "min_sample_rate": 44100,
+          "channels": "any",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 120
+        }
+      },
+      "spatial": {
+        "zone": "mid",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -14
+      },
+      "continuity": {
+        "min_unique_material_s": 240,
+        "crossfade_s": 4,
+        "gain_drift_db": 1,
+        "drift_period_s": {
+          "dist": "uniform",
+          "min": 40,
+          "max": 90
+        }
+      },
+      "processing": {
+        "highpass_hz": 60,
+        "reverb_send": 0
+      },
+      "rationale": "Two clean shingle takes (fs-9201 CC0, fs-9203 CC-BY): steady small waves with clear pebble draw-back, the soundmark. fs-9202 dropped in rev 4 (machine tone)."
+    },
+    {
+      "id": "texture-sea-wind",
+      "name": "Sea breeze (recorded)",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "sea-breeze",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "sea breeze beach wind",
+          "tags": [
+            "wind",
+            "coast"
+          ]
+        },
+        "asset_ids": [
+          "fs-9302"
+        ],
+        "requirements": {
+          "min_sample_rate": 44100,
+          "channels": "any",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 120
+        }
+      },
+      "spatial": {
+        "zone": "far",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -26
+      },
+      "continuity": {
+        "min_unique_material_s": 240,
+        "crossfade_s": 4,
+        "gain_drift_db": 1,
+        "drift_period_s": {
+          "dist": "uniform",
+          "min": 30,
+          "max": 80
+        }
+      },
+      "processing": {
+        "highpass_hz": 90,
+        "reverb_send": 0
+      },
+      "rationale": "Light onshore breeze, one clean take (fs-9301 dropped in rev 4: hum). Kept 12 dB under the waves; the breezy phase peaks 10 dB under."
+    }
+  ],
+  "evolution": {
+    "phases": [
+      {
+        "id": "steady",
+        "start_s": 0,
+        "end_s": 240,
+        "description": "Settled waves; a little breeze."
+      },
+      {
+        "id": "breezy",
+        "start_s": 240,
+        "end_s": 480,
+        "description": "A breezier spell.",
+        "modulations": [
+          {
+            "layer": "texture-sea-wind",
+            "parameter": "gain_db",
+            "to": -24,
+            "ramp_s": 60,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "calm",
+        "start_s": 480,
+        "end_s": 720,
+        "description": "Wind drops almost away.",
+        "modulations": [
+          {
+            "layer": "texture-sea-wind",
+            "parameter": "gain_db",
+            "to": -31,
+            "ramp_s": 90,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "start_s": 720,
+        "end_s": 900,
+        "description": "Back to the start so the cycle joins.",
+        "modulations": [
+          {
+            "layer": "texture-sea-wind",
+            "parameter": "gain_db",
+            "to": -26,
+            "ramp_s": 120,
+            "curve": "s-curve"
+          }
+        ]
+      }
+    ]
+  },
+  "mix": {
+    "target_integrated_lufs": -24,
+    "lufs_tolerance_db": 1,
+    "max_true_peak_dbtp": -1,
+    "max_loudness_range_lu": 8,
+    "output": {
+      "channels": "stereo",
+      "sample_rate": 48000,
+      "bit_depth": 24
+    },
+    "master": {
+      "highpass_hz": 30
+    },
+    "frequency_plan": [
+      {
+        "band_hz": [
+          60,
+          400
+        ],
+        "owners": [
+          "bed-shingle-waves",
+          "texture-sea-wind"
+        ],
+        "notes": "Waves own the low-mids; the breeze sits above."
+      }
+    ]
+  },
+  "quality": {
+    "dimension_targets": {
+      "fidelity": 4,
+      "coherence": 4.2,
+      "spatial_realism": 4,
+      "temporal_realism": 4,
+      "listening_comfort": 4.3
+    },
+    "avoid": [
+      "close, crashing waves (ab-101)",
+      "level jumps larger than real recordings of the place show",
+      "synthesised layers in the foreground"
+    ],
+    "checks": [
+      {
+        "id": "integrated-loudness",
+        "description": "Integrated loudness on target",
+        "metric": "integrated_lufs_abs_error",
+        "threshold": 1,
+        "comparison": "<="
+      },
+      {
+        "id": "true-peak",
+        "description": "No true-peak overs",
+        "metric": "true_peak_dbtp",
+        "threshold": -1,
+        "comparison": "<="
+      },
+      {
+        "id": "no-abrupt-level",
+        "description": "No 10 s loudness jump beyond what real shingle recordings show (references: 3.1 and 4.6 LU)",
+        "metric": "max_short_term_lufs_delta_10s",
+        "threshold": 6,
+        "comparison": "<="
+      },
+      {
+        "id": "no-clicks",
+        "description": "No clicks at loop/crossfade points",
+        "metric": "click_count",
+        "threshold": 0,
+        "comparison": "=="
+      },
+      {
+        "id": "cycle-seam",
+        "description": "Cycle boundary no louder/quieter jump than ordinary moments: seam delta minus the 95th percentile of other 3 s boundary deltas (streams only)",
+        "metric": "cycle_seam_excess_lu",
+        "threshold": 0.5,
+        "comparison": "<="
+      },
+      {
+        "id": "no-repetition",
+        "description": "No reused passage within 2 minutes of its first use (repetition scan).",
+        "metric": "near_repeat_count",
+        "threshold": 0,
+        "comparison": "<="
+      }
+    ]
+  },
+  "provenance": {
+    "created_by": "soundscape-director",
+    "created_at": "2026-12-03T12:10:00Z",
+    "revision": 5,
+    "parent_id": "shingle-dusk",
+    "contributors": [
+      {
+        "skill": "soundscape-director",
+        "sections": [
+          "brief",
+          "mood",
+          "duration",
+          "seed",
+          "quality"
+        ]
+      },
+      {
+        "skill": "environment-designer",
+        "sections": [
+          "environment",
+          "time_and_weather"
+        ]
+      },
+      {
+        "skill": "composition-arranger",
+        "sections": [
+          "layers",
+          "evolution",
+          "mix"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "changes-requested",
+        "revision": 2,
+        "notes": "Wind too prominent in the breezy phase."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "changes-requested",
+        "revision": 4,
+        "notes": "ab-101: whine traced to fs-9202 (machine-tone) and blustery breeze to the breezy phase; waves too close. Drop fs-9202/fs-9301, breezy wind to -24, waves to mid distance."
+      }
+    ]
+  }
+}

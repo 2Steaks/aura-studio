@@ -1,0 +1,89 @@
+{
+ "summary": {
+  "duration_s": 900.0,
+  "max_short_term_lufs_delta_10s": 4.15,
+  "cycle_seam_deltas_lu": [],
+  "boundary_delta_p95_lu": 2.4,
+  "cycle_seam_excess_lu": null,
+  "integrated_lufs": -24.53,
+  "window_lufs_range": [
+   -26.45,
+   -22.91
+  ],
+  "max_window_step_lu": 1.81,
+  "max_true_peak_dbtp": -3.64,
+  "clicks_s": [],
+  "repetition": {
+   "max_similarity": 0.554,
+   "repeats": []
+  },
+  "transitions": [
+   {
+    "event": "transition-complete",
+    "at_s": 660.0,
+    "to": "rain-on-tent-pine-forest"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "integrated-loudness",
+   "status": "pass",
+   "value": 0.53,
+   "threshold": 1
+  },
+  {
+   "id": "true-peak",
+   "status": "pass",
+   "value": -3.64,
+   "threshold": -1
+  },
+  {
+   "id": "no-abrupt-level",
+   "status": "fail",
+   "value": 4.15,
+   "threshold": 3
+  },
+  {
+   "id": "no-clicks",
+   "status": "pass",
+   "value": 0.0,
+   "threshold": 0
+  },
+  {
+   "id": "drip-aperiodicity",
+   "status": "not-measured"
+  },
+  {
+   "id": "bird-density",
+   "status": "not-measured"
+  },
+  {
+   "id": "drips-audible",
+   "status": "not-measured"
+  },
+  {
+   "id": "gusts-audible",
+   "status": "not-measured"
+  },
+  {
+   "id": "cycle-seam",
+   "status": "not-measured"
+  },
+  {
+   "id": "no-repetition",
+   "status": "pass",
+   "value": 0.554,
+   "threshold": 0.8
+  }
+ ],
+ "state": {
+  "manifest_id": "rain-on-tent-pine-forest",
+  "revision": 3,
+  "seed": 42,
+  "position_s": 330.0,
+  "gain_db": 5.6769677913891385,
+  "sample_rate": 48000,
+  "binaural": false
+ }
+}

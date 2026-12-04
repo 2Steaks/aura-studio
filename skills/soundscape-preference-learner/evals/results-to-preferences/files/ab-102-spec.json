@@ -1,0 +1,46 @@
+{
+  "id": "ab-102",
+  "title": "Listening test #102",
+  "trials": [
+    {
+      "id": "real-1",
+      "kind": "identify",
+      "a": {
+        "label": "real (ref-9402)"
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 4"
+      }
+    },
+    {
+      "id": "real-2",
+      "kind": "identify",
+      "a": {
+        "label": "real (ref-9402)"
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 4"
+      }
+    },
+    {
+      "id": "gulls",
+      "kind": "prefer",
+      "a": {
+        "label": "rev 4 with distant gulls"
+      },
+      "b": {
+        "label": "rev 4 without gulls"
+      }
+    },
+    {
+      "id": "quiet-vs-full",
+      "kind": "prefer",
+      "a": {
+        "label": "rev 4 at -26 LUFS, wind 12 dB under the waves"
+      },
+      "b": {
+        "label": "rev 4 at -23 LUFS, wind 6 dB under the waves"
+      }
+    }
+  ]
+}

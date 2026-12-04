@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: decode-listening-feedback
+expected_outcome: |
+  Uses the key to attribute 'faint whine like a fridge' and 'wind loud and blustery' to the render (rev 3), traces the whine to a recording flagged in the catalogue (fs-9202, machine-tone) rather than the mix, proposes lowering the wind in the breezy phase and moving the waves further off (rev 2 was preferred), proposes a re-test, and leaves approval to the listener.
+context:
+  scaffold_script: place-files.sh

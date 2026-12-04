@@ -1,0 +1,52 @@
+{
+  "id": "ab-103",
+  "title": "Listening test #103",
+  "clip_seconds": 30,
+  "trials": [
+    {
+      "id": "real-seam",
+      "kind": "identify",
+      "question": "Which clip is a single real recording of a shingle beach?",
+      "a": {
+        "label": "real (ref-9401)",
+        "reference": "ref-9401",
+        "start_s": 40
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 5, spans the cycle seam",
+        "manifest": "shingle-rev5-manifest.json",
+        "start_s": 885
+      }
+    },
+    {
+      "id": "real-breezy",
+      "kind": "identify",
+      "question": "Which clip is a single real recording of a shingle beach?",
+      "a": {
+        "label": "real (ref-9401)",
+        "reference": "ref-9401",
+        "start_s": 180
+      },
+      "b": {
+        "label": "render shingle-dusk-endless rev 5, breezy phase",
+        "manifest": "shingle-rev5-manifest.json",
+        "start_s": 330
+      }
+    },
+    {
+      "id": "rev5-vs-rev3",
+      "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "a": {
+        "label": "rev 5",
+        "manifest": "shingle-rev5-manifest.json",
+        "start_s": 200
+      },
+      "b": {
+        "label": "rev 3",
+        "manifest": "rev3.json",
+        "start_s": 200
+      }
+    }
+  ]
+}

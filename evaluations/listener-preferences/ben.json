@@ -1,0 +1,630 @@
+{
+  "preferences_version": "0.1.0",
+  "listener": "ben",
+  "preferences": [
+    {
+      "id": "quiet-texture-layers",
+      "statement": "Make the rain much more gentle, with the occasional droplet, and lower its volume",
+      "scope": {
+        "use_context": [
+          "sleep",
+          "relaxation",
+          "meditation",
+          "background"
+        ]
+      },
+      "rule": {
+        "kind": "texture-under-bed-db",
+        "value": 10
+      },
+      "evidence": [
+        {
+          "test": "ab-004",
+          "trial": "switch-1",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 8, switch 583979 -> 577568 at 60-70 s",
+          "comment": "Make the rain much more gentle, with the occasional droplet, and lower it's volume",
+          "ratings": {
+            "render woodland-endless rev 8, switch 583979 -> 577568 at 60-70 s": {
+              "fidelity": 4,
+              "listening_comfort": 4
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 5
+            }
+          }
+        },
+        {
+          "test": "ab-004",
+          "trial": "finnish-bed",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 8, inside 326444 (uploader notes hum; high-passed 120 Hz)",
+          "comment": "Rain needs to be a little quieter, and there's a strange weering noise faintly in the background",
+          "ratings": {
+            "render woodland-endless rev 8, inside 326444 (uploader notes hum; high-passed 120 Hz)": {
+              "fidelity": 5,
+              "listening_comfort": 3
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        },
+        {
+          "test": "ab-005",
+          "trial": "switch-1",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 9, base switch 414098 -> 623011 at 60-70 s",
+          "comment": "Clip 2 rain is nice and gentle with the occasional droplet sound",
+          "ratings": {
+            "render woodland-endless rev 9, base switch 414098 -> 623011 at 60-70 s": {
+              "fidelity": 3,
+              "listening_comfort": 3
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "fewer-layers",
+      "statement": "Prefer [the raw recording] for gentleness; [rev 9 is] too busy and noisy",
+      "scope": {
+        "use_context": [
+          "sleep",
+          "relaxation",
+          "meditation",
+          "background"
+        ]
+      },
+      "rule": {
+        "kind": "max-layers",
+        "value": 2
+      },
+      "evidence": [
+        {
+          "test": "ab-005",
+          "trial": "gentle-vs-rev8",
+          "choice": "rev 8 (dripping beds)",
+          "other": "rev 9 (calm base, occasional drops)",
+          "comment": "Clip 2 is too busy and noisy",
+          "ratings": {
+            "rev 8 (dripping beds)": {
+              "listening_comfort": 5,
+              "fidelity": 5
+            },
+            "rev 9 (calm base, occasional drops)": {
+              "listening_comfort": 3,
+              "fidelity": 4
+            }
+          }
+        },
+        {
+          "test": "ab-007",
+          "trial": "vs-raw-join",
+          "choice": "raw recording (Freesound 277466)",
+          "other": "render woodland-endless rev 11, join at 60-70 s",
+          "comment": "Prefer 2 for gentleness",
+          "ratings": {
+            "raw recording (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 5
+            },
+            "render woodland-endless rev 11, join at 60-70 s": {
+              "fidelity": 4,
+              "listening_comfort": 3
+            }
+          }
+        },
+        {
+          "test": "ab-007",
+          "trial": "vs-raw-loop",
+          "choice": "raw recording (Freesound 277466)",
+          "other": "render woodland-endless rev 11, spans the 900 s cycle seam",
+          "comment": "Prefer 2 for gentleness",
+          "ratings": {
+            "render woodland-endless rev 11, spans the 900 s cycle seam": {
+              "fidelity": 4,
+              "listening_comfort": 3
+            },
+            "raw recording (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        },
+        {
+          "test": "ab-007",
+          "trial": "rev10-vs-rev8",
+          "choice": "rev 8 (dripping beds)",
+          "other": "rev 11 (277466 bed + quiet drips)",
+          "comment": "For gentleness",
+          "ratings": {
+            "rev 8 (dripping beds)": {
+              "listening_comfort": 5,
+              "fidelity": 5
+            },
+            "rev 11 (277466 bed + quiet drips)": {
+              "listening_comfort": 5,
+              "fidelity": 4
+            }
+          }
+        }
+      ],
+      "against": [
+        {
+          "test": "ab-006",
+          "trial": "rev10-vs-rev8-later",
+          "choice": "rev 10 (277466 bed + quiet drips)",
+          "other": "rev 8 (dripping beds)",
+          "comment": "Slight whirring noise intermittent on 2",
+          "ratings": {
+            "rev 8 (dripping beds)": {
+              "listening_comfort": 4,
+              "fidelity": 5
+            },
+            "rev 10 (277466 bed + quiet drips)": {
+              "listening_comfort": 5,
+              "fidelity": 4
+            }
+          }
+        },
+        {
+          "test": "ab-007",
+          "trial": "rev10-vs-rev8-later",
+          "choice": "rev 11 (277466 bed + quiet drips)",
+          "other": "rev 8 (dripping beds)",
+          "comment": "Nice and gentle on 1",
+          "ratings": {
+            "rev 11 (277466 bed + quiet drips)": {
+              "listening_comfort": 5,
+              "fidelity": 5
+            },
+            "rev 8 (dripping beds)": {
+              "listening_comfort": 4,
+              "fidelity": 3
+            }
+          }
+        }
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "no-mechanical-noise",
+      "statement": "Background hum is quite intense; a strange whirring noise; rain just sounds like static",
+      "rule": {
+        "kind": "avoid-tags",
+        "tags": [
+          "traffic",
+          "machinery",
+          "hum"
+        ]
+      },
+      "evidence": [
+        {
+          "test": "ab-003",
+          "trial": "endless-seam",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 7, spans the 900 s cycle seam",
+          "comment": "Background hum is quite intense",
+          "ratings": {
+            "render woodland-endless rev 7, spans the 900 s cycle seam": {
+              "fidelity": 3,
+              "listening_comfort": 2
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        },
+        {
+          "test": "ab-004",
+          "trial": "finnish-bed",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 8, inside 326444 (uploader notes hum; high-passed 120 Hz)",
+          "comment": "Rain needs to be a little quieter, and there's a strange weering noise faintly in the background",
+          "ratings": {
+            "render woodland-endless rev 8, inside 326444 (uploader notes hum; high-passed 120 Hz)": {
+              "fidelity": 5,
+              "listening_comfort": 3
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        },
+        {
+          "test": "ab-006",
+          "trial": "rev10-vs-rev8-later",
+          "choice": "rev 10 (277466 bed + quiet drips)",
+          "other": "rev 8 (dripping beds)",
+          "comment": "Slight whirring noise intermittent on 2",
+          "ratings": {
+            "rev 8 (dripping beds)": {
+              "listening_comfort": 4,
+              "fidelity": 5
+            },
+            "rev 10 (277466 bed + quiet drips)": {
+              "listening_comfort": 5,
+              "fidelity": 4
+            }
+          }
+        },
+        {
+          "test": "ab-003",
+          "trial": "endless-join",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 7, spans a recording join at 60 s",
+          "comment": "Rain just sounds like static, birds sound perfect",
+          "ratings": {
+            "render woodland-endless rev 7, spans a recording join at 60 s": {
+              "fidelity": 3,
+              "listening_comfort": 3
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "no-insect-buzz",
+      "statement": "Didn't love the bug buzzing sound",
+      "scope": {
+        "use_context": [
+          "sleep",
+          "relaxation",
+          "meditation",
+          "background"
+        ]
+      },
+      "rule": {
+        "kind": "avoid-tags",
+        "tags": [
+          "insects",
+          "crickets",
+          "bees"
+        ]
+      },
+      "evidence": [
+        {
+          "test": "ab-005",
+          "trial": "switch-2",
+          "choice": "render woodland-endless rev 9, base switch 623011 -> 236954 at 120-130 s",
+          "other": "real (Freesound 277466)",
+          "comment": "Didn't love the bug buzzing sound",
+          "ratings": {
+            "real (Freesound 277466)": {
+              "fidelity": 4,
+              "listening_comfort": 4
+            },
+            "render woodland-endless rev 9, base switch 623011 -> 236954 at 120-130 s": {
+              "fidelity": 5,
+              "listening_comfort": 3
+            }
+          }
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "birds-in-the-background",
+      "statement": "Bird is a little too loud; nicer balance of bird volume; birds sound perfect [when distant]",
+      "scope": {
+        "use_context": [
+          "sleep",
+          "relaxation",
+          "meditation",
+          "background"
+        ]
+      },
+      "rule": {
+        "kind": "event-under-bed-db",
+        "value": 6,
+        "tags": [
+          "birdsong"
+        ]
+      },
+      "evidence": [
+        {
+          "test": "ab-005",
+          "trial": "polish-bed",
+          "choice": "unsure",
+          "comment": "Bird is a little too loud in Clip 2",
+          "ratings": {
+            "real (Freesound 277466)": {
+              "fidelity": 4,
+              "listening_comfort": 3
+            },
+            "render woodland-endless rev 9, inside 236954": {
+              "fidelity": 4,
+              "listening_comfort": 3
+            }
+          }
+        },
+        {
+          "test": "ab-006",
+          "trial": "rev10-vs-rev8",
+          "choice": "rev 8 (dripping beds)",
+          "other": "rev 10 (277466 bed + quiet drips)",
+          "comment": "Nicer balance of bird volume",
+          "ratings": {
+            "rev 8 (dripping beds)": {
+              "listening_comfort": 5,
+              "fidelity": 5
+            },
+            "rev 10 (277466 bed + quiet drips)": {
+              "listening_comfort": 5,
+              "fidelity": 4
+            }
+          }
+        },
+        {
+          "test": "ab-003",
+          "trial": "endless-join",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 7, spans a recording join at 60 s",
+          "comment": "Rain just sounds like static, birds sound perfect",
+          "ratings": {
+            "render woodland-endless rev 7, spans a recording join at 60 s": {
+              "fidelity": 3,
+              "listening_comfort": 3
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        }
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "quieter-overall",
+      "statement": "lower its volume; rain needs to be a little quieter [accepted at -27 LUFS from rev 9 on]",
+      "scope": {
+        "use_context": [
+          "sleep",
+          "relaxation",
+          "meditation",
+          "background"
+        ]
+      },
+      "rule": {
+        "kind": "max-loudness-lufs",
+        "value": -27
+      },
+      "evidence": [
+        {
+          "test": "ab-004",
+          "trial": "switch-1",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 8, switch 583979 -> 577568 at 60-70 s",
+          "comment": "Make the rain much more gentle, with the occasional droplet, and lower it's volume",
+          "ratings": {
+            "render woodland-endless rev 8, switch 583979 -> 577568 at 60-70 s": {
+              "fidelity": 4,
+              "listening_comfort": 4
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 5
+            }
+          }
+        },
+        {
+          "test": "ab-004",
+          "trial": "finnish-bed",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 8, inside 326444 (uploader notes hum; high-passed 120 Hz)",
+          "comment": "Rain needs to be a little quieter, and there's a strange weering noise faintly in the background",
+          "ratings": {
+            "render woodland-endless rev 8, inside 326444 (uploader notes hum; high-passed 120 Hz)": {
+              "fidelity": 5,
+              "listening_comfort": 3
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "wood-after-rain-bed",
+      "statement": "Nice and gentle with the occasional droplet sound",
+      "scope": {
+        "scene_tags": [
+          "woodland-after-rain"
+        ]
+      },
+      "rule": {
+        "kind": "prefer-assets",
+        "assets": [
+          "fs-277466"
+        ]
+      },
+      "evidence": [
+        {
+          "test": "ab-005",
+          "trial": "switch-1",
+          "choice": "real (Freesound 277466)",
+          "other": "render woodland-endless rev 9, base switch 414098 -> 623011 at 60-70 s",
+          "comment": "Clip 2 rain is nice and gentle with the occasional droplet sound",
+          "ratings": {
+            "render woodland-endless rev 9, base switch 414098 -> 623011 at 60-70 s": {
+              "fidelity": 3,
+              "listening_comfort": 3
+            },
+            "real (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            }
+          }
+        },
+        {
+          "test": "ab-006",
+          "trial": "vs-raw-join",
+          "choice": "raw recording (Freesound 277466)",
+          "other": "render woodland-endless rev 10, join at 60-70 s",
+          "ratings": {
+            "raw recording (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 4
+            },
+            "render woodland-endless rev 10, join at 60-70 s": {
+              "fidelity": 3,
+              "listening_comfort": 3
+            }
+          }
+        },
+        {
+          "test": "ab-007",
+          "trial": "vs-raw-join",
+          "choice": "raw recording (Freesound 277466)",
+          "other": "render woodland-endless rev 11, join at 60-70 s",
+          "comment": "Prefer 2 for gentleness",
+          "ratings": {
+            "raw recording (Freesound 277466)": {
+              "fidelity": 5,
+              "listening_comfort": 5
+            },
+            "render woodland-endless rev 11, join at 60-70 s": {
+              "fidelity": 4,
+              "listening_comfort": 3
+            }
+          }
+        }
+      ],
+      "status": "active"
+    },
+    {
+      "id": "recorded-not-synthesised",
+      "statement": "Only the birds sound real; [synthesised] rain sounds like static and a tiny drum",
+      "rule": {
+        "kind": "note",
+        "value": "Prefer field recordings to synthesised layers (ab-001 comments; see ADR-023)."
+      },
+      "evidence": [
+        {
+          "test": "ab-001",
+          "comment": "Only the birds sound real; Clip 2 sounds like static and a tiny drum; Birds sounded close, the rest of the sounds didn't work well"
+        }
+      ],
+      "status": "active"
+    }
+  ],
+  "observations": [
+    {
+      "test": "ab-003",
+      "trial": "real-rain-1",
+      "choice": "real (Freesound 872091)",
+      "other": "render rainfall rev 4",
+      "ratings": {
+        "render rainfall rev 4": {
+          "fidelity": 3,
+          "listening_comfort": 2
+        },
+        "real (Freesound 872091)": {
+          "fidelity": 5,
+          "listening_comfort": 3
+        }
+      }
+    },
+    {
+      "test": "ab-003",
+      "trial": "real-rain-2",
+      "choice": "render rainfall rev 4",
+      "other": "real (Freesound 164875)",
+      "ratings": {
+        "real (Freesound 164875)": {
+          "fidelity": 3,
+          "listening_comfort": 2
+        },
+        "render rainfall rev 4": {
+          "fidelity": 5,
+          "listening_comfort": 3
+        }
+      }
+    },
+    {
+      "test": "ab-004",
+      "trial": "switch-2",
+      "choice": "render woodland-endless rev 8, switch 577568 -> 326444 at 120-130 s",
+      "other": "real (Freesound 277466)",
+      "ratings": {
+        "real (Freesound 277466)": {
+          "listening_comfort": 4,
+          "fidelity": 5
+        },
+        "render woodland-endless rev 8, switch 577568 -> 326444 at 120-130 s": {
+          "fidelity": 5,
+          "listening_comfort": 4
+        }
+      }
+    },
+    {
+      "test": "ab-004",
+      "trial": "loop-point",
+      "choice": "render woodland-endless rev 8, spans the 900 s cycle seam",
+      "other": "real (Freesound 277466)",
+      "ratings": {
+        "real (Freesound 277466)": {
+          "fidelity": 5,
+          "listening_comfort": 5
+        },
+        "render woodland-endless rev 8, spans the 900 s cycle seam": {
+          "fidelity": 5,
+          "listening_comfort": 4
+        }
+      }
+    },
+    {
+      "test": "ab-005",
+      "trial": "loop-point",
+      "choice": "render woodland-endless rev 9, spans the 900 s cycle seam",
+      "other": "real (Freesound 277466)",
+      "comment": "The balance is more pleasant for Clip 1",
+      "ratings": {
+        "real (Freesound 277466)": {
+          "fidelity": 5,
+          "listening_comfort": 5
+        },
+        "render woodland-endless rev 9, spans the 900 s cycle seam": {
+          "fidelity": 5,
+          "listening_comfort": 3
+        }
+      }
+    },
+    {
+      "test": "ab-006",
+      "trial": "vs-raw-loop",
+      "choice": "raw recording (Freesound 277466)",
+      "other": "render woodland-endless rev 10, spans the 900 s cycle seam",
+      "ratings": {
+        "render woodland-endless rev 10, spans the 900 s cycle seam": {
+          "fidelity": 5,
+          "listening_comfort": 3
+        },
+        "raw recording (Freesound 277466)": {
+          "fidelity": 5,
+          "listening_comfort": 4
+        }
+      }
+    }
+  ],
+  "updated": "2026-12-03"
+}

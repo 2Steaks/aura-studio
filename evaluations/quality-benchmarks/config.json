@@ -1,0 +1,8 @@
+{
+  "benchmarks": [
+    {"id": "woodland", "manifest": "examples/woodland/manifest.json", "seconds": 120, "reference_tag": "scene-woodland-after-rain"},
+    {"id": "woodland-endless", "manifest": "examples/woodland-endless/manifest.json", "seconds": 120, "reference_tag": "scene-woodland-after-rain"},
+    {"id": "rainfall", "manifest": "examples/rainfall/manifest.json", "seconds": 120, "reference_tag": "scene-rain-on-tent"},
+    {"id": "ocean", "manifest": "examples/ocean/manifest.json", "seconds": 120, "reference_tag": "scene-shingle-beach"}
+  ]
+}

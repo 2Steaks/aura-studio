@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://soundscape-skills/schemas/preferences.schema.json",
+  "title": "Listener preferences",
+  "description": "One listener's learned soundscape tastes. Every preference quotes the listener's own words and the listening-test evidence behind it. Rules use a small vocabulary that `soundscape prefs apply` can turn into manifest changes; anything else is a note the director reads.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["preferences_version", "listener", "preferences"],
+  "properties": {
+    "preferences_version": { "const": "0.1.0" },
+    "listener": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "updated": { "type": "string", "format": "date" },
+    "preferences": { "type": "array", "items": { "$ref": "#/$defs/preference" } },
+    "observations": {
+      "description": "Decoded listening-test comments not yet turned into preferences (written by `prefs evidence`).",
+      "type": "array", "items": { "$ref": "#/$defs/evidence" }
+    }
+  },
+  "$defs": {
+    "preference": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "statement", "rule", "evidence", "status"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "statement": { "type": "string", "description": "The taste in the listener's own words (quote or close paraphrase)." },
+        "scope": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "use_context": { "type": "array", "items": { "enum": ["sleep", "relaxation", "focus", "meditation", "background", "immersion"] } },
+            "scene_tags": { "type": "array", "items": { "type": "string" }, "description": "Matched as substrings of the manifest id or environment biome, e.g. woodland-after-rain." }
+          }
+        },
+        "rule": { "$ref": "#/$defs/rule" },
+        "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidence" } },
+        "against": { "type": "array", "items": { "$ref": "#/$defs/evidence" }, "description": "Results that went the other way. Keep them; a preference with as much against as for is not settled." },
+        "status": { "enum": ["active", "tentative", "retired"] }
+      }
+    },
+    "rule": {
+      "type": "object", "additionalProperties": false, "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["max-layers", "texture-under-bed-db", "event-under-bed-db", "avoid-tags", "avoid-assets", "prefer-assets", "max-loudness-lufs", "note"] },
+        "value": { "type": ["number", "string"] },
+        "tags": { "type": "array", "items": { "type": "string" }, "description": "avoid-tags; event-under-bed-db (which events, by source tag, e.g. birdsong)" },
+        "assets": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "evidence": {
+      "type": "object", "additionalProperties": false, "required": ["test"],
+      "properties": {
+        "test": { "type": "string" },
+        "trial": { "type": "string" },
+        "kind": { "enum": ["identify", "prefer"], "description": "identify: the choice is the clip judged real, not a liked clip." },
+        "date": { "type": "string" },
+        "choice": { "type": "string", "description": "Decoded: label of the clip the listener picked, or 'unsure'." },
+        "other": { "type": "string", "description": "Decoded: label of the clip not picked." },
+        "comment": { "type": "string" },
+        "ratings": { "type": "object" }
+      }
+    }
+  }
+}

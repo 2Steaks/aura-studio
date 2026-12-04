@@ -1,0 +1,129 @@
+{
+  "test": "ab-003",
+  "trials": {
+    "real-rain-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/954af71414.mp3",
+        "kind": "reference",
+        "asset": "ref-872091",
+        "attribution": "kevp888 (Freesound)",
+        "source_url": "https://freesound.org/s/872091/",
+        "start_s": 40,
+        "lufs": -26.29,
+        "label": "real (Freesound 872091)"
+      },
+      "b": {
+        "file": "clips/8be8f682fe.mp3",
+        "kind": "render",
+        "manifest": "rain-on-tent-pine-forest",
+        "revision": 4,
+        "start_s": 60,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-554674",
+          "fs-849219"
+        ],
+        "lufs": -26.29,
+        "label": "render rainfall rev 4"
+      }
+    },
+    "real-rain-2": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/d603342e45.mp3",
+        "kind": "reference",
+        "asset": "ref-164875",
+        "attribution": "LolitaPerdurabo (Freesound)",
+        "source_url": "https://freesound.org/s/164875/",
+        "start_s": 150,
+        "lufs": -26.14,
+        "label": "real (Freesound 164875)"
+      },
+      "b": {
+        "file": "clips/3128ea8bf2.mp3",
+        "kind": "render",
+        "manifest": "rain-on-tent-pine-forest",
+        "revision": 4,
+        "start_s": 165,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-554674",
+          "fs-849219"
+        ],
+        "lufs": -26.14,
+        "label": "render rainfall rev 4"
+      }
+    },
+    "endless-join": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/bff34877b8.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 40,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/46260c72bd.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 7,
+        "start_s": 45,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-435206",
+          "fs-489774",
+          "fs-583979",
+          "fs-676859",
+          "fs-676909",
+          "fs-690705"
+        ],
+        "lufs": -23.0,
+        "label": "render woodland-endless rev 7, spans a recording join at 60 s"
+      }
+    },
+    "endless-seam": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/195449ca4b.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 180,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/76e5f561cc.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 7,
+        "start_s": 885,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-435206",
+          "fs-489774",
+          "fs-583979",
+          "fs-676859",
+          "fs-676909",
+          "fs-690705"
+        ],
+        "lufs": -23.0,
+        "label": "render woodland-endless rev 7, spans the 900 s cycle seam"
+      }
+    }
+  }
+}

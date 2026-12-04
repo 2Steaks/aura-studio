@@ -1,0 +1,72 @@
+{
+ "render": {
+  "manifest_id": "woodland-after-rain",
+  "revision": 8,
+  "seed": 20261130,
+  "duration_s": 300,
+  "sample_rate": 48000,
+  "output": "stereo",
+  "mode": "fixed",
+  "layers": {
+   "bed-wet-forest": {
+    "method": "recording",
+    "skipped": [],
+    "rendered": true
+   },
+   "texture-canopy-wind": {
+    "method": "recording",
+    "skipped": [],
+    "rendered": true
+   }
+  },
+  "missing_layers": []
+ },
+ "analysis": {
+  "metrics": {
+   "integrated_lufs": -24.0,
+   "true_peak_dbtp": -3.642,
+   "loudness_range_lu": 14.847,
+   "max_short_term_lufs_delta_10s": 5.326,
+   "max_momentary_minus_short_term_lu": 12.042,
+   "max_sustained_level_change_lu_per_s": 18.918,
+   "click_scope": "synthesised/edited layers + recording joins",
+   "click_count": 0.0,
+   "click_times_s": [],
+   "integrated_lufs_abs_error": 0.0,
+   "bird_active_fraction": 0.0
+  },
+  "layers": {},
+  "checks": [
+   {
+    "id": "integrated-loudness",
+    "status": "pass",
+    "value": 0.0,
+    "threshold": 1
+   },
+   {
+    "id": "true-peak",
+    "status": "pass",
+    "value": -3.642,
+    "threshold": -1
+   },
+   {
+    "id": "no-abrupt-level",
+    "status": "pass",
+    "value": 5.326,
+    "threshold": 8
+   },
+   {
+    "id": "no-clicks",
+    "status": "pass",
+    "value": 0,
+    "threshold": 0
+   },
+   {
+    "id": "loudness-range",
+    "status": "pass",
+    "value": 14.85,
+    "threshold": 18
+   }
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+  "test": "ab-001",
+  "trials": {
+    "real-woodland": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/cc8228735a.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 40,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/f7f973b905.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 6,
+        "start_s": 225,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "render woodland rev 6"
+      }
+    },
+    "real-rain-tent": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/bffcb8ba4b.mp3",
+        "kind": "reference",
+        "asset": "ref-872091",
+        "attribution": "kevp888 (Freesound)",
+        "source_url": "https://freesound.org/s/872091/",
+        "start_s": 60,
+        "lufs": -25.48,
+        "label": "real (Freesound 872091)"
+      },
+      "b": {
+        "file": "clips/0641b88851.mp3",
+        "kind": "render",
+        "manifest": "rain-on-tent-pine-forest",
+        "revision": 3,
+        "start_s": 60,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -25.48,
+        "label": "render rainfall rev 3"
+      }
+    },
+    "air": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/1c8ce5d74d.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 6,
+        "start_s": 115,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "current"
+      },
+      "b": {
+        "file": "clips/38db3cc5a2.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 6,
+        "start_s": 115,
+        "overrides": {
+          "layers[bed-forest-air].processing.lowpass_hz": 14000,
+          "layers[bed-forest-air].source.fallbacks[0].parameters.lowpass_hz": 12000,
+          "layers[texture-canopy-drip-wash].processing.lowpass_hz": 13000,
+          "mix.master.lowpass_hz": 19000
+        },
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "more air (highs opened up)"
+      }
+    },
+    "gust-level": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/6d764c6e96.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 5,
+        "start_s": 125,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "gusts -26..-20 dB (current)"
+      },
+      "b": {
+        "file": "clips/b4826c7893.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 5,
+        "start_s": 125,
+        "overrides": {
+          "layers[event-canopy-gusts].level.gain_db": {
+            "dist": "uniform",
+            "min": -29,
+            "max": -23
+          }
+        },
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "gusts -29..-23 dB"
+      }
+    },
+    "binaural": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/c835a72b0e.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 6,
+        "start_s": 150,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "stereo"
+      },
+      "b": {
+        "file": "clips/d4861cd000.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 6,
+        "start_s": 150,
+        "overrides": {},
+        "binaural": true,
+        "lufs": -23.0,
+        "label": "binaural"
+      }
+    },
+    "bird-level": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/0312825ce0.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 6,
+        "start_s": 225,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "current"
+      },
+      "b": {
+        "file": "clips/cd18ec4241.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 6,
+        "start_s": 225,
+        "overrides": {
+          "layers[event-robin].level.gain_db": {
+            "dist": "uniform",
+            "min": -21,
+            "max": -16
+          },
+          "layers[event-blackbird].level.gain_db": {
+            "dist": "uniform",
+            "min": -24,
+            "max": -19
+          }
+        },
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "birds +4 dB"
+      }
+    }
+  }
+}

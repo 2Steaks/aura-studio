@@ -1,0 +1,59 @@
+{
+ "manifest": "examples/rainfall/manifest.json",
+ "revision": 4,
+ "seconds": 120,
+ "metrics": {
+  "integrated_lufs": -26.077,
+  "true_peak_dbtp": -2.3,
+  "loudness_range_lu": 4.739,
+  "max_short_term_lufs_delta_10s": 1.902,
+  "click_count": 0.0
+ },
+ "layers": {},
+ "checks": {
+  "integrated-loudness": "pass",
+  "true-peak": "pass",
+  "transient-ceiling": "pass",
+  "cycle-seam": "not-measured",
+  "loudness-range": "pass"
+ },
+ "profile": {
+  "duration_s": 120.0,
+  "spectral_balance_db": {
+   "63": -15.28,
+   "125": -9.72,
+   "250": -4.49,
+   "500": -0.96,
+   "1000": 0.0,
+   "2000": -1.85,
+   "4000": -7.13,
+   "8000": -11.09,
+   "16000": -18.02
+  },
+  "onset_rate_per_min": 256.5,
+  "modulation_db": {
+   "swell_0.1-1Hz": 1.44,
+   "burst_1-4Hz": 1.18,
+   "grain_4-16Hz": 2.07
+  },
+  "stereo_correlation": {
+   "low": 0.848,
+   "mid": 0.858,
+   "high": 0.587
+  },
+  "loudness_range_lu": 4.74
+ },
+ "missing_layers": [],
+ "reference": {
+  "tag": "scene-rain-on-tent",
+  "count": 2,
+  "inside_fraction": 0.706,
+  "findings": [
+   "balance_4000Hz: -7.1 vs real -1.9..0.1 (-2.3 dB outside)",
+   "balance_8000Hz: -11.1 vs real -7.0..-5.3 (-1.1 dB outside)",
+   "stereo_corr_low: 0.8 vs real 0.4..0.6 (+0.1  outside)",
+   "stereo_corr_mid: 0.9 vs real 0.0..0.6 (+0.1  outside)",
+   "loudness_range_lu: 4.7 vs real 6.4..7.6 (-0.2 LU outside)"
+  ]
+ }
+}

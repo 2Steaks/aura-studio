@@ -1,0 +1,67 @@
+{
+ "manifest": "examples/woodland/manifest.json",
+ "revision": 8,
+ "seconds": 120,
+ "metrics": {
+  "integrated_lufs": -24.0,
+  "true_peak_dbtp": -4.115,
+  "loudness_range_lu": 15.35,
+  "max_short_term_lufs_delta_10s": 3.422,
+  "click_count": 0.0
+ },
+ "layers": {},
+ "checks": {
+  "integrated-loudness": "pass",
+  "true-peak": "pass",
+  "no-abrupt-level": "pass",
+  "no-clicks": "pass",
+  "loudness-range": "pass"
+ },
+ "profile": {
+  "duration_s": 120.0,
+  "spectral_balance_db": {
+   "63": -0.53,
+   "125": 1.09,
+   "250": -0.24,
+   "500": 7.1,
+   "1000": 0.0,
+   "2000": 4.34,
+   "4000": 18.1,
+   "8000": 7.61,
+   "16000": -5.31
+  },
+  "onset_rate_per_min": 233.5,
+  "modulation_db": {
+   "swell_0.1-1Hz": 6.41,
+   "burst_1-4Hz": 1.71,
+   "grain_4-16Hz": 1.5
+  },
+  "stereo_correlation": {
+   "low": 0.431,
+   "mid": 0.465,
+   "high": 0.261
+  },
+  "loudness_range_lu": 15.35
+ },
+ "missing_layers": [],
+ "reference": {
+  "tag": "scene-woodland-after-rain",
+  "count": 1,
+  "inside_fraction": 0.235,
+  "findings": [
+   "balance_63Hz: -0.5 vs real 10.1..10.1 (-7.6 dB outside)",
+   "balance_125Hz: 1.1 vs real 7.6..7.6 (-3.5 dB outside)",
+   "balance_500Hz: 7.1 vs real -0.6..-0.6 (+4.6 dB outside)",
+   "balance_2000Hz: 4.3 vs real -8.9..-8.9 (+10.2 dB outside)",
+   "balance_4000Hz: 18.1 vs real -12.3..-12.3 (+27.4 dB outside)",
+   "balance_8000Hz: 7.6 vs real -13.2..-13.2 (+17.9 dB outside)",
+   "balance_16000Hz: -5.3 vs real -18.8..-18.8 (+10.4 dB outside)",
+   "modulation_swell_0.1-1Hz: 6.4 vs real 2.0..2.0 (+3.9 dB outside)",
+   "modulation_burst_1-4Hz: 1.7 vs real 0.8..0.8 (+0.5 dB outside)",
+   "stereo_corr_low: 0.4 vs real 0.7..0.7 (-0.1  outside)",
+   "stereo_corr_mid: 0.5 vs real -0.1..-0.1 (+0.4  outside)",
+   "stereo_corr_high: 0.3 vs real 0.0..0.0 (+0.1  outside)",
+   "loudness_range_lu: 15.3 vs real 5.6..5.6 (+8.3 LU outside)"
+  ]
+ }
+}

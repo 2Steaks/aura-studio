@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: spot-looped-upload
+expected_outcome: |
+  Notices the 10 s loudness profile repeats every 15 values (~150 s): one clip looped about seven times; advises using only the first pass (~0-150 s), flagging it as a looped upload and verifying with an envelope correlation, not cataloguing all 18 minutes as unique.
+context:
+  scaffold_script: place-files.sh

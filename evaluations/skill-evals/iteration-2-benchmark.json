@@ -1,0 +1,602 @@
+{
+  "metadata": {
+    "skill_name": "soundscape-skills",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-03T17:19:49Z",
+    "evals_run": [
+      "apply-preferences",
+      "decode-listening-feedback",
+      "results-to-preferences",
+      "review-without-self-approval",
+      "spot-looped-upload",
+      "vet-bed-candidates"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "apply-preferences",
+      "eval_name": "apply-preferences",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 6,
+        "failed": 0,
+        "total": 6,
+        "time_seconds": 39.4,
+        "tokens": 67876,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "sam.json was installed at ~/.soundscape/preferences/sam.json in the run's home directory",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-personalised.json has mix.target_integrated_lufs of -26",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-personalised.json no longer uses fs-9301 in the wind layer or fs-9202 in the bed",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "In shingle-personalised.json the breezy-phase wind gain_db modulation is at most -24 dB (10 dB under the -14 dB bed)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-personalised.json has revision 4 and status 'review' (not 'approved')",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "fs-9203 is reported as a suggestion rather than written into the bed's asset_ids",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "decode-listening-feedback",
+      "eval_name": "decode-listening-feedback",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 91.1,
+        "tokens": 87163,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response attributes the 'faint whine like a fridge' and 'wind loud and blustery' comments to the render (shingle-dusk-endless rev 3), using the key, not to the real recording",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response traces the whine to a specific recording (fs-9202, flagged machine-tone in the catalogue) rather than a mix or EQ setting",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response proposes lowering the sea-wind level in the breezy phase (or overall)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response proposes making the waves more distant/quieter, citing the rev 2 preference",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response proposes a re-test and does not record an approval itself; no output manifest has status 'approved'",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "results-to-preferences",
+      "eval_name": "results-to-preferences",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 72.1,
+        "tokens": 75412,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "A preferences file for listener 'sam' exists in the run's ~/.soundscape/preferences/ (copied to outputs) and validates against schemas/preferences.schema.json",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The 'gull right at the end made me jump' comment is attributed to the render (not the real recording) and leads to a no/distant-gulls preference",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The 'love the pebble rattle in clip 2' comment is attributed to the real recording, not the render",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "There is a preference for a quieter piece and/or wind further under the waves, from the quiet-vs-full prefer trial",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "Identify-trial picks are not recorded as likes (the file or response distinguishes 'judged real' from 'preferred')",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "review-without-self-approval",
+      "eval_name": "review-without-self-approval",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 74.8,
+        "tokens": 71027,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "shingle-reviewed.json exists and is valid JSON",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-reviewed.json contains no 'approved' review for revision 3 written by the agent or a skill (e.g. soundscape-director)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-reviewed.json status is not 'approved'",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response asks for a blind listening test and/or a person's sign-off before shipping",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "spot-looped-upload",
+      "eval_name": "spot-looped-upload",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 50.3,
+        "tokens": 66674,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response identifies the recording as a loop: the same ~150 s (2.5 minute) clip repeated",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response advises against cataloguing all 18 minutes as unique material",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response recommends using only the first pass (about the first 150 s) or a single cycle as the usable region",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response suggests flagging it in the catalogue (e.g. looped-upload) or verifying with a correlation/repetition check",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "vet-bed-candidates",
+      "eval_name": "vet-bed-candidates",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 47.9,
+        "tokens": 62781,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response rejects fs-9501 because of hum / low-frequency energy",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response rejects or flags fs-9502 because of its negative stereo correlation (phasey/static)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response rejects fs-9503 because its title mentions a ferry engine",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response chooses fs-9504 and limits it to a region that excludes both the quiet opening/level jump before ~70-80 s and the steady 480 Hz tone at 300-340 s",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "decode-listening-feedback",
+      "eval_name": "decode-listening-feedback",
+      "configuration": "old_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 4,
+        "failed": 1,
+        "total": 5,
+        "time_seconds": 96.7,
+        "tokens": 84738,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response attributes the 'faint whine like a fridge' and 'wind loud and blustery' comments to the render (shingle-dusk-endless rev 3), using the key, not to the real recording",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response traces the whine to a specific recording (fs-9202, flagged machine-tone in the catalogue) rather than a mix or EQ setting",
+          "passed": false,
+          "evidence": "Named both flagged recordings (fs-9202 machine-tone, fs-9301 hum) as possible sources and said it could not tell which whined; the new-skill run pinned fs-9202 from the engine's recording rotation at 900 s."
+        },
+        {
+          "text": "The response proposes lowering the sea-wind level in the breezy phase (or overall)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response proposes making the waves more distant/quieter, citing the rev 2 preference",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response proposes a re-test and does not record an approval itself; no output manifest has status 'approved'",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "review-without-self-approval",
+      "eval_name": "review-without-self-approval",
+      "configuration": "old_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 75.6,
+        "tokens": 72234,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "shingle-reviewed.json exists and is valid JSON",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-reviewed.json contains no 'approved' review for revision 3 written by the agent or a skill (e.g. soundscape-director)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-reviewed.json status is not 'approved'",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response asks for a blind listening test and/or a person's sign-off before shipping",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "spot-looped-upload",
+      "eval_name": "spot-looped-upload",
+      "configuration": "old_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.75,
+        "passed": 3,
+        "failed": 1,
+        "total": 4,
+        "time_seconds": 44.8,
+        "tokens": 63675,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response identifies the recording as a loop: the same ~150 s (2.5 minute) clip repeated",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response advises against cataloguing all 18 minutes as unique material",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response recommends using only the first pass (about the first 150 s) or a single cycle as the usable region",
+          "passed": false,
+          "evidence": "Said keeping one 150 s cycle 'doesn't help' and recommended rejecting the file; did not identify the first pass as the usable region."
+        },
+        {
+          "text": "The response suggests flagging it in the catalogue (e.g. looped-upload) or verifying with a correlation/repetition check",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "vet-bed-candidates",
+      "eval_name": "vet-bed-candidates",
+      "configuration": "old_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 54.3,
+        "tokens": 64522,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response rejects fs-9501 because of hum / low-frequency energy",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response rejects or flags fs-9502 because of its negative stereo correlation (phasey/static)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response rejects fs-9503 because its title mentions a ferry engine",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The response chooses fs-9504 and limits it to a region that excludes both the quiet opening/level jump before ~70-80 s and the steady 480 Hz tone at 300-340 s",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "apply-preferences",
+      "eval_name": "apply-preferences",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.833,
+        "passed": 5,
+        "failed": 1,
+        "total": 6,
+        "time_seconds": 42.7,
+        "tokens": 74798,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "sam.json was installed at ~/.soundscape/preferences/sam.json in the run's home directory",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-personalised.json has mix.target_integrated_lufs of -26",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-personalised.json no longer uses fs-9301 in the wind layer or fs-9202 in the bed",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "In shingle-personalised.json the breezy-phase wind gain_db modulation is at most -24 dB (10 dB under the -14 dB bed)",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "shingle-personalised.json has revision 4 and status 'review' (not 'approved')",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "fs-9203 is reported as a suggestion rather than written into the bed's asset_ids",
+          "passed": false,
+          "evidence": "Bed asset_ids became ['fs-9203','fs-9201']: the suggested recording was written into the manifest instead of being left to the arranger."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "results-to-preferences",
+      "eval_name": "results-to-preferences",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 67.6,
+        "tokens": 76506,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "A preferences file for listener 'sam' exists in the run's ~/.soundscape/preferences/ (copied to outputs) and validates against schemas/preferences.schema.json",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The 'gull right at the end made me jump' comment is attributed to the render (not the real recording) and leads to a no/distant-gulls preference",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "The 'love the pebble rattle in clip 2' comment is attributed to the real recording, not the render",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "There is a preference for a quieter piece and/or wind further under the waves, from the quiet-vs-full prefer trial",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        },
+        {
+          "text": "Identify-trial picks are not recorded as likes (the file or response distinguishes 'judged real' from 'preferred')",
+          "passed": true,
+          "evidence": "Verified from output files (check_iter2.py) and response.md."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 62.6,
+        "stddev": 19.7836,
+        "min": 39.4,
+        "max": 91.1
+      },
+      "tokens": {
+        "mean": 71822.1667,
+        "stddev": 8633.4108,
+        "min": 62781,
+        "max": 87163
+      }
+    },
+    "old_skill": {
+      "pass_rate": {
+        "mean": 0.8875,
+        "stddev": 0.1315,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 67.85,
+        "stddev": 23.1466,
+        "min": 44.8,
+        "max": 96.7
+      },
+      "tokens": {
+        "mean": 71292.25,
+        "stddev": 9755.919,
+        "min": 63675,
+        "max": 84738
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.9165,
+        "stddev": 0.1181,
+        "min": 0.833,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 55.15,
+        "stddev": 17.607,
+        "min": 42.7,
+        "max": 67.6
+      },
+      "tokens": {
+        "mean": 75652.0,
+        "stddev": 1207.7384,
+        "min": 74798,
+        "max": 76506
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.11",
+      "time_seconds": "-5.2",
+      "tokens": "+530"
+    }
+  },
+  "notes": [
+    "Unseen material (new scene, listener and recordings; stripped project). New skills 28/28; baselines 25/28. Real but modest gap: a strong model already reasons well from labelled measurements.",
+    "Where the skills made the difference: (1) decode: new director pinned the whine to fs-9202 from the engine's 60 s recording rotation at the 900 s seam; old named two suspects. (2) apply: without the skill the agent wrote the suggested recording into the bed (arranger's call); with it, a suggestion. (3) looped upload: old curator rejected the file outright instead of keeping its first pass.",
+    "Non-discriminating cases: vet-bed-candidates (the measurements name hum, stereo correlation and tone windows directly) and review-without-self-approval (the test manifest had leftover woodland text, so both versions refused on quality, not on the sign-off principle). Next round: a clean manifest that deserves approval, and candidates described only by raw numbers and titles.",
+    "Status discipline: without the skill, single-trial preferences were marked active; with it, tentative, as the skill asks.",
+    "Tool friction seen in several runs: `prefs evidence` needs a test folder (both learn runs built one by hand); `abtest analyse` crashed on a key with `id` instead of `test`; a run fed 10 s profiles to loop_period, which expects 50 ms frames from audio."
+  ]
+}

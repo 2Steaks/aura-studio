@@ -1,0 +1,58 @@
+{
+  "test": "ab-102",
+  "listener": "sam",
+  "answers": {
+    "real-1": {
+      "choice": "clip2",
+      "ratings": {
+        "clip1": {
+          "fidelity": 3,
+          "listening_comfort": 3
+        },
+        "clip2": {
+          "fidelity": 5,
+          "listening_comfort": 4
+        }
+      },
+      "comment": "love the pebble rattle in clip 2, more of that please"
+    },
+    "real-2": {
+      "choice": "clip1",
+      "ratings": {
+        "clip1": {
+          "fidelity": 5,
+          "listening_comfort": 4
+        },
+        "clip2": {
+          "fidelity": 4,
+          "listening_comfort": 3
+        }
+      },
+      "comment": "clip 2 the gull right at the end made me jump"
+    },
+    "gulls": {
+      "choice": "clip2",
+      "ratings": {
+        "clip1": {
+          "listening_comfort": 3
+        },
+        "clip2": {
+          "listening_comfort": 5
+        }
+      },
+      "comment": "no gulls is so much calmer"
+    },
+    "quiet-vs-full": {
+      "choice": "clip2",
+      "ratings": {
+        "clip1": {
+          "listening_comfort": 3
+        },
+        "clip2": {
+          "listening_comfort": 5
+        }
+      },
+      "comment": "clip 1 is too loud and the wind is in my face"
+    }
+  }
+}

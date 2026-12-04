@@ -1,0 +1,42 @@
+# Integrating soundscape-skills into an app (start here)
+
+For a Claude Code session opened in the app's repository (e.g. Aura). Read this, then read the app's code, then propose a plan before changing anything.
+
+## What this repo is
+
+- **10 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `soundscape-director`.
+- **A Python engine** (`soundscape/`): manifests in, audio out. One-shot render, endless streaming player (stateless windows, resume, transitions), quality analysis, blind listening tests, listener preferences.
+- **Pieces signed off by a person after blind tests:** `examples/woodland`, `examples/woodland-endless`, `examples/rainfall`. `examples/ocean` is not reworked yet (still synthesised).
+- **Decisions and limits:** `documentation/architecture.md` (ADRs 001-025, known limitations). **Open work:** `documentation/tickets.md`.
+
+```bash
+pip install -e .                       # dependencies from pyproject.toml
+python -m pytest -q                    # FAST=1 skips the slow benchmark test
+python -m soundscape render examples/woodland/manifest.json --duration 120 -o out.wav --report out.json
+python -m soundscape stream examples/woodland-endless/manifest.json --seconds 600 -o out.wav --report out.json
+```
+
+## First question: how will the app play audio?
+
+| Option | What the app does | What it needs from here | Effort |
+|---|---|---|---|
+| **A. Pre-rendered** | Plays files (e.g. 60-min loops or long renders) | `render` / `stream` to files in a build step | Low |
+| **B. Server streaming** | Streams endless, never-repeating audio | A small service around `stream.Player` (it already renders by absolute time, resumes from state, and transitions between pieces) | Medium |
+| **C. On-device generation** | Generates live on the phone/browser | Port the player (timeline compiler + windowed renderer + recordings) to Swift/Kotlin/Web Audio | High |
+
+Pick by reading the app: its platform, how it plays audio today, whether it has a backend, offline needs.
+
+## Gaps before shipping (any option)
+
+1. **Audio quality and licences.** Catalogue recordings are lossy Freesound previews (`quality.issues: lossy-preview`). Fetch the originals. Every CC-BY asset needs credit in the app: see `CREDITS.md` and each asset's `licence.attribution`. NC licences are never used.
+2. **Preferences per user.** `soundscape/preferences.py` stores `~/.soundscape/preferences/<listener>.json` on one machine. An app needs per-user storage (server or device) behind the same schema (`schemas/preferences.schema.json`).
+3. **Content.** Three signed-off pieces. More need the same loop: curate recordings, arrange, blind test, sign-off by a person (see `soundscape-director`).
+4. **Evidence.** Listening tests so far had one listener. Run `abtest` with several before launch.
+5. **Hygiene.** CI for the test suite; the Freesound API key must come from the environment (`FREESOUND_API_KEY`), never the repo.
+
+## Rules that must survive integration
+
+- **A person signs off** every piece. Agents record `ready-for-sign-off`, never `approved` (validator-enforced).
+- **Recordings first** (ADR-023). Synthesis only fills gaps, and only after a blind test passes it.
+- **Determinism:** same manifest and seed give the same audio at the same absolute time. Don't break it with wall-clock randomness.
+- **Loudness:** pieces are mastered to their manifest target (calm contexts around -24 to -27 LUFS). Don't add app-side normalisation on top without checking.

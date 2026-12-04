@@ -1,0 +1,112 @@
+{
+  "test": "ab-002",
+  "trials": {
+    "real-woodland-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/6f20674fad.mp3",
+        "kind": "reference",
+        "asset": "ref-277466",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/",
+        "start_s": 40,
+        "lufs": -23.0,
+        "label": "real (Freesound 277466)"
+      },
+      "b": {
+        "file": "clips/4e60d001ac.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 7,
+        "start_s": 115,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "render woodland rev 7"
+      }
+    },
+    "real-woodland-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "a": {
+        "file": "clips/f9034e339f.mp3",
+        "kind": "reference",
+        "asset": "ref-554417",
+        "attribution": "bruno.auzet (Freesound)",
+        "source_url": "https://freesound.org/s/554417/",
+        "start_s": 60,
+        "lufs": -23.01,
+        "label": "real (Freesound 554417)"
+      },
+      "b": {
+        "file": "clips/48221aeaca.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 7,
+        "start_s": 215,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.01,
+        "label": "render woodland rev 7"
+      }
+    },
+    "added-birds": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/a4e17068a4.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 7,
+        "start_s": 225,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "with added birds"
+      },
+      "b": {
+        "file": "clips/22b3aafa52.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 7,
+        "start_s": 225,
+        "overrides": {
+          "layers[event-robin].timing.events_per_minute": 0,
+          "layers[event-blackbird].timing.events_per_minute": 0
+        },
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "recordings only, no added birds"
+      }
+    },
+    "wind": {
+      "clip1": "a",
+      "clip2": "b",
+      "a": {
+        "file": "clips/d853c1c22e.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 7,
+        "start_s": 140,
+        "overrides": {},
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "with canopy wind"
+      },
+      "b": {
+        "file": "clips/40c39402a7.mp3",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 7,
+        "start_s": 140,
+        "overrides": {
+          "layers[texture-canopy-wind].level.gain_db": -60
+        },
+        "binaural": false,
+        "lufs": -23.0,
+        "label": "no wind layer"
+      }
+    }
+  }
+}

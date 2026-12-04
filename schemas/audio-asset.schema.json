@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/2Steaks/soundscape-skills/schemas/audio-asset.schema.json",
+  "title": "Audio asset catalogue",
+  "description": "Catalogue of audio material (field recordings, generated clips, baked procedural audio) with provenance, licence and technical metadata. Version 0.1.0. Owned by field-recording-curator (recordings) and generative-audio-designer (generated).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["catalogue_version", "assets"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "catalogue_version": { "const": "0.1.0" },
+    "assets": { "type": "array", "items": { "$ref": "#/$defs/asset" } }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 96 },
+    "asset": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "path", "sha256", "origin", "licence", "technical", "tags", "description"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "path": { "type": "string", "description": "Relative to the catalogue file." },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "origin": { "enum": ["field-recording", "generated", "procedural-bake", "library"] },
+        "description": { "type": "string" },
+        "tags": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "species": { "type": "string", "description": "Scientific name for biophony, e.g. Erithacus rubecula." },
+        "licence": {
+          "type": "object", "additionalProperties": false, "required": ["type"],
+          "properties": {
+            "type": { "enum": ["CC0", "CC-BY", "owned", "licensed", "commercial-generated"] },
+            "attribution": { "type": "string" },
+            "source_url": { "type": "string", "format": "uri" },
+            "terms_note": { "type": "string" }
+          },
+          "allOf": [{
+            "if": { "properties": { "type": { "const": "CC-BY" } } },
+            "then": { "required": ["attribution", "source_url"] }
+          }]
+        },
+        "provenance": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "author": { "type": "string" },
+            "recorded_at": { "type": "string" },
+            "location": { "type": "string" },
+            "equipment": { "type": "string" },
+            "generator": {
+              "type": "object", "additionalProperties": false, "required": ["provider", "model", "prompt"],
+              "properties": {
+                "provider": { "type": "string" }, "model": { "type": "string" },
+                "prompt": { "type": "string" }, "seed": { "type": "integer" }
+              }
+            }
+          }
+        },
+        "technical": {
+          "type": "object", "additionalProperties": false,
+          "required": ["duration_s", "sample_rate", "channels", "bit_depth"],
+          "properties": {
+            "duration_s": { "type": "number", "exclusiveMinimum": 0 },
+            "sample_rate": { "type": "integer", "minimum": 8000 },
+            "channels": { "type": "integer", "minimum": 1, "maximum": 16 },
+            "channel_layout": { "enum": ["mono", "stereo", "ambisonic-foa", "other"] },
+            "bit_depth": { "enum": [16, 24, 32] },
+            "integrated_lufs": { "type": "number" },
+            "true_peak_dbtp": { "type": "number" },
+            "noise_floor_dbfs": { "type": "number", "maximum": 0 }
+          }
+        },
+        "loop": {
+          "type": "object", "additionalProperties": false, "required": ["start_s", "end_s", "crossfade_s"],
+          "properties": {
+            "start_s": { "type": "number", "minimum": 0 },
+            "end_s": { "type": "number", "exclusiveMinimum": 0 },
+            "crossfade_s": { "type": "number", "minimum": 0 }
+          }
+        },
+        "segments": {
+          "description": "Usable regions of the file: phrases for event layers, usable stretches for continuous layers (e.g. the first pass of a looped upload).",
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["start_s", "end_s"],
+            "properties": {
+              "start_s": { "type": "number", "minimum": 0 },
+              "end_s": { "type": "number", "exclusiveMinimum": 0 },
+              "label": { "type": "string" }
+            }
+          }
+        },
+        "quality": {
+          "type": "object", "additionalProperties": false,
+          "properties": {
+            "rating": { "type": "number", "minimum": 1, "maximum": 5 },
+            "issues": { "type": "array", "items": { "enum": ["clipping", "wind-noise", "handling-noise", "hum", "artefacts", "background-voices", "traffic", "low-sample-rate", "short", "lossy-preview", "looped-upload", "machine-tone"] } },
+            "reviewed_by": { "type": "string" },
+            "notes": { "type": "string", "description": "Free-text review findings, e.g. where a looped upload repeats." }
+          }
+        }
+      }
+    }
+  }
+}
