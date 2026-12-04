@@ -1,0 +1,137 @@
+{
+  "id": "ab-009",
+  "title": "Soundscape listening test #9",
+  "intro": "The two woodland pieces, before and after swapping their recordings for the originals (they were compressed previews). Each trial plays the same moment from each version, about 30 seconds per clip, level-matched, in random order, lossless. The difference is small: 'Can't tell' is a fine answer. Headphones, please.",
+  "clip_seconds": 30,
+  "clip_format": "flac",
+  "loudness_lufs": -23,
+  "seed": 9,
+  "trials": [
+    {
+      "id": "endless-join",
+      "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are the endless woodland, across a join between recordings.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "woodland-endless rev 11 (previews), joins at 60-70 s",
+        "manifest": "evaluations/listening-tests/ab-009/woodland-endless-previous.json",
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "start_s": 50
+      },
+      "b": {
+        "label": "woodland-endless rev 12 (originals), joins at 60-70 s",
+        "manifest": "examples/woodland-endless/manifest.json",
+        "start_s": 50
+      }
+    },
+    {
+      "id": "endless-breezy",
+      "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are the endless woodland, in its breezier spell.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "woodland-endless rev 11 (previews), breezy phase",
+        "manifest": "evaluations/listening-tests/ab-009/woodland-endless-previous.json",
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "start_s": 280
+      },
+      "b": {
+        "label": "woodland-endless rev 12 (originals), breezy phase",
+        "manifest": "examples/woodland-endless/manifest.json",
+        "start_s": 280
+      }
+    },
+    {
+      "id": "endless-seam",
+      "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are the endless woodland, across the point where its 15-minute cycle starts again.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "woodland-endless rev 11 (previews), cycle seam at 900 s",
+        "manifest": "evaluations/listening-tests/ab-009/woodland-endless-previous.json",
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "start_s": 885
+      },
+      "b": {
+        "label": "woodland-endless rev 12 (originals), cycle seam at 900 s",
+        "manifest": "examples/woodland-endless/manifest.json",
+        "start_s": 885
+      }
+    },
+    {
+      "id": "endless-wrap",
+      "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are the endless woodland, where the forest recording starts its next pass.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "woodland-endless rev 11 (previews), bed wrap at 1680 s and the drip transient at 1680.0 s",
+        "manifest": "evaluations/listening-tests/ab-009/woodland-endless-previous.json",
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "start_s": 1665
+      },
+      "b": {
+        "label": "woodland-endless rev 12 (originals), bed wrap at 1680 s and the drip transient at 1680.0 s",
+        "manifest": "examples/woodland-endless/manifest.json",
+        "start_s": 1665
+      }
+    },
+    {
+      "id": "fixed-start",
+      "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are the five-minute woodland piece.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "woodland rev 8 (previews)",
+        "manifest": "evaluations/listening-tests/ab-009/woodland-previous.json",
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "start_s": 40
+      },
+      "b": {
+        "label": "woodland rev 9 (originals)",
+        "manifest": "examples/woodland/manifest.json",
+        "start_s": 40
+      }
+    },
+    {
+      "id": "fixed-late",
+      "kind": "prefer",
+      "question": "Which would you rather listen to for an hour?",
+      "context": "Both are the five-minute woodland piece, later on.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "woodland rev 8 (previews)",
+        "manifest": "evaluations/listening-tests/ab-009/woodland-previous.json",
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "start_s": 220
+      },
+      "b": {
+        "label": "woodland rev 9 (originals)",
+        "manifest": "examples/woodland/manifest.json",
+        "start_s": 220
+      }
+    }
+  ]
+}

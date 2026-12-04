@@ -151,7 +151,7 @@ The manifest is shared; each section has exactly one owner. Others send notes to
 
 ## Known limitations
 
-- **Recordings:** woodland, endless woodland and rain are recordings-only. Rain's two takes are Freesound originals (since 2026-12-04); the rest are still Freesound previews (lossy). Audio is fetched, not committed (ADR-027). Ocean still renders only its synthesised swell. Rain is 2 dB darker at 4 kHz and narrower than the tent references (71 % of features inside range); awaiting ab-003.
+- **Recordings:** woodland, endless woodland and rain are recordings-only. Every recording the three signed-off pieces use is now a Freesound original (2026-12-04; fs-583979's upload is itself an MP3, `lossy-original`); the rest of the catalogue is still previews (lossy). Audio is fetched, not committed (ADR-027). Ocean still renders only its synthesised swell. Rain is 2 dB darker at 4 kHz and narrower than the tent references (71 % of features inside range); awaiting ab-003.
 - **Woodland reference gap:** fs-277466 moved from reference to bed (ADR-024); the remaining woodland reference (ref-554417) is weak (traffic). Find a new independent after-rain reference before the next real-vs-render test.
 - **Looped uploads:** fs-554674 is a 216 s clip looped six times; only its first pass is used (`looped-upload` issue, 0-216 s region). Check long uploads for loops before cataloguing.
 - **Review sign-off:** woodland, endless woodland and rain now carry Ben's approval. Ocean (and older revisions) carry approvals written by the agent in the director role; new revisions go to `review` until a person signs off.

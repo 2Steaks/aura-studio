@@ -31,7 +31,7 @@ Pick by reading the app: its platform, how it plays audio today, whether it has 
 
 ## Gaps before shipping (any option)
 
-1. **Audio quality and licences.** Most catalogue recordings are still lossy Freesound previews (`quality.issues: lossy-preview`); Rainfall's are originals. Swap in the rest. Audio is never committed here: the app's import brings its own encoded copies. Every CC-BY asset needs credit in the app: see `CREDITS.md` and each asset's `licence.attribution`. NC licences are never used.
+1. **Audio quality and licences.** The three signed-off pieces use Freesound originals; the rest of the catalogue is still lossy previews (`quality.issues: lossy-preview`). Swap in the rest. Audio is never committed here: the app's import brings its own encoded copies. Every CC-BY asset needs credit in the app: see `CREDITS.md` and each asset's `licence.attribution`. NC licences are never used.
 2. **Preferences per user.** `soundscape/preferences.py` stores `~/.soundscape/preferences/<listener>.json` on one machine. An app needs per-user storage (server or device) behind the same schema (`schemas/preferences.schema.json`).
 3. **Content.** Three signed-off pieces. More need the same loop: curate recordings, arrange, blind test, sign-off by a person (see `soundscape-director`).
 4. **Evidence.** Listening tests so far had one listener. Run `abtest` with several before launch.

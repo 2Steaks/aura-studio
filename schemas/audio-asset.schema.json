@@ -91,7 +91,7 @@
           "type": "object", "additionalProperties": false,
           "properties": {
             "rating": { "type": "number", "minimum": 1, "maximum": 5 },
-            "issues": { "type": "array", "items": { "enum": ["clipping", "wind-noise", "handling-noise", "hum", "artefacts", "background-voices", "traffic", "low-sample-rate", "short", "lossy-preview", "looped-upload", "machine-tone"] } },
+            "issues": { "type": "array", "items": { "enum": ["clipping", "wind-noise", "handling-noise", "hum", "artefacts", "background-voices", "traffic", "low-sample-rate", "short", "lossy-preview", "lossy-original", "looped-upload", "machine-tone"] } },
             "reviewed_by": { "type": "string" },
             "notes": { "type": "string", "description": "Free-text review findings, e.g. where a looped upload repeats." }
           }

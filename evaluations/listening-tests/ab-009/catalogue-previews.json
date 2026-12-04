@@ -1,0 +1,233 @@
+{
+  "$schema": "../../../schemas/audio-asset.schema.json",
+  "catalogue_version": "0.1.0",
+  "assets": [
+    {
+      "id": "fs-583979",
+      "path": "../../../assets/field-recording/fs-583979.ogg",
+      "sha256": "49f185c6c5c0a2ec7514c3ddc1ae5b30b64d9a9d1303e788c76ca0e88e45c75e",
+      "origin": "field-recording",
+      "description": "Forest after the rain. Lithuania.",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "Kristijonas_Lucinskas (Freesound)",
+        "source_url": "https://freesound.org/s/583979/"
+      },
+      "technical": {
+        "duration_s": 271.3,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -13.33,
+        "noise_floor_dbfs": -56.8,
+        "integrated_lufs": -29.8
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Intermittent 600 Hz machine tone at 200-240 s (steady_tone_runs), excluded by the usable region."
+      },
+      "segments": [
+        {
+          "start_s": 90.0,
+          "end_s": 195.0,
+          "label": "steady level, no whine (gain step at ~80 s; steady 600 Hz machine tone 200-240 s, heard in ab-006)"
+        }
+      ]
+    },
+    {
+      "id": "fs-676859",
+      "path": "../../../assets/field-recording/fs-676859.ogg",
+      "sha256": "a8dcada7af4ff292efb9e5c5b84da17c5d73a9a4e18de1f16c8d59ccfdedbbbc",
+      "origin": "field-recording",
+      "description": "dripping park forest Kampina NL 1004AM  230223_0562.wav",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/676859/"
+      },
+      "technical": {
+        "duration_s": 219.959,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -9.11,
+        "noise_floor_dbfs": -47.5,
+        "integrated_lufs": -29.2
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Stereo correlation -0.30 (phasey) and 68 % above 4 kHz; heard as \"static\" in ab-003 after a switch from a bassier bed."
+      }
+    },
+    {
+      "id": "fs-435206",
+      "path": "../../../assets/field-recording/fs-435206.ogg",
+      "sha256": "ec935fe0ada579ef5b0ed60b7712ed05d7730714ea8911c4124f9959799083c0",
+      "origin": "field-recording",
+      "description": "SummerWindThroughOakLeaves41HzSampleRateJuly21st2018.WAV",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "leaves",
+        "trees",
+        "wind"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "kvgarlic (Freesound)",
+        "source_url": "https://freesound.org/s/435206/"
+      },
+      "technical": {
+        "duration_s": 237.173,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -21.82,
+        "noise_floor_dbfs": -49.8,
+        "integrated_lufs": -41.6
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "lossy-preview"
+        ]
+      }
+    },
+    {
+      "id": "fs-489774",
+      "path": "../../../assets/field-recording/fs-489774.ogg",
+      "sha256": "12b366a0fad9be36ede09949c7f21010b44536ccedc3f82ba6d7f60427078d1d",
+      "origin": "field-recording",
+      "description": "Winds and Leaves MIX From October 23rd 2019 Smaller File Size.WAV",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "leaves",
+        "trees",
+        "wind"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "kvgarlic (Freesound)",
+        "source_url": "https://freesound.org/s/489774/"
+      },
+      "technical": {
+        "duration_s": 799.795,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.64,
+        "noise_floor_dbfs": -55.3,
+        "integrated_lufs": -32.7
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "wind-noise"
+        ]
+      }
+    },
+    {
+      "id": "fs-577568",
+      "path": "../../../assets/field-recording/fs-577568.ogg",
+      "sha256": "d73428101a6efb51e44724ce670193e8448b9fc11764f67afedf1eb338a29e09",
+      "origin": "field-recording",
+      "description": "Water falling from forest trees after intense thunderstorm",
+      "tags": [
+        "after-rain",
+        "ambience",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "djtiii (Freesound)",
+        "source_url": "https://freesound.org/s/577568/"
+      },
+      "technical": {
+        "duration_s": 407.535,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -9.71,
+        "noise_floor_dbfs": -51.7,
+        "integrated_lufs": -34.7
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 240.0,
+          "end_s": 400.0,
+          "label": "after the storm: steady -38..-40 LUFS (first 220 s has heavy drops, 13 dB jumps)"
+        }
+      ]
+    },
+    {
+      "id": "fs-277466",
+      "path": "../../../assets/field-recording/fs-277466.ogg",
+      "sha256": "9af7076ba4c7f624dcef1828704342b1afbc4f5910b740f91930592397996661",
+      "origin": "field-recording",
+      "description": "the sound of a forest after rain / drops falling on ferns rear",
+      "tags": [
+        "after-rain",
+        "drips",
+        "forest",
+        "freesound",
+        "freesound-preview",
+        "ferns"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/277466/"
+      },
+      "technical": {
+        "duration_s": 285.696,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.07,
+        "noise_floor_dbfs": -64.1,
+        "integrated_lufs": -42.1
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ]
+      }
+    }
+  ]
+}

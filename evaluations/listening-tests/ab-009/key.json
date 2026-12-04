@@ -1,0 +1,253 @@
+{
+  "test": "ab-009",
+  "trials": {
+    "endless-join": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/f719089b20.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 11,
+        "start_s": 50,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "lufs": -23.0,
+        "label": "woodland-endless rev 11 (previews), joins at 60-70 s"
+      },
+      "b": {
+        "file": "clips/8f68052fc3.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 12,
+        "start_s": 50,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "lufs": -23.0,
+        "label": "woodland-endless rev 12 (originals), joins at 60-70 s"
+      }
+    },
+    "endless-breezy": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/12d09eaf01.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 11,
+        "start_s": 280,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "lufs": -23.0,
+        "label": "woodland-endless rev 11 (previews), breezy phase"
+      },
+      "b": {
+        "file": "clips/bcdeb50176.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 12,
+        "start_s": 280,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "lufs": -23.0,
+        "label": "woodland-endless rev 12 (originals), breezy phase"
+      }
+    },
+    "endless-seam": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/b3abc03ef0.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 11,
+        "start_s": 885,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "lufs": -23.0,
+        "label": "woodland-endless rev 11 (previews), cycle seam at 900 s"
+      },
+      "b": {
+        "file": "clips/b24c103dae.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 12,
+        "start_s": 885,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "lufs": -23.0,
+        "label": "woodland-endless rev 12 (originals), cycle seam at 900 s"
+      }
+    },
+    "endless-wrap": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/1a139e4451.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 11,
+        "start_s": 1665,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "lufs": -23.03,
+        "label": "woodland-endless rev 11 (previews), bed wrap at 1680 s and the drip transient at 1680.0 s"
+      },
+      "b": {
+        "file": "clips/281021cd09.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain-endless",
+        "revision": 12,
+        "start_s": 1665,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-277466",
+          "fs-435206",
+          "fs-489774",
+          "fs-577568",
+          "fs-583979"
+        ],
+        "lufs": -23.03,
+        "label": "woodland-endless rev 12 (originals), bed wrap at 1680 s and the drip transient at 1680.0 s"
+      }
+    },
+    "fixed-start": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/c12ad6a883.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 8,
+        "start_s": 40,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-435206",
+          "fs-489774",
+          "fs-583979",
+          "fs-676859"
+        ],
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "lufs": -23.0,
+        "label": "woodland rev 8 (previews)"
+      },
+      "b": {
+        "file": "clips/9e5c94603e.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 9,
+        "start_s": 40,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-435206",
+          "fs-489774",
+          "fs-583979",
+          "fs-676859"
+        ],
+        "lufs": -23.0,
+        "label": "woodland rev 9 (originals)"
+      }
+    },
+    "fixed-late": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/8f7f969dcd.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 8,
+        "start_s": 220,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-435206",
+          "fs-489774",
+          "fs-583979",
+          "fs-676859"
+        ],
+        "catalogue": "evaluations/listening-tests/ab-009/catalogue-previews.json",
+        "lufs": -23.0,
+        "label": "woodland rev 8 (previews)"
+      },
+      "b": {
+        "file": "clips/f0765aec1e.flac",
+        "kind": "render",
+        "manifest": "woodland-after-rain",
+        "revision": 9,
+        "start_s": 220,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-435206",
+          "fs-489774",
+          "fs-583979",
+          "fs-676859"
+        ],
+        "lufs": -23.0,
+        "label": "woodland rev 9 (originals)"
+      }
+    }
+  }
+}

@@ -944,8 +944,8 @@
     },
     {
       "id": "fs-583979",
-      "path": "field-recording/fs-583979.ogg",
-      "sha256": "49f185c6c5c0a2ec7514c3ddc1ae5b30b64d9a9d1303e788c76ca0e88e45c75e",
+      "path": "field-recording/fs-583979.mp3",
+      "sha256": "32a0ae8bd6bb0d6d0fc2e21791330c0be79c119dfd1db20df517f2617d5bc52c",
       "origin": "field-recording",
       "description": "Forest after the rain. Lithuania.",
       "tags": [
@@ -953,8 +953,7 @@
         "ambience",
         "drips",
         "forest",
-        "freesound",
-        "freesound-preview"
+        "freesound"
       ],
       "licence": {
         "type": "CC0",
@@ -967,15 +966,15 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -13.33,
-        "noise_floor_dbfs": -56.8,
-        "integrated_lufs": -29.8
+        "true_peak_dbtp": -13.31,
+        "noise_floor_dbfs": -56.7,
+        "integrated_lufs": -29.5
       },
       "quality": {
         "issues": [
-          "lossy-preview"
+          "lossy-original"
         ],
-        "notes": "Intermittent 600 Hz machine tone at 200-240 s (steady_tone_runs), excluded by the usable region."
+        "notes": "Freesound original, as downloaded 2026-12-04 (the upload itself is an MP3: no lossless source exists). Intermittent 600 Hz machine tone at 200-240 s (steady_tone_runs), excluded by the usable region. The machine-tone detector flags the whole original; the tone is the 200-240 s run, outside the usable region."
       },
       "segments": [
         {
@@ -1060,13 +1059,12 @@
     },
     {
       "id": "fs-435206",
-      "path": "field-recording/fs-435206.ogg",
-      "sha256": "ec935fe0ada579ef5b0ed60b7712ed05d7730714ea8911c4124f9959799083c0",
+      "path": "field-recording/fs-435206.wav",
+      "sha256": "ec62cb45e2d626a32350231c3ba5bcb0f941c22986dc1de7a64b50ce30db41b9",
       "origin": "field-recording",
       "description": "SummerWindThroughOakLeaves41HzSampleRateJuly21st2018.WAV",
       "tags": [
         "freesound",
-        "freesound-preview",
         "leaves",
         "trees",
         "wind"
@@ -1081,27 +1079,26 @@
         "sample_rate": 44100,
         "channels": 2,
         "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -21.82,
-        "noise_floor_dbfs": -49.8,
-        "integrated_lufs": -41.6
+        "bit_depth": 16,
+        "true_peak_dbtp": -21.65,
+        "noise_floor_dbfs": -49.7,
+        "integrated_lufs": -41.4
       },
       "quality": {
         "issues": [
-          "wind-noise",
-          "lossy-preview"
-        ]
+          "wind-noise"
+        ],
+        "notes": "Freesound original, as downloaded 2026-12-04."
       }
     },
     {
       "id": "fs-489774",
-      "path": "field-recording/fs-489774.ogg",
-      "sha256": "12b366a0fad9be36ede09949c7f21010b44536ccedc3f82ba6d7f60427078d1d",
+      "path": "field-recording/fs-489774.wav",
+      "sha256": "13731acd7d38c0f312314e3ea9ec316698a2a86ce3d28e2f45141d821956ecd0",
       "origin": "field-recording",
       "description": "Winds and Leaves MIX From October 23rd 2019 Smaller File Size.WAV",
       "tags": [
         "freesound",
-        "freesound-preview",
         "leaves",
         "trees",
         "wind"
@@ -1116,17 +1113,17 @@
         "sample_rate": 44100,
         "channels": 2,
         "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -0.64,
-        "noise_floor_dbfs": -55.3,
-        "integrated_lufs": -32.7
+        "bit_depth": 16,
+        "true_peak_dbtp": -0.75,
+        "noise_floor_dbfs": -55.1,
+        "integrated_lufs": -32.0
       },
       "quality": {
         "issues": [
           "hum",
-          "lossy-preview",
           "wind-noise"
-        ]
+        ],
+        "notes": "Freesound original, as downloaded 2026-12-04."
       }
     },
     {
@@ -1368,8 +1365,8 @@
     },
     {
       "id": "fs-577568",
-      "path": "field-recording/fs-577568.ogg",
-      "sha256": "d73428101a6efb51e44724ce670193e8448b9fc11764f67afedf1eb338a29e09",
+      "path": "field-recording/fs-577568.wav",
+      "sha256": "39176c4a0c429362bc61b123f0e4a90eb3b34031755e91b77aa934b063e0a0b5",
       "origin": "field-recording",
       "description": "Water falling from forest trees after intense thunderstorm",
       "tags": [
@@ -1377,8 +1374,7 @@
         "ambience",
         "drips",
         "forest",
-        "freesound",
-        "freesound-preview"
+        "freesound"
       ],
       "licence": {
         "type": "CC-BY",
@@ -1391,14 +1387,13 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -9.71,
-        "noise_floor_dbfs": -51.7,
-        "integrated_lufs": -34.7
+        "true_peak_dbtp": -9.42,
+        "noise_floor_dbfs": -51.1,
+        "integrated_lufs": -34.5
       },
       "quality": {
-        "issues": [
-          "lossy-preview"
-        ]
+        "issues": [],
+        "notes": "Freesound original, as downloaded 2026-12-04."
       },
       "segments": [
         {
@@ -1827,8 +1822,8 @@
     },
     {
       "id": "fs-277466",
-      "path": "field-recording/fs-277466.ogg",
-      "sha256": "9af7076ba4c7f624dcef1828704342b1afbc4f5910b740f91930592397996661",
+      "path": "field-recording/fs-277466.wav",
+      "sha256": "ae909637047a972e5e2d10770e5ad5942e92728914216e5ff64cc4bdb6994c3a",
       "origin": "field-recording",
       "description": "the sound of a forest after rain / drops falling on ferns rear",
       "tags": [
@@ -1836,7 +1831,6 @@
         "drips",
         "forest",
         "freesound",
-        "freesound-preview",
         "ferns"
       ],
       "licence": {
@@ -1850,14 +1844,13 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -12.07,
-        "noise_floor_dbfs": -64.1,
-        "integrated_lufs": -42.1
+        "true_peak_dbtp": -12.05,
+        "noise_floor_dbfs": -64.0,
+        "integrated_lufs": -41.9
       },
       "quality": {
-        "issues": [
-          "lossy-preview"
-        ]
+        "issues": [],
+        "notes": "Freesound original, as downloaded 2026-12-04."
       }
     }
   ]
