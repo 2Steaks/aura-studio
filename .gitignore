@@ -2,8 +2,17 @@ __pycache__/
 *.pyc
 .pytest_cache/
 *.egg-info/
-# renders are outputs, not sources
+# audio is never committed: catalogues pin each file by sha256 and
+# `python -m soundscape catalogue fetch` downloads it (renders are outputs, not sources)
 *.wav
+*.flac
+*.ogg
+*.mp3
+*.aif
+*.aiff
+*.m4a
+*.opus
 # listening-test clips can be rebuilt with `soundscape abtest build`; specs, keys and results are kept
 evaluations/listening-tests/*/clips/
 .env
+.venv/

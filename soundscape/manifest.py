@@ -323,9 +323,54 @@ def _check_status(m: dict, r: Report) -> None:
 ALWAYS_REQUIRED = ["manifest_version", "id", "title", "status", "provenance"]
 
 
-def validate(manifest: dict, partial: bool = False) -> Report:
+# ---------- playback profiles ----------
+
+def _check_aura(m: dict, r: Report) -> None:
+    """What AURA's port of the engine can't play yet (AURA ADR 0027, first version): endless
+    pieces of continuous recorded layers, width 1, constant per-layer filters, no reverb send.
+    Warnings: the piece is still valid, it just won't import into AURA."""
+    def warn(path, msg):
+        r.warn(path, f"aura: {msg}")
+    if m.get("duration", {}).get("mode") != "endless":
+        warn("$.duration.mode", "only endless pieces play in AURA")
+    if m.get("mix", {}).get("output", {}).get("channels") == "binaural":
+        warn("$.mix.output.channels", "binaural output isn't supported")
+    for i, l in enumerate(m.get("layers", [])):
+        lp = f"$.layers[{i}]"
+        if l.get("behaviour") != "continuous":
+            warn(f"{lp}.behaviour", f"{l['id']}: intermittent layers (events) aren't supported")
+        if l.get("triggers"):
+            warn(f"{lp}.triggers", f"{l['id']}: triggers aren't supported")
+        src = l.get("source", {})
+        if src.get("type") != "recording":
+            warn(f"{lp}.source.type", f"{l['id']}: only recorded sources play ({src.get('type')} isn't supported)")
+        elif any(f.get("type") != "recording" for f in src.get("fallbacks", [])):
+            warn(f"{lp}.source.fallbacks", f"{l['id']}: a non-recorded fallback can't play if the recording is missing")
+        proc = l.get("processing", {})
+        if proc.get("reverb_send", 0) > 0:
+            warn(f"{lp}.processing.reverb_send", f"{l['id']}: reverb sends aren't supported")
+        if proc.get("eq"):
+            warn(f"{lp}.processing.eq", f"{l['id']}: EQ bands aren't supported")
+        if l.get("behaviour") == "continuous" and l.get("spatial", {}).get("width", 0) < 1:   # events are point sources
+            warn(f"{lp}.spatial.width", f"{l['id']}: width below 1 isn't supported")
+    for pi, ph in enumerate(m.get("evolution", {}).get("phases", [])):
+        for mi, mod in enumerate(ph.get("modulations", [])):
+            path = f"$.evolution.phases[{pi}].modulations[{mi}]"
+            if mod["parameter"] == "lowpass_hz":
+                warn(path, f"{mod['layer']}: time-varying low-pass isn't supported")
+            elif mod["parameter"] == "reverb_send" and mod["to"] > 0:
+                warn(path, f"{mod['layer']}: reverb sends aren't supported")
+            elif mod["parameter"] == "width" and mod["to"] < 1:
+                warn(path, f"{mod['layer']}: width below 1 isn't supported")
+
+
+PROFILES = {"aura": _check_aura}
+
+
+def validate(manifest: dict, partial: bool = False, profile: str | None = None) -> Report:
     """partial=True validates an in-progress manifest: sections not yet written are
-    allowed to be missing, but every section present must be complete and valid."""
+    allowed to be missing, but every section present must be complete and valid.
+    profile names a player whose limits are reported as warnings (e.g. "aura")."""
     r = Report()
     schema = load_schema()
     if partial:
@@ -337,6 +382,8 @@ def validate(manifest: dict, partial: bool = False) -> Report:
         r.error(path, f"schema: {_short(e)}")
     if not schema_errors:  # semantic rules assume a well-formed document
         semantic_check(manifest, r)
+        if profile:
+            PROFILES[profile](manifest, r)
     return r
 
 
@@ -347,5 +394,5 @@ def _short(e) -> str:
     return e.message
 
 
-def validate_file(path: str | Path, partial: bool = False) -> Report:
-    return validate(json.loads(Path(path).read_text()), partial)
+def validate_file(path: str | Path, partial: bool = False, profile: str | None = None) -> Report:
+    return validate(json.loads(Path(path).read_text()), partial, profile)

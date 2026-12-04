@@ -60,6 +60,7 @@ def test_adding_a_layer_does_not_change_others():
     assert compile_timeline(m2).to_json()["events"]["event-robin"] == before
 
 
+@pytest.mark.needs_audio
 def test_render_bit_identical():
     m = load()
     a = render(m, duration_s=12, sample_rate=SR).audio
@@ -192,6 +193,7 @@ def test_missing_layers_reported():
 
 # ---------- full render + analysis ----------
 
+@pytest.mark.needs_audio
 @pytest.mark.parametrize("path", EXAMPLES, ids=lambda p: p.parent.name)
 def test_examples_render(path):
     m = json.loads(path.read_text())
@@ -293,6 +295,7 @@ def test_hrir_cues():
         assert np.isclose(np.sum(h ** 2), 1.0)
 
 
+@pytest.mark.needs_audio
 def test_binaural_render():
     res = render(load(), duration_s=10, sample_rate=48000, binaural=True)
     assert res.report["output"] == "binaural" and np.all(np.isfinite(res.audio))
@@ -324,7 +327,8 @@ def test_sequential_order_plays_take_straight_through():
     n = 70 * sr
     starts = []
     for i in range(6):
-        y = eng._recording_segment(layer, res, i, n, np.random.default_rng(i))[:, 0]
+        y, gain = eng._recording_slice(eng._recording_choice(layer, res, i, n, np.random.default_rng(i)), n)
+        y = y[:, 0] * gain
         c = y[1] - y[0]                      # normalisation is one constant gain per slice
         starts.append(round(y[0] / c - 1))
     assert starts == [0, 60 * sr, 120 * sr, 180 * sr, 0, 60 * sr]   # 60 s steps; (285-70)//60+1 = 4 slices per pass
@@ -348,10 +352,62 @@ def test_sequential_joins_reproduce_the_take():
     eng.used[layer["id"]] = [(None, SimpleNamespace(method="recording", assets=[a], source={}))]
     assert eng._seq_contiguous(layer, 1) and eng._seq_contiguous(layer, 3) and not eng._seq_contiguous(layer, 4)
     n = 70 * sr
-    s0 = eng._recording_segment(layer, SimpleNamespace(assets=[a]), 0, n, rng)
-    s1 = eng._recording_segment(layer, SimpleNamespace(assets=[a]), 1, n, rng)
+    def segment(i):
+        y, gain = eng._recording_slice(eng._recording_choice(layer, SimpleNamespace(assets=[a]), i, n, rng), n)
+        return y * gain
+    s0, s1 = segment(0), segment(1)
     from soundscape.render.engine import _equal_power, SEGMENT_S, SEGMENT_XFADE_S
     xf = int(SEGMENT_XFADE_S * sr)
     joined = s0[60 * sr:] * (_equal_power(xf, False) ** 2)[:, None] + s1[:xf] * (_equal_power(xf, True) ** 2)[:, None]
     g = s0[0, 0] / take[0, 0]
     assert np.allclose(joined, take[60 * sr:70 * sr] * g)
+
+
+def test_freesound_pkce_and_public_client_exchange():
+    import base64
+    import hashlib
+    import urllib.parse
+    from soundscape import freesound as F
+    verifier, challenge = F.pkce_pair()
+    assert 43 <= len(verifier) <= 128
+    assert challenge == base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(F.authorize_url("cid", challenge)).query)
+    assert q["code_challenge_method"] == ["S256"] and q["code_challenge"] == [challenge] and q["response_type"] == ["code"]
+    sent = {}
+
+    def post(url, data):
+        sent.update(url=url, body=urllib.parse.parse_qs(data.decode()))
+        return b'{"access_token": "t", "refresh_token": "r", "expires_in": 86400}'
+    tok = F.exchange_code("cid", "abc", verifier, post=post)
+    assert tok["access_token"] == "t" and sent["url"].endswith("/oauth2/access_token/")
+    assert sent["body"] == {"client_id": ["cid"], "grant_type": ["authorization_code"], "code": ["abc"],
+                            "code_verifier": [verifier], "redirect_uri": [F.PERMISSION_GRANTED]}   # no client_secret
+
+
+def test_catalogue_fetch_routes_and_verifies(tmp_path, monkeypatch):
+    """Audio isn't in git: fetch downloads previews with the API key and originals with the
+    OAuth token, and keeps a file only when its bytes match the catalogued sha256."""
+    from soundscape import freesound as F
+    good, bad = b"preview-bytes", b"original-bytes"
+    assets = [
+        {"id": "fs-1", "path": "field-recording/fs-1.ogg", "sha256": hashlib.sha256(good).hexdigest(),
+         "licence": {"source_url": "https://freesound.org/s/1/"}, "quality": {"issues": ["lossy-preview"]}},
+        {"id": "fs-2", "path": "field-recording/fs-2.wav", "sha256": hashlib.sha256(b"something else").hexdigest(),
+         "licence": {"source_url": "https://freesound.org/s/2/"}, "quality": {"issues": []}},
+        {"id": "own-3", "path": "field-recording/own-3.wav", "sha256": "0" * 64, "licence": {}, "quality": {}},
+    ]
+    (tmp_path / "catalogue.json").write_text(json.dumps({"assets": assets}))
+    calls = []
+
+    def fake_get(url, key=None, oauth=None):
+        calls.append((url, key, oauth))
+        if url.endswith("?fields=previews"):
+            return json.dumps({"previews": {"preview-hq-ogg": "https://cdn/1.ogg"}}).encode()
+        return good if url == "https://cdn/1.ogg" else bad
+    monkeypatch.setattr(F, "_get", fake_get)
+    res = F.fetch_audio(tmp_path / "catalogue.json", key="k", oauth="t", log=lambda *_: None)
+    assert res["fetched"] == ["fs-1"] and (tmp_path / "field-recording/fs-1.ogg").read_bytes() == good
+    assert dict(res["failed"]).keys() == {"fs-2", "own-3"} and not (tmp_path / "field-recording/fs-2.wav").exists()
+    assert ("https://freesound.org/apiv2/sounds/2/download/", None, "t") in calls
+    again = F.fetch_audio(tmp_path / "catalogue.json", key=None, oauth=None, ids={"fs-1"}, log=lambda *_: None)
+    assert again["ok"] == ["fs-1"] and len(calls) == 3      # cached and verified: no download

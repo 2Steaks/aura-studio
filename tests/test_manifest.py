@@ -162,3 +162,18 @@ def test_ready_for_sign_off_does_not_approve():
     assert not validate(m).errors
     m["status"] = "approved"
     assert any("approved review" in str(e) for e in validate(m).errors)
+
+
+def test_aura_profile_warns_only_about_what_aura_cant_play():
+    for name in ("rainfall", "woodland-endless"):        # the two pieces AURA plays
+        m = json.loads((ROOT / "examples" / name / "manifest.json").read_text())
+        assert not validate(m, profile="aura").issues
+    m = json.loads((ROOT / "examples" / "ocean" / "manifest.json").read_text())
+    msgs = [i.message for i in validate(m, profile="aura").warnings if i.message.startswith("aura:")]
+    assert not validate(m).errors and not [i for i in validate(m).warnings if i.message.startswith("aura:")]
+    for what in ("only endless", "intermittent", "hybrid isn't supported", "reverb sends", "time-varying low-pass"):
+        assert any(what in s for s in msgs), what
+    assert not any("width" in s for s in msgs)                     # ocean's narrow layers are events: point sources
+    m = json.loads((ROOT / "examples" / "rainfall" / "manifest.json").read_text())
+    m["layers"][0]["spatial"]["width"] = 0.5
+    assert [i.path for i in validate(m, profile="aura").warnings] == ["$.layers[0].spatial.width"]

@@ -1,9 +1,12 @@
 """CLI.
 
-  python -m soundscape validate <manifest.json> [...] [--strict] [--json]
+  python -m soundscape validate <manifest.json> [...] [--strict] [--json] [--profile aura]
   python -m soundscape timeline <manifest.json> [--duration S]           # planned events as JSON
   python -m soundscape render   <manifest.json> -o out.wav [--duration S] [--report r.json] [--catalogue c.json] [--binaural]
+  python -m soundscape plan     <manifest.json> --from 0 --to 3600 [--seed N] [--sample-rate SR] -o plan.json   # every engine decision
   python -m soundscape stream   <manifest.json> -o out.wav --seconds 3600 [--then other.json --at 600 --transition 60] [--state s.json] [--resume s.json]
+  python -m soundscape freesound login                                    # prints `export FREESOUND_OAUTH_TOKEN=...`
+  python -m soundscape catalogue fetch [--ids a,b]                         # download catalogued audio (not in git)
   python -m soundscape catalogue add <file> --id ID --tags a,b --licence CC0 [--segments auto] [--species ...]
 """
 from __future__ import annotations
@@ -21,7 +24,7 @@ def _validate(args) -> int:
     failed = False
     results = []
     for path in args.paths:
-        rep = validate_file(path, partial=args.partial)
+        rep = validate_file(path, partial=args.partial, profile=args.profile)
         ok = rep.ok(strict=args.strict)
         failed |= not ok
         if args.json:
@@ -48,6 +51,22 @@ def _load_valid(path: str) -> dict:
 def _timeline(args) -> int:
     from .render.timeline import compile_timeline
     print(json.dumps(compile_timeline(_load_valid(args.manifest), args.duration).to_json(), indent=1))
+    return 0
+
+
+def _plan(args) -> int:
+    from .render.assets import Catalogue
+    from .render.plan import plan
+    m = _load_valid(args.manifest)
+    cat = Catalogue.load(args.catalogue) if args.catalogue else Catalogue.load()
+    out = plan(m, args.from_s, args.to_s, seed=args.seed, sample_rate=args.sample_rate, catalogue=cat)
+    text = json.dumps(out, indent=1) + "\n"
+    if args.output:
+        Path(args.output).write_text(text)
+        print(f"wrote {args.output} ({out['manifest_id']} rev {out['revision']}, seed {out['seed']}, "
+              f"[{args.from_s:g}, {args.to_s:g}) s, decisions v{out['engine_decisions_version']})")
+    else:
+        sys.stdout.write(text)
     return 0
 
 
@@ -106,7 +125,19 @@ def _stream(args) -> int:
 
 
 def _freesound(args) -> int:
-    from .freesound import fetch, fetch_ids, key_from_env
+    from .freesound import fetch, fetch_ids, key_from_env, login
+    if args.action == "login":
+        client_id = os.environ.get("FREESOUND_CLIENT_ID")
+        if not client_id:
+            raise SystemExit("set FREESOUND_CLIENT_ID (the client id of your API credential, https://freesound.org/apiv2/apply)")
+        tok = login(client_id, ask=lambda p: input(p), log=lambda s: print(s, file=sys.stderr))
+        if "access_token" not in tok:
+            raise SystemExit(f"token exchange failed: {tok}")
+        print(f"# valid {int(tok.get('expires_in', 86400)) // 3600} h; never commit it", file=sys.stderr)
+        print(f"export FREESOUND_OAUTH_TOKEN={tok['access_token']}")
+        return 0
+    if not args.manifest:
+        raise SystemExit("freesound fetch needs a manifest")
     kw = {"catalogue_path": args.catalogue} if args.catalogue else {}
     oauth = os.environ.get("FREESOUND_OAUTH_TOKEN")
     if args.ids:
@@ -141,6 +172,18 @@ def _catalogue(args) -> int:
     from .catalogue import add
     from .render.assets import Catalogue
     path = args.catalogue or None
+    if args.action == "fetch":
+        from .freesound import fetch_audio
+        from .render.assets import DEFAULT_CATALOGUE, REFERENCE_CATALOGUE
+        failed = 0
+        for cp in [path] if path else [DEFAULT_CATALOGUE, REFERENCE_CATALOGUE]:
+            res = fetch_audio(cp, os.environ.get("FREESOUND_API_KEY"), os.environ.get("FREESOUND_OAUTH_TOKEN"),
+                              ids=set(args.ids.split(",")) if args.ids else None)
+            print(f"{cp}: {len(res['ok'])} already cached, {len(res['fetched'])} fetched, {len(res['failed'])} missing")
+            for aid, why in res["failed"]:
+                print(f"  MISSING {aid}: {why}")
+            failed += len(res["failed"])
+        return 1 if failed else 0
     if args.action == "check":
         cat = Catalogue.load(path) if path else Catalogue.load()
         print(f"OK {len(cat.assets)} assets")
@@ -236,12 +279,23 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--strict", action="store_true", help="treat warnings as failures")
     v.add_argument("--json", action="store_true", help="machine-readable output for agents")
     v.add_argument("--partial", action="store_true", help="in-progress manifest: missing sections allowed, present ones checked")
+    v.add_argument("--profile", choices=["aura"], help="also warn about what this player can't play yet")
     v.set_defaults(fn=_validate)
 
     t = sub.add_parser("timeline", help="compile a manifest to its planned event timeline")
     t.add_argument("manifest")
     t.add_argument("--duration", type=float)
     t.set_defaults(fn=_timeline)
+
+    pl = sub.add_parser("plan", help="export every engine decision for a time range (for ports of the engine)")
+    pl.add_argument("manifest")
+    pl.add_argument("--from", dest="from_s", type=float, default=0.0, help="window start (s, absolute)")
+    pl.add_argument("--to", dest="to_s", type=float, required=True, help="window end (s, exclusive)")
+    pl.add_argument("--seed", type=int, help="override the manifest's seed")
+    pl.add_argument("--sample-rate", type=int, help="default: the manifest's output rate")
+    pl.add_argument("--catalogue")
+    pl.add_argument("-o", "--output", help="default: stdout")
+    pl.set_defaults(fn=_plan)
 
     r = sub.add_parser("render", help="render a manifest to WAV and run quality checks")
     r.add_argument("manifest")
@@ -268,9 +322,10 @@ def main(argv: list[str] | None = None) -> int:
     st.add_argument("--catalogue")
     st.set_defaults(fn=_stream)
 
-    fs = sub.add_parser("freesound", help="fill recording gaps from Freesound (needs FREESOUND_API_KEY)")
-    fs.add_argument("action", choices=["fetch"])
-    fs.add_argument("manifest")
+    fs = sub.add_parser("freesound", help="fill recording gaps from Freesound (needs FREESOUND_API_KEY); "
+                                          "login: OAuth sign-in for originals (needs FREESOUND_CLIENT_ID)")
+    fs.add_argument("action", choices=["fetch", "login"])
+    fs.add_argument("manifest", nargs="?")
     fs.add_argument("--per-layer", type=int, default=3)
     fs.add_argument("--layer", help="with --ids: the layer these sounds are for")
     fs.add_argument("--ids", help="comma-separated Freesound sound ids chosen by a curator")
@@ -298,7 +353,9 @@ def main(argv: list[str] | None = None) -> int:
     pr.set_defaults(fn=_prefs)
 
     c = sub.add_parser("catalogue", help="add recordings to / check the asset catalogue")
-    c.add_argument("action", choices=["add", "check"])
+    c.add_argument("action", choices=["add", "check", "fetch"],
+                   help="fetch: download catalogued audio into the local cache (never committed), checked by sha256")
+    c.add_argument("--ids", help="fetch: only these asset ids (comma-separated)")
     c.add_argument("--strict", action="store_true", help="check: fail when a bed uses a recording flagged for hum, wind or traffic")
     c.add_argument("file", nargs="?")
     c.add_argument("--id")

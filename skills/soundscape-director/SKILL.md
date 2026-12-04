@@ -69,13 +69,14 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 7. **Validate:** `python -m soundscape validate <manifest> --strict`. Fix nothing yourself; route errors to the owner.
 8. **Gate 2 (review)** with the checklist below. Record a `changes-requested` review if needed; bump `provenance.revision` after the owner's fix and review again.
 9. **Gate 3 (listening):** set `status: review` and ask audio-quality-engineer for a short blind test: real vs render at the risky moments (joins, loop point, the busiest minute), plus old vs new revision if this is a revision.
-10. **Sign-off by a person.** Record your own review as `verdict: ready-for-sign-off` (reviewer: soundscape-director, the test id and result in `notes`), leave `status: review`, and show the person the decoded results and the open issues in a few lines, including any automated report that hasn't been run yet (render or stream report). When the person approves, record *their* review (`reviewer`: their name, `verdict: approved`, the test id and result in `notes`) and set `status: approved`. If the runtime blocks writing an approval, that is working as intended: ask the person. An agent-written approval is not a sign-off.
+10. **Meant for AURA?** Run `python -m soundscape validate <manifest> --profile aura` before recording `ready-for-sign-off`. Its `aura:` warnings list what AURA's player can't play yet (it plays endless pieces of continuous recorded layers, width 1, no reverb sends, EQ or moving low-pass). Tell the person in one line per warning; AURA refuses the import until those are gone or AURA supports them.
+11. **Sign-off by a person.** Record your own review as `verdict: ready-for-sign-off` (reviewer: soundscape-director, the test id and result in `notes`), leave `status: review`, and show the person the decoded results and the open issues in a few lines, including any automated report that hasn't been run yet (render or stream report). When the person approves, record *their* review (`reviewer`: their name, `verdict: approved`, the test id and result in `notes`) and set `status: approved`. If the runtime blocks writing an approval, that is working as intended: ask the person. An agent-written approval is not a sign-off.
 
 **Revisions from feedback** ("fewer birds", "make it warmer", "too busy"): map the note to the owning section (or the catalogue, when it's a recording's fault), change only that, bump revision, re-test. Don't regenerate the whole manifest; users lose things they liked. Pass stated tastes to soundscape-preference-learner so the next piece starts from them.
 
 ## Tools and dependencies
 
-- `python -m soundscape validate <file> [--strict] [--json]` (this repo). `--json` gives machine-readable issues for agents.
+- `python -m soundscape validate <file> [--strict] [--json] [--profile aura]` (this repo). `--json` gives machine-readable issues for agents; `--profile aura` adds what AURA can't play.
 - No network, no audio tools, no framework dependency. Any agent runtime that can read/write JSON and run Python can host this skill.
 - Optional: a grilling/interview skill (e.g. `grill-me`) for unusually ambiguous, high-stakes briefs. Not required.
 

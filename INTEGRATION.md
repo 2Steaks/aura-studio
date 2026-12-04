@@ -7,10 +7,11 @@ For a Claude Code session opened in the app's repository (e.g. Aura). Read this,
 - **10 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `soundscape-director`.
 - **A Python engine** (`soundscape/`): manifests in, audio out. One-shot render, endless streaming player (stateless windows, resume, transitions), quality analysis, blind listening tests, listener preferences.
 - **Pieces signed off by a person after blind tests:** `examples/woodland`, `examples/woodland-endless`, `examples/rainfall`. `examples/ocean` is not reworked yet (still synthesised).
-- **Decisions and limits:** `documentation/architecture.md` (ADRs 001-025, known limitations). **Open work:** `documentation/tickets.md`.
+- **Decisions and limits:** `documentation/architecture.md` (ADRs 001-027, known limitations). **Open work:** `documentation/tickets.md`.
 
 ```bash
 pip install -e .                       # dependencies from pyproject.toml
+python -m soundscape catalogue fetch   # audio isn't in git (ADR-027): needs FREESOUND_API_KEY, and FREESOUND_OAUTH_TOKEN for originals
 python -m pytest -q                    # FAST=1 skips the slow benchmark test
 python -m soundscape render examples/woodland/manifest.json --duration 120 -o out.wav --report out.json
 python -m soundscape stream examples/woodland-endless/manifest.json --seconds 600 -o out.wav --report out.json
@@ -26,9 +27,11 @@ python -m soundscape stream examples/woodland-endless/manifest.json --seconds 60
 
 Pick by reading the app: its platform, how it plays audio today, whether it has a backend, offline needs.
 
+**Option C ports decisions, not audio.** `python -m soundscape plan <manifest> --from 0 --to 3600 [--seed N] -o plan.json` exports every decision the engine makes for a time range; hold the port to it value for value, and fail when the plan's `engine_decisions_version` differs from the port's (ADR-026). Generate plans on arm64. `validate --profile aura` lists what AURA's port can't play yet.
+
 ## Gaps before shipping (any option)
 
-1. **Audio quality and licences.** Catalogue recordings are lossy Freesound previews (`quality.issues: lossy-preview`). Fetch the originals. Every CC-BY asset needs credit in the app: see `CREDITS.md` and each asset's `licence.attribution`. NC licences are never used.
+1. **Audio quality and licences.** Most catalogue recordings are still lossy Freesound previews (`quality.issues: lossy-preview`); Rainfall's are originals. Swap in the rest. Audio is never committed here: the app's import brings its own encoded copies. Every CC-BY asset needs credit in the app: see `CREDITS.md` and each asset's `licence.attribution`. NC licences are never used.
 2. **Preferences per user.** `soundscape/preferences.py` stores `~/.soundscape/preferences/<listener>.json` on one machine. An app needs per-user storage (server or device) behind the same schema (`schemas/preferences.schema.json`).
 3. **Content.** Three signed-off pieces. More need the same loop: curate recordings, arrange, blind test, sign-off by a person (see `soundscape-director`).
 4. **Evidence.** Listening tests so far had one listener. Run `abtest` with several before launch.

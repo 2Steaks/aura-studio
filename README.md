@@ -31,6 +31,8 @@ AI sound-design system: portable agent skills that turn a natural-language reque
 
 ```bash
 pip install -e ".[dev]"
+python -m soundscape catalogue fetch                    # audio isn't in git: downloads it, checked by sha256 (FREESOUND_API_KEY; FREESOUND_OAUTH_TOKEN for originals)
+python -m soundscape freesound login                    # prints `export FREESOUND_OAUTH_TOKEN=...` (needs FREESOUND_CLIENT_ID)
 python -m soundscape validate examples/*/manifest.json --strict
 python -m soundscape validate my.json --json   # machine-readable, for agents
 python -m soundscape timeline examples/woodland/manifest.json --duration 60

@@ -116,6 +116,7 @@ def test_benchmark_compare_flags_regressions():
         assert s in issues
 
 
+@pytest.mark.needs_audio
 @pytest.mark.skipif(__import__("os").environ.get("FAST") == "1", reason="renders ~2 min of audio")
 def test_no_audio_regressions():
     """Renders every benchmark and compares with the committed baselines.

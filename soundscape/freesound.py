@@ -10,7 +10,16 @@ text, keep CC0 / CC-BY only, download, and catalogue via `catalogue.add`
 
 With an API key Freesound serves *previews* (lossy OGG/MP3, 44.1 kHz). Assets
 are tagged `freesound-preview` and get the `lossy-preview` issue so a curator can
-swap in originals later; originals need an OAuth2 token (`--oauth-token`).
+swap in originals later. Originals need an OAuth2 token in `FREESOUND_OAUTH_TOKEN`
+(valid 24 hours); get one with
+
+    export FREESOUND_CLIENT_ID=...          # the API credential's client id
+    python -m soundscape freesound login    # prints the export line
+
+Freesound's OAuth2 (learned 2026-12-04): PKCE is required (S256; an authorise link
+without it returns `invalid_request`); the token exchange works as a public client,
+with no client secret (sending the API key as the secret returns `invalid_client`).
+With the callback URL `PERMISSION_GRANTED` the code is shown on that page.
 
 Status: written against the documented Freesound APIv2; not yet exercised live
 from this repo's CI (the build environment's IP is refused by Freesound).
@@ -19,6 +28,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import tempfile
 import urllib.parse
 import urllib.error
@@ -29,6 +39,7 @@ from .catalogue import add
 from .render.assets import DEFAULT_CATALOGUE, Catalogue
 
 API = "https://freesound.org/apiv2"
+PERMISSION_GRANTED = "https://freesound.org/home/app_permissions/permission_granted/"
 FIELDS = "id,name,license,username,duration,samplerate,avg_rating,num_ratings,previews,tags,url"
 
 
@@ -196,6 +207,99 @@ def _mark_preview(catalogue_path, asset_id):
             if "lossy-preview" not in a["quality"]["issues"]:
                 a["quality"]["issues"].append("lossy-preview")
     p.write_text(json.dumps(data, indent=2) + "\n")
+
+
+# ---------- filling the local audio cache ----------
+
+def freesound_id(asset: dict) -> int | None:
+    m = re.search(r"freesound\.org/s/(\d+)", asset.get("licence", {}).get("source_url", ""))
+    return int(m.group(1)) if m else None
+
+
+def fetch_audio(catalogue_path, key: str | None = None, oauth: str | None = None, ids=None, log=print) -> dict:
+    """Download every catalogued file that is missing (or changed) from Freesound, and keep it
+    only if its sha256 is the catalogued one. Audio is never committed (ADR-027): the
+    catalogue pins the bytes, this fills the cache. Previews need an API key, originals an
+    OAuth token. Returns {"ok": [...], "fetched": [...], "failed": [(id, why)]}."""
+    import hashlib
+    p = Path(catalogue_path)
+    out: dict = {"ok": [], "fetched": [], "failed": []}
+    for a in json.loads(p.read_text())["assets"]:
+        if ids and a["id"] not in ids:
+            continue
+        f = p.parent / a["path"]
+        if f.exists() and hashlib.sha256(f.read_bytes()).hexdigest() == a["sha256"]:
+            out["ok"].append(a["id"])
+            continue
+        sid = freesound_id(a)
+        preview = "lossy-preview" in a.get("quality", {}).get("issues", [])
+        why = ("no Freesound source_url" if sid is None else
+               "preview: set FREESOUND_API_KEY" if preview and not key else
+               "original: set FREESOUND_OAUTH_TOKEN (python -m soundscape freesound login)" if not preview and not oauth else None)
+        if why:
+            out["failed"].append((a["id"], why))
+            continue
+        try:
+            if preview:
+                previews = json.loads(_get(f"{API}/sounds/{sid}/?fields=previews", key))["previews"]
+                data = _get(previews["preview-hq-mp3" if f.suffix == ".mp3" else "preview-hq-ogg"])
+            else:
+                data = _get(f"{API}/sounds/{sid}/download/", oauth=oauth)
+        except (urllib.error.URLError, OSError) as e:
+            out["failed"].append((a["id"], f"download: {e}"))
+            continue
+        if hashlib.sha256(data).hexdigest() != a["sha256"]:
+            out["failed"].append((a["id"], "downloaded file differs from the catalogued sha256 (changed on Freesound?)"))
+            continue
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(data)
+        out["fetched"].append(a["id"])
+        log(f"  + {a['id']} ({len(data) / 1e6:.1f} MB)")
+    return out
+
+
+# ---------- OAuth2 sign-in (PKCE, public client) ----------
+
+def pkce_pair() -> tuple[str, str]:
+    """(code_verifier, code_challenge) for S256."""
+    import base64
+    import hashlib
+    import secrets
+    verifier = secrets.token_urlsafe(64)[:96]
+    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
+    return verifier, challenge
+
+
+def authorize_url(client_id: str, challenge: str, redirect_uri: str = PERMISSION_GRANTED, state: str = "") -> str:
+    q = {"client_id": client_id, "response_type": "code", "redirect_uri": redirect_uri,
+         "code_challenge": challenge, "code_challenge_method": "S256"}
+    if state:
+        q["state"] = state
+    return f"{API}/oauth2/authorize/?{urllib.parse.urlencode(q)}"
+
+
+def exchange_code(client_id: str, code: str, verifier: str, redirect_uri: str = PERMISSION_GRANTED, post=None) -> dict:
+    """Trade an authorisation code for {access_token, refresh_token, expires_in, ...}. No client secret."""
+    body = urllib.parse.urlencode({"client_id": client_id, "grant_type": "authorization_code", "code": code,
+                                   "code_verifier": verifier, "redirect_uri": redirect_uri}).encode()
+    if post is None:
+        def post(url, data):
+            req = urllib.request.Request(url, data=data, headers={"User-Agent": "soundscape-skills/0.1"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+    return json.loads(post(f"{API}/oauth2/access_token/", body))
+
+
+def login(client_id: str, ask=input, log=print) -> dict:
+    """Interactive sign-in: open the link, approve, paste the code shown. Returns the token response.
+    The caller prints the export line; nothing is written to disk."""
+    verifier, challenge = pkce_pair()
+    log("Open this link, sign in and approve, then paste the code Freesound shows:\n")
+    log(f"  {authorize_url(client_id, challenge)}\n")
+    code = ask("code: ").strip()
+    if not code:
+        raise SystemExit("no code given")
+    return exchange_code(client_id, code, verifier)
 
 
 def key_from_env() -> str:

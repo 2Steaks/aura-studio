@@ -38,6 +38,7 @@ def short_cycle(m, cycle=120):
     return m
 
 
+@pytest.mark.needs_audio
 @pytest.mark.parametrize("name", ["woodland", "woodland-endless"])
 def test_windows_join_exactly(name):
     """Rendering in windows gives the same samples as one big window (stateless windows)."""
@@ -48,6 +49,7 @@ def test_windows_join_exactly(name):
     assert np.max(np.abs(np.concatenate(parts) - one)) < 1e-9 * np.max(np.abs(one))
 
 
+@pytest.mark.needs_audio
 def test_endless_cycles_vary_but_keep_structure():
     m = short_cycle(load("woodland-endless"))
     e = Engine(m, sample_rate=SR)
@@ -57,6 +59,7 @@ def test_endless_cycles_vary_but_keep_structure():
     assert per[0][:5] != per[1][:5] != per[2][:5]
 
 
+@pytest.mark.needs_audio
 def test_min_gap_across_cycle_boundary():
     m = short_cycle(load("woodland-endless"))
     e = Engine(m, sample_rate=SR)
@@ -71,6 +74,7 @@ def test_endless_seam_validator():
     assert any("seam will jump" in i.message for i in rep.warnings)
 
 
+@pytest.mark.needs_audio
 def test_player_resume_is_sample_exact():
     m = short_cycle(load("rainfall"))
     p = Player(m, sample_rate=SR)
@@ -82,6 +86,7 @@ def test_player_resume_is_sample_exact():
         Player.resume(load("woodland-endless"), p.state())
 
 
+@pytest.mark.needs_audio
 def test_player_long_session_stays_stable():
     m = short_cycle(load("woodland-endless"))
     p = Player(m, sample_rate=SR)
@@ -96,6 +101,7 @@ def test_player_long_session_stays_stable():
     assert checks["integrated-loudness"] == "pass" and checks["no-repetition"] == "pass"
 
 
+@pytest.mark.needs_audio
 def test_recorded_phrases_spread_across_pool():
     from soundscape.render.engine import Engine
     m = load("woodland")

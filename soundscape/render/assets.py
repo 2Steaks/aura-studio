@@ -17,6 +17,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 ROOT = Path(__file__).resolve().parents[2]
 ASSET_SCHEMA = ROOT / "schemas" / "audio-asset.schema.json"
 DEFAULT_CATALOGUE = ROOT / "assets" / "catalogue.json"
+REFERENCE_CATALOGUE = ROOT / "evaluations" / "reference-library" / "catalogue.json"
 
 
 class GenerativeProvider(Protocol):
@@ -48,7 +49,8 @@ class Catalogue:
             for a in cat.assets:
                 f = cat.base / a["path"]
                 if not f.exists():
-                    raise ValueError(f"asset {a['id']}: missing file {f}")
+                    raise ValueError(f"asset {a['id']}: missing file {f} (audio isn't in git: "
+                                     f"run `python -m soundscape catalogue fetch`)")
                 if hashlib.sha256(f.read_bytes()).hexdigest() != a["sha256"]:
                     raise ValueError(f"asset {a['id']}: sha256 mismatch (file changed since cataloguing)")
         return cat

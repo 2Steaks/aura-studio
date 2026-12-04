@@ -72,6 +72,7 @@ Real recordings carry the realism synthesis can't: birdsong, distant beds, water
 
 - `python -m soundscape catalogue add|check` (this repo): copies, hashes, measures (loudness, true peak, noise floor, clipping, low-frequency wind, hum, machine tones), detects segments. `catalogue check --strict` fails when a bed in an example uses a recording flagged for hum, machine tone, wind, traffic or voices (hum is ignored when the layer high-passes at ≥ 150 Hz).
 - `python -m soundscape freesound fetch` (needs `FREESOUND_API_KEY` in the environment, never in files). Not required: the skill works with any supplied files.
+- Audio files are never committed: the catalogue pins each one by sha256 and `python -m soundscape catalogue fetch` re-downloads it. A recording with no Freesound source_url can't be fetched on another machine, so say so when cataloguing one.
 - `python -m soundscape render ... --report` to confirm a layer now resolves.
 
 ## Quality gates

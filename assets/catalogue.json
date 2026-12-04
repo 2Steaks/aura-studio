@@ -1258,13 +1258,12 @@
     },
     {
       "id": "fs-849219",
-      "path": "field-recording/fs-849219.ogg",
-      "sha256": "68273d39a6c618c44f47f8ad607898900ecabb77b49e1b34f022627347c196f8",
+      "path": "field-recording/fs-849219.wav",
+      "sha256": "ca360d34f8bad20477282ff57751f1aae1790231cf198d3e213752b55dad8c28",
       "origin": "field-recording",
       "description": "Denmark - Raindrops recorded from inside a tent in the forest",
       "tags": [
         "freesound",
-        "freesound-preview",
         "night",
         "rain",
         "tent"
@@ -1279,26 +1278,24 @@
         "sample_rate": 96000,
         "channels": 2,
         "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -6.67,
-        "noise_floor_dbfs": -66.4,
-        "integrated_lufs": -50.7
+        "bit_depth": 32,
+        "true_peak_dbtp": -6.76,
+        "noise_floor_dbfs": -66.2,
+        "integrated_lufs": -50.5
       },
       "quality": {
-        "issues": [
-          "lossy-preview"
-        ]
+        "issues": [],
+        "notes": "Freesound original (32-bit float WAV), as downloaded 2026-12-04."
       }
     },
     {
       "id": "fs-554674",
-      "path": "field-recording/fs-554674.mp3",
-      "sha256": "b456b1703f3940ccf6bad1e8a1d60b8f083a6f6e8ba34afcc31fba8e0400456f",
+      "path": "field-recording/fs-554674.wav",
+      "sha256": "3a1225175b2cca4948a6e9c504f82fee2baed3bf47d752d5f98680650778eb5e",
       "origin": "field-recording",
       "description": "rain-over-tent-chuva-barraca-eitabyte.wav",
       "tags": [
         "freesound",
-        "freesound-preview",
         "night",
         "rain",
         "tent"
@@ -1313,17 +1310,16 @@
         "sample_rate": 48000,
         "channels": 2,
         "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -4.27,
-        "noise_floor_dbfs": -33.0,
-        "integrated_lufs": -22.9
+        "bit_depth": 32,
+        "true_peak_dbtp": -4.1,
+        "noise_floor_dbfs": -32.7,
+        "integrated_lufs": -22.7
       },
       "quality": {
         "issues": [
-          "looped-upload",
-          "lossy-preview"
+          "looped-upload"
         ],
-        "notes": "Upload is a 216.3 s clip looped ~6x (envelope NCC 0.82 at 216.3 s); only the first loop is used."
+        "notes": "Freesound original (32-bit float WAV), as downloaded 2026-12-04. The upload is a 216.3 s clip looped ~6x (envelope NCC 0.82 at 216.3 s); only the first loop is used."
       },
       "segments": [
         {
