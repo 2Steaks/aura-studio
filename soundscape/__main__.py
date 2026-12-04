@@ -130,7 +130,14 @@ def _freesound(args) -> int:
         client_id = os.environ.get("FREESOUND_CLIENT_ID")
         if not client_id:
             raise SystemExit("set FREESOUND_CLIENT_ID (the client id of your API credential, https://freesound.org/apiv2/apply)")
-        tok = login(client_id, ask=lambda p: input(p), log=lambda s: print(s, file=sys.stderr))
+        def ask(prompt):   # prompts on stderr: stdout carries only the export line (`login > token.sh`)
+            print(prompt, end="", file=sys.stderr, flush=True)
+            return input()
+        import urllib.error
+        try:
+            tok = login(client_id, ask=ask, log=lambda s: print(s, file=sys.stderr))
+        except urllib.error.HTTPError as e:
+            raise SystemExit(f"token exchange failed: HTTP {e.code} {e.read().decode(errors='replace')[:300]}")
         if "access_token" not in tok:
             raise SystemExit(f"token exchange failed: {tok}")
         print(f"# valid {int(tok.get('expires_in', 86400)) // 3600} h; never commit it", file=sys.stderr)

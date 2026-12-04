@@ -4,8 +4,10 @@
     python -m soundscape abtest analyse evaluations/listening-tests/<id>   # reads results/*.json
 
 A spec lists trials; each trial compares two clips. A clip is a render of a
-manifest (optionally with overrides, optionally binaural) or an excerpt of a
-reference recording. Clips are loudness-matched (so "louder" never wins),
+manifest (optionally with overrides, optionally binaural, optionally from another
+catalogue, e.g. an earlier revision's recordings) or an excerpt of a reference
+recording. Clips are 160 kbps MP3, or lossless FLAC with `"clip_format": "flac"`
+(MP3 removes most of the audio above ~16 kHz, so use FLAC when that band is what differs). Clips are loudness-matched (so "louder" never wins),
 given opaque names, and their order is randomised per trial; the key is kept
 next to the clips and never shown on the page.
 
@@ -98,13 +100,15 @@ def render_clip(side: dict, seconds: float, lufs: float, root: Path) -> tuple[np
     rep = validate(m)
     if rep.errors:
         raise ValueError(f"variant invalid: {rep.errors[0]}")
-    eng = Engine(m, binaural=side.get("binaural"))
+    cat = Catalogue.load(root / side["catalogue"]) if side.get("catalogue") else None
+    eng = Engine(m, cat, binaural=side.get("binaural"))
     used = sorted({a for l in m["layers"] for a in l.get("source", {}).get("asset_ids", [])})
     start = side.get("start_s", 0.0)
     mix, _ = eng.render_window(start, start + seconds)
     return _finish(mix[: int(seconds * eng.sr)], eng.sr, lufs), eng.sr, {
         "kind": "render", "manifest": m["id"], "revision": m["provenance"]["revision"], "start_s": start,
-        "overrides": side.get("overrides", {}), "binaural": bool(side.get("binaural")), "assets": used}
+        "overrides": side.get("overrides", {}), "binaural": bool(side.get("binaural")), "assets": used,
+        **({"catalogue": side["catalogue"]} if side.get("catalogue") else {})}
 
 
 def _mp3(wav: Path, mp3: Path, kbps: int = 160):
@@ -135,11 +139,16 @@ def build(spec_path: str | Path, root: Path | None = None) -> Path:
             x = x * 10 ** ((floor - levels[label]) / 20)
             meta = {**meta, "lufs": round(floor, 2)}
             token = hashlib.sha256(f"{spec['id']}/{t['id']}/{label}/{rng.random()}".encode()).hexdigest()[:10]
-            wav = clips / f"{token}.wav"
-            sf.write(wav, x, sr, subtype="PCM_16")
-            _mp3(wav, clips / f"{token}.mp3")
-            wav.unlink()
-            sides[label] = {"file": f"clips/{token}.mp3", **meta, "label": t[label].get("label", label)}
+            if spec.get("clip_format") == "flac":
+                name = f"{token}.flac"
+                sf.write(clips / name, x, sr, subtype="PCM_24", format="FLAC")
+            else:
+                name = f"{token}.mp3"
+                wav = clips / f"{token}.wav"
+                sf.write(wav, x, sr, subtype="PCM_16")
+                _mp3(wav, clips / name)
+                wav.unlink()
+            sides[label] = {"file": f"clips/{name}", **meta, "label": t[label].get("label", label)}
         order = ["a", "b"] if rng.random() < 0.5 else ["b", "a"]
         key["trials"][t["id"]] = {"clip1": order[0], "clip2": order[1], "kind": t.get("kind", "prefer"), **{k: sides[k] for k in ("a", "b")}}
         trials.append({"id": t["id"], "kind": t.get("kind", "prefer"), "question": t["question"],

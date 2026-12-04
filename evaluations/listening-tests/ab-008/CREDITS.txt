@@ -1,0 +1,4 @@
+Recordings used in this test, as references or inside renders (Freesound, CC-BY/CC0):
+eitabyte (Freesound) — https://freesound.org/s/554674/
+igor.medvedev (Freesound) — https://freesound.org/s/849219/
+kevp888 (Freesound) — https://freesound.org/s/872091/

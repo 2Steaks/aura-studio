@@ -16,3 +16,4 @@ __pycache__/
 evaluations/listening-tests/*/clips/
 .env
 .venv/
+.DS_Store

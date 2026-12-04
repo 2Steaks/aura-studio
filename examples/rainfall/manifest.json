@@ -3,7 +3,7 @@
   "manifest_version": "0.1.0",
   "id": "rain-on-tent-pine-forest",
   "title": "Steady rain on a tent in a pine forest at night",
-  "status": "review",
+  "status": "approved",
   "brief": {
     "request": "Rain on a tent in the woods at night, something I can fall asleep to. Not too dramatic.",
     "interpretation": "Lying inside a small canvas tent in a pine forest. Steady, moderate rain: close patter on the canvas above, the hiss of rain on pine needles all around, heavier drops falling from branches onto the roof now and then. No thunder, no wildlife drama. It should feel safe and enclosed, and change so slowly you never notice it changing.",
@@ -321,6 +321,12 @@
         "verdict": "approved",
         "revision": 4,
         "notes": "Approved by Ben on 2026-12-03 after listening test ab-003: render picked as the real recording in 1 of 2 real-vs-render trials (fidelity 5/5 that time, 3/5 the other)."
+      },
+      {
+        "reviewer": "Ben (BS)",
+        "verdict": "approved",
+        "revision": 5,
+        "notes": "Approved by Ben on 2026-12-04 after ab-008: rev 4 (previews) vs rev 5 (originals) 'can't tell' in all four trials, identical ratings (fidelity 5, comfort 3-4). Against a real tent recording (ref-872091) the render rated higher (fidelity 5 vs 4, comfort 4 vs 3); no real/render pick given."
       }
     ]
   }
