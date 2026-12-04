@@ -5,8 +5,9 @@
 
 A spec lists trials; each trial compares two clips. A clip is a render of a
 manifest (optionally with overrides, optionally binaural, optionally from another
-catalogue, e.g. an earlier revision's recordings) or an excerpt of a reference
-recording. Clips are 160 kbps MP3, or lossless FLAC with `"clip_format": "flac"`
+catalogue, e.g. an earlier revision's recordings), an excerpt of a reference
+recording, or an excerpt of an audio file rendered elsewhere (`"file"`, relative to the
+repo root: AURA's render of a piece, held against this engine's). Clips are 160 kbps MP3, or lossless FLAC with `"clip_format": "flac"`
 (MP3 removes most of the audio above ~16 kHz, so use FLAC when that band is what differs). Clips are loudness-matched (so "louder" never wins),
 given opaque names, and their order is randomised per trial; the key is kept
 next to the clips and never shown on the page.
@@ -94,6 +95,13 @@ def render_clip(side: dict, seconds: float, lufs: float, root: Path) -> tuple[np
                         stop=int((start + seconds) * info.samplerate), always_2d=True)
         return _finish(x, sr, lufs), sr, {"kind": "reference", "asset": asset["id"], "attribution": asset["licence"].get("attribution"),
                                           "source_url": asset["licence"].get("source_url"), "start_s": start}
+    if "file" in side:   # a render made elsewhere (AURA's player), measured the same way
+        path = (root / side["file"]).resolve()
+        start = side.get("start_s", 0.0)
+        info = sf.info(str(path))
+        x, sr = sf.read(str(path), start=int(start * info.samplerate),
+                        stop=int((start + seconds) * info.samplerate), always_2d=True)
+        return _finish(x, sr, lufs), sr, {"kind": "file", "source_file": side["file"], "start_s": start}
     m = json.loads((root / side["manifest"]).read_text())
     if side.get("overrides"):
         m = apply_overrides(m, side["overrides"])

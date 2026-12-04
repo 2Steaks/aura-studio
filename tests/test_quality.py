@@ -124,3 +124,15 @@ def test_no_audio_regressions():
     from soundscape.benchmark import run
     res = run(log=lambda *_: None)
     assert not any(res.values()), res
+
+
+def test_abtest_clip_from_a_file(tmp_path):
+    """A clip can be an excerpt of a render made elsewhere (AURA's player), level-matched."""
+    import soundfile as sf
+    from soundscape.abtest import render_clip
+    sr = 48000
+    t = np.arange(10 * sr) / sr
+    sf.write(tmp_path / "aura.wav", np.stack([0.1 * np.sin(2 * np.pi * 440 * t)] * 2, 1), sr)
+    x, rate, meta = render_clip({"file": "aura.wav", "start_s": 2}, 4, -23, tmp_path)
+    assert rate == sr and x.shape == (4 * sr, 2)
+    assert meta == {"kind": "file", "source_file": "aura.wav", "start_s": 2}

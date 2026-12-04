@@ -1,0 +1,47 @@
+{
+  "id": "ab-010",
+  "title": "Soundscape listening test #10",
+  "intro": "Rain on a tent, played two ways: by this repo's engine, and by AURA's own player performing the same manifest live in the browser (from its MP3s). The same moment from each, about 30 seconds per clip, level-matched, in random order, lossless. Measured, they differ by under 0.1 dB in loudness and every band, so 'Can't tell' is the expected answer. Headphones, please.",
+  "clip_seconds": 30,
+  "clip_format": "flac",
+  "loudness_lufs": -23,
+  "seed": 10,
+  "trials": [
+    {
+      "id": "join",
+      "kind": "prefer",
+      "question": "Which would you rather fall asleep to?",
+      "context": "Both are rain on a tent at the same moment, crossing from one recording to the next.",
+      "rate": ["fidelity", "listening_comfort"],
+      "a": {"label": "soundscape-skills, rainfall rev 5, 1010 s (join at 1020-1030 s)", "manifest": "examples/rainfall/manifest.json", "start_s": 1010},
+      "b": {"label": "AURA player, rainfall rev 5, 1010 s", "file": "../aura/renders/piece-rain-on-tent-pine-forest.wav", "start_s": 10.1}
+    },
+    {
+      "id": "steady",
+      "kind": "prefer",
+      "question": "Which would you rather fall asleep to?",
+      "context": "Both are rain on a tent at the same moment.",
+      "rate": ["fidelity", "listening_comfort"],
+      "a": {"label": "soundscape-skills, rainfall rev 5, 1100 s", "manifest": "examples/rainfall/manifest.json", "start_s": 1100},
+      "b": {"label": "AURA player, rainfall rev 5, 1100 s", "file": "../aura/renders/piece-rain-on-tent-pine-forest.wav", "start_s": 100.1}
+    },
+    {
+      "id": "seam",
+      "kind": "prefer",
+      "question": "Which would you rather fall asleep to?",
+      "context": "Both are rain on a tent at the same moment, across the point where its 20-minute cycle starts again.",
+      "rate": ["fidelity", "listening_comfort"],
+      "a": {"label": "soundscape-skills, rainfall rev 5, 1185 s (cycle seam at 1200 s)", "manifest": "examples/rainfall/manifest.json", "start_s": 1185},
+      "b": {"label": "AURA player, rainfall rev 5, 1185 s", "file": "../aura/renders/piece-rain-on-tent-pine-forest.wav", "start_s": 185.1}
+    },
+    {
+      "id": "late",
+      "kind": "prefer",
+      "question": "Which would you rather fall asleep to?",
+      "context": "Both are rain on a tent at the same moment, crossing between recordings.",
+      "rate": ["fidelity", "listening_comfort"],
+      "a": {"label": "soundscape-skills, rainfall rev 5, 1435 s (join at 1440-1450 s)", "manifest": "examples/rainfall/manifest.json", "start_s": 1435},
+      "b": {"label": "AURA player, rainfall rev 5, 1435 s", "file": "../aura/renders/piece-rain-on-tent-pine-forest.wav", "start_s": 435.1}
+    }
+  ]
+}

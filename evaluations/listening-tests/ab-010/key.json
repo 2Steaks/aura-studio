@@ -1,0 +1,117 @@
+{
+  "test": "ab-010",
+  "trials": {
+    "join": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/de4c1aced9.flac",
+        "kind": "render",
+        "manifest": "rain-on-tent-pine-forest",
+        "revision": 5,
+        "start_s": 1010,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-554674",
+          "fs-849219"
+        ],
+        "lufs": -23.68,
+        "label": "soundscape-skills, rainfall rev 5, 1010 s (join at 1020-1030 s)"
+      },
+      "b": {
+        "file": "clips/5c78559ce7.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/piece-rain-on-tent-pine-forest.wav",
+        "start_s": 10.1,
+        "lufs": -23.68,
+        "label": "AURA player, rainfall rev 5, 1010 s"
+      }
+    },
+    "steady": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/6444d9a9cb.flac",
+        "kind": "render",
+        "manifest": "rain-on-tent-pine-forest",
+        "revision": 5,
+        "start_s": 1100,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-554674",
+          "fs-849219"
+        ],
+        "lufs": -28.2,
+        "label": "soundscape-skills, rainfall rev 5, 1100 s"
+      },
+      "b": {
+        "file": "clips/ed06b9cce9.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/piece-rain-on-tent-pine-forest.wav",
+        "start_s": 100.1,
+        "lufs": -28.2,
+        "label": "AURA player, rainfall rev 5, 1100 s"
+      }
+    },
+    "seam": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/090ab06260.flac",
+        "kind": "render",
+        "manifest": "rain-on-tent-pine-forest",
+        "revision": 5,
+        "start_s": 1185,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-554674",
+          "fs-849219"
+        ],
+        "lufs": -23.63,
+        "label": "soundscape-skills, rainfall rev 5, 1185 s (cycle seam at 1200 s)"
+      },
+      "b": {
+        "file": "clips/1e9692da27.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/piece-rain-on-tent-pine-forest.wav",
+        "start_s": 185.1,
+        "lufs": -23.63,
+        "label": "AURA player, rainfall rev 5, 1185 s"
+      }
+    },
+    "late": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/5a691ef5b4.flac",
+        "kind": "render",
+        "manifest": "rain-on-tent-pine-forest",
+        "revision": 5,
+        "start_s": 1435,
+        "overrides": {},
+        "binaural": false,
+        "assets": [
+          "fs-554674",
+          "fs-849219"
+        ],
+        "lufs": -26.66,
+        "label": "soundscape-skills, rainfall rev 5, 1435 s (join at 1440-1450 s)"
+      },
+      "b": {
+        "file": "clips/fb11109aa5.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/piece-rain-on-tent-pine-forest.wav",
+        "start_s": 435.1,
+        "lufs": -26.66,
+        "label": "AURA player, rainfall rev 5, 1435 s"
+      }
+    }
+  }
+}
