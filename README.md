@@ -47,7 +47,7 @@ python -m soundscape catalogue add robin.wav --id robin-01 --tags robin,erithacu
 pytest
 ```
 
-Install the skills into any Agent-Skills-compatible agent by copying `skills/*` into its skills folder (e.g. `.claude/skills/`). Start with `soundscape-director`.
+In Claude Code the skills load by themselves when you work in this repo: `.claude/skills/` links to each one in `skills/`, so they stay in step with it. For another Agent-Skills-compatible agent, copy `skills/*` into its skills folder. Start with `soundscape-director`.
 
 ## Design in one paragraph
 
