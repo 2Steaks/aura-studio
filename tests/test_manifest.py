@@ -171,8 +171,9 @@ def test_aura_profile_warns_only_about_what_aura_cant_play():
     m = json.loads((ROOT / "examples" / "ocean" / "manifest.json").read_text())
     msgs = [i.message for i in validate(m, profile="aura").warnings if i.message.startswith("aura:")]
     assert not validate(m).errors and not [i for i in validate(m).warnings if i.message.startswith("aura:")]
-    for what in ("only endless", "intermittent", "hybrid isn't supported", "reverb sends", "time-varying low-pass"):
+    for what in ("only endless", "hybrid isn't supported", "reverb sends", "time-varying low-pass"):
         assert any(what in s for s in msgs), what
+    assert not any("intermittent" in s or "triggers" in s for s in msgs)   # recorded events play now
     assert not any("width" in s for s in msgs)                     # ocean's narrow layers are events: point sources
     m = json.loads((ROOT / "examples" / "rainfall" / "manifest.json").read_text())
     m["layers"][0]["spatial"]["width"] = 0.5

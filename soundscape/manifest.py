@@ -326,9 +326,10 @@ ALWAYS_REQUIRED = ["manifest_version", "id", "title", "status", "provenance"]
 # ---------- playback profiles ----------
 
 def _check_aura(m: dict, r: Report) -> None:
-    """What AURA's port of the engine can't play yet (AURA ADR 0027, first version): endless
-    pieces of continuous recorded layers, width 1, constant per-layer filters, no reverb send.
-    Warnings: the piece is still valid, it just won't import into AURA."""
+    """What AURA's port of the engine can't play yet (AURA ADR 0027): endless pieces of recorded
+    layers, continuous or intermittent (events, triggers and their constraints since AURA's
+    manifest-player ticket 10), width 1 for continuous layers, constant per-layer filters, no
+    reverb send. Warnings: the piece is still valid, it just won't import into AURA."""
     def warn(path, msg):
         r.warn(path, f"aura: {msg}")
     if m.get("duration", {}).get("mode") != "endless":
@@ -337,10 +338,6 @@ def _check_aura(m: dict, r: Report) -> None:
         warn("$.mix.output.channels", "binaural output isn't supported")
     for i, l in enumerate(m.get("layers", [])):
         lp = f"$.layers[{i}]"
-        if l.get("behaviour") != "continuous":
-            warn(f"{lp}.behaviour", f"{l['id']}: intermittent layers (events) aren't supported")
-        if l.get("triggers"):
-            warn(f"{lp}.triggers", f"{l['id']}: triggers aren't supported")
         src = l.get("source", {})
         if src.get("type") != "recording":
             warn(f"{lp}.source.type", f"{l['id']}: only recorded sources play ({src.get('type')} isn't supported)")
