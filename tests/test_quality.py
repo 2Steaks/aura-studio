@@ -63,12 +63,16 @@ def test_abtest_analysis_unblinds(tmp_path):
 
 
 def test_listening_test_files_are_consistent():
+    """The committed key and page agree. Clips are audio, never committed (ADR-027): checked only
+    when they are on disk (a fresh clone has none until the test is built again)."""
     d = ROOT / "evaluations/listening-tests/ab-001"
     key = json.loads((d / "key.json").read_text())
     page = (d / "index.html").read_text()
+    built = (d / "clips").is_dir()
     for t in key["trials"].values():
         for s in ("a", "b"):
-            assert (d / t[s]["file"]).exists() and t[s]["file"] in page
+            assert t[s]["file"] in page
+            assert not built or (d / t[s]["file"]).exists()
         assert {t["clip1"], t["clip2"]} == {"a", "b"}
     assert "real (" not in page and "render woodland" not in page      # labels never reach the page
 
