@@ -1852,6 +1852,403 @@
         "issues": [],
         "notes": "Freesound original, as downloaded 2026-12-04."
       }
+    },
+    {
+      "id": "fs-441627",
+      "path": "field-recording/fs-441627.ogg",
+      "sha256": "a9434151e6b275f8082df2e63d486fed5faea105aa5c7534a9a80fc703975bd6",
+      "origin": "field-recording",
+      "description": "waves 02  160717_0917.flac",
+      "tags": [
+        "beach",
+        "calm",
+        "freesound",
+        "freesound-preview",
+        "sand",
+        "waves"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/441627/"
+      },
+      "technical": {
+        "duration_s": 275.989,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -6.88,
+        "noise_floor_dbfs": -38.0,
+        "integrated_lufs": -28.0
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Chosen bed for whale-beach-lofi (2026-12-05): smoothest of the shortlist (10 s steps <= 2.6 dB, range 7.4 dB), L/R corr +0.51, 68 % of energy 400-2k Hz. Gets ~4 dB louder over its last minute."
+      }
+    },
+    {
+      "id": "fs-433983",
+      "path": "field-recording/fs-433983.ogg",
+      "sha256": "128b37c8720be0cf0b854d2fe53a16d5bd062c0353a813e72880ff0310c2f9b6",
+      "origin": "field-recording",
+      "description": "wave  close coast small LONG.wav",
+      "tags": [
+        "beach",
+        "calm",
+        "freesound",
+        "freesound-preview",
+        "sand",
+        "waves"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/433983/"
+      },
+      "technical": {
+        "duration_s": 344.917,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.34,
+        "noise_floor_dbfs": -41.1,
+        "integrated_lufs": -19.5
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Not used for whale-beach-lofi bed: 40 cm close mic, 10 s step up to 7.6 dB and +0.34 dBTP splashes; too detailed for waves heard from 10 m."
+      }
+    },
+    {
+      "id": "fs-836178",
+      "path": "field-recording/fs-836178.ogg",
+      "sha256": "ce1e7dfd541c7e52f9f22fe91ab725cb5ca4dbf3754afc28012bd33cabfc0dc0",
+      "origin": "field-recording",
+      "description": "250814_210715_PH_Masasa_beach_at_night",
+      "tags": [
+        "beach",
+        "calm",
+        "freesound",
+        "freesound-preview",
+        "sand",
+        "waves"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "kevp888 (Freesound)",
+        "source_url": "https://freesound.org/s/836178/"
+      },
+      "technical": {
+        "duration_s": 276.792,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -6.12,
+        "noise_floor_dbfs": -44.3,
+        "integrated_lufs": -28.6
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Not used for whale-beach-lofi bed: 10 s steps up to 7.8 dB (range 9.9 dB) and a cricket throughout. Tropical sand beach at night; could suit a night piece."
+      }
+    },
+    {
+      "id": "fs-572429",
+      "path": "field-recording/fs-572429.ogg",
+      "sha256": "2cd03ae6b2857035c958189dcea5f9c7e893a507c82b992c5c28084f1b3e1850",
+      "origin": "field-recording",
+      "description": "180723 Rain, on water lake, modulating light to med, cottage ONTARIO.flac",
+      "tags": [
+        "beach",
+        "freesound",
+        "freesound-preview",
+        "light",
+        "rain",
+        "sea"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "TRP (Freesound)",
+        "source_url": "https://freesound.org/s/572429/"
+      },
+      "technical": {
+        "duration_s": 348.64,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.38,
+        "noise_floor_dbfs": -49.8,
+        "integrated_lufs": -29.7
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Not pinned for whale-beach-lofi: swells light -> medium -> light over 18 dB (peak ~200 s); random regions would jump. Usable as a rain-intensity arc."
+      }
+    },
+    {
+      "id": "fs-248282",
+      "path": "field-recording/fs-248282.ogg",
+      "sha256": "c40888a4fd82805b9e777873cdc88fdeacc9b3a0827591d4006faaf749d8aa41",
+      "origin": "field-recording",
+      "description": "Kevyt sade veden pintaan / Light rain on surface of a lake, water",
+      "tags": [
+        "beach",
+        "freesound",
+        "freesound-preview",
+        "light",
+        "rain",
+        "sea"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/248282/"
+      },
+      "technical": {
+        "duration_s": 213.069,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -3.17,
+        "noise_floor_dbfs": -33.2,
+        "integrated_lufs": -24.0
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Chosen light-rain texture for whale-beach-lofi: very steady (range 1.8 dB over 213 s). 1980 Nagra tape: 10 % of energy above 12 kHz may be tape hiss; layer low-passes at 12 kHz. Listen for hiss."
+      }
+    },
+    {
+      "id": "fs-797762",
+      "path": "field-recording/fs-797762.ogg",
+      "sha256": "8c2cfe884f39fa86f5da402356589911e7c3823fe8e1c19c1d836761b4828cdc",
+      "origin": "field-recording",
+      "description": "humpback_whales_and_orcas_ambient_underwater_recording",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "humpback",
+        "hydrophone",
+        "megaptera-novaeangliae",
+        "underwater",
+        "whale"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "raiden04 (Freesound)",
+        "source_url": "https://freesound.org/s/797762/"
+      },
+      "technical": {
+        "duration_s": 414.525,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -2.45,
+        "noise_floor_dbfs": -41.1,
+        "integrated_lufs": -21.1
+      },
+      "quality": {
+        "issues": [
+          "artefacts",
+          "lossy-preview"
+        ],
+        "notes": "Usable 145.5-414 s only (hand-cut song phrases at quiet points, 80-3500 Hz). 0-145 s: little song, 498 Hz tone 7.5 dB over neighbours. Broadband vertical clicks throughout (orca echolocation or snapping shrimp?): listen before sign-off. 93 % energy below 400 Hz (hydrophone low end). 275 Hz peak (4.6 dB) in the song region reads as song units, not a flat line."
+      },
+      "segments": [
+        {
+          "start_s": 145.5,
+          "end_s": 175.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 175.5,
+          "end_s": 198.0,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 198.0,
+          "end_s": 224.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 224.5,
+          "end_s": 259.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 259.5,
+          "end_s": 294.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 294.5,
+          "end_s": 326.0,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 326.0,
+          "end_s": 357.75,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 357.75,
+          "end_s": 384.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 384.5,
+          "end_s": 414.0,
+          "label": "song phrase"
+        }
+      ],
+      "species": "Megaptera novaeangliae"
+    },
+    {
+      "id": "fs-82325",
+      "path": "field-recording/fs-82325.ogg",
+      "sha256": "0914a44deb85b0f497f5ad08701c867855fe7681897813acb223569617ab092b",
+      "origin": "field-recording",
+      "description": "Diving with whales.wav",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "humpback",
+        "hydrophone",
+        "megaptera-novaeangliae",
+        "underwater",
+        "whale"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "KEVOY (Freesound)",
+        "source_url": "https://freesound.org/s/82325/"
+      },
+      "technical": {
+        "duration_s": 60.098,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.07,
+        "noise_floor_dbfs": -25.2,
+        "integrated_lufs": -16.6
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview",
+          "machine-tone"
+        ],
+        "notes": "Rejected for whale-beach-lofi: tone series 900/1500/2100 Hz (harmonics of 300 Hz) 6-8 dB over neighbours for the whole minute (regulator or boat, cf. ab-006 whirring); a 3.5 kHz low-pass keeps all of it. Not a looped upload (envelope self-similarity 0.02); the repetition is the song itself."
+      },
+      "segments": [
+        {
+          "start_s": 3.4,
+          "end_s": 4.7
+        },
+        {
+          "start_s": 8.3,
+          "end_s": 9.55
+        },
+        {
+          "start_s": 12.65,
+          "end_s": 13.8
+        },
+        {
+          "start_s": 17.1,
+          "end_s": 17.8
+        },
+        {
+          "start_s": 24.2,
+          "end_s": 24.85
+        },
+        {
+          "start_s": 28.25,
+          "end_s": 28.95
+        },
+        {
+          "start_s": 31.55,
+          "end_s": 32.65
+        },
+        {
+          "start_s": 36.65,
+          "end_s": 37.6
+        },
+        {
+          "start_s": 41.1,
+          "end_s": 42.25
+        },
+        {
+          "start_s": 45.55,
+          "end_s": 46.8
+        }
+      ],
+      "species": "Megaptera novaeangliae"
+    },
+    {
+      "id": "fs-399609",
+      "path": "field-recording/fs-399609.ogg",
+      "sha256": "1a2a2ee8ad270deb076b5db27979485689711d833d9d4fc67089cdba688f4a5b",
+      "origin": "field-recording",
+      "description": "Underwater recording of Humpback whales and their calves",
+      "tags": [
+        "freesound",
+        "freesound-preview",
+        "humpback",
+        "hydrophone",
+        "megaptera-novaeangliae",
+        "underwater",
+        "whale"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "alanmcki (Freesound)",
+        "source_url": "https://freesound.org/s/399609/"
+      },
+      "technical": {
+        "duration_s": 92.815,
+        "sample_rate": 44100,
+        "channels": 1,
+        "channel_layout": "mono",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.05,
+        "noise_floor_dbfs": -31.9,
+        "integrated_lufs": -24.0
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Usable 45.5-92.5 s only (2 hand-cut phrases). 0-45 s: steady tone at 328/275 Hz, 10 dB over neighbours (engine). Mono; uploader applied noise reduction (listen for watery artefacts around 1.8 kHz). Includes calves."
+      },
+      "segments": [
+        {
+          "start_s": 45.5,
+          "end_s": 71.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 71.5,
+          "end_s": 92.5,
+          "label": "song phrase"
+        }
+      ],
+      "species": "Megaptera novaeangliae"
     }
   ]
 }
