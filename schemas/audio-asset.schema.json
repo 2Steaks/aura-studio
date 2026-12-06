@@ -16,11 +16,15 @@
     "asset": {
       "type": "object", "additionalProperties": false,
       "required": ["id", "path", "sha256", "origin", "licence", "technical", "tags", "description"],
+      "allOf": [{
+        "if": { "properties": { "origin": { "const": "composed" } }, "required": ["origin"] },
+        "then": { "required": ["composition"] }
+      }],
       "properties": {
         "id": { "$ref": "#/$defs/slug" },
         "path": { "type": "string", "description": "Relative to the catalogue file." },
         "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
-        "origin": { "enum": ["field-recording", "generated", "procedural-bake", "library"] },
+        "origin": { "enum": ["field-recording", "generated", "procedural-bake", "library", "composed"] },
         "description": { "type": "string" },
         "tags": { "type": "array", "minItems": 1, "items": { "type": "string" } },
         "species": { "type": "string", "description": "Scientific name for biophony, e.g. Erithacus rubecula." },
@@ -51,6 +55,17 @@
                 "prompt": { "type": "string" }, "seed": { "type": "integer" }
               }
             }
+          }
+        },
+        "composition": {
+          "description": "For origin 'composed' (ADR-028): music written and rendered elsewhere, its project kept in git so the audio can be rendered again.",
+          "type": "object", "additionalProperties": false, "required": ["project", "loop_seconds"],
+          "properties": {
+            "project": { "type": "string", "description": "The music project's folder, relative to the repository root (compose.py, song.json)." },
+            "tool": { "type": "string", "description": "What rendered it, with its version, e.g. music-production 0.11.0." },
+            "loop_seconds": { "type": "number", "exclusiveMinimum": 0, "description": "The loop's length; the file is the loop plus its own first SEGMENT_XFADE_S seconds." },
+            "bars": { "type": "integer", "minimum": 1 },
+            "bpm": { "type": "number", "exclusiveMinimum": 0 }
           }
         },
         "technical": {

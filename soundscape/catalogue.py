@@ -191,7 +191,7 @@ def harmonic_whine(psd: np.ndarray, sr: int, min_harmonics: int = 4, prom_db: fl
 
 def add(file: str, asset_id: str, tags: list[str], licence: str, catalogue_path=DEFAULT_CATALOGUE,
         origin="field-recording", description="", species=None, attribution=None, source_url=None,
-        segments: str | None = None, copy=True) -> dict:
+        segments: str | None = None, copy=True, composition: dict | None = None) -> dict:
     allowed = {"CC0", "CC-BY", "owned", "licensed", "commercial-generated"}
     if licence not in allowed:
         raise ValueError(f"licence '{licence}' not accepted; use one of {sorted(allowed)} (non-commercial licences are never accepted)")
@@ -214,6 +214,8 @@ def add(file: str, asset_id: str, tags: list[str], licence: str, catalogue_path=
         "technical": tech,
         "quality": {"issues": issues},
     }
+    if composition:
+        asset["composition"] = composition
     if species:
         asset["species"] = species
     if attribution:

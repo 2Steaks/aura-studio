@@ -27,7 +27,7 @@ python -m soundscape stream examples/woodland-endless/manifest.json --seconds 60
 
 Pick by reading the app: its platform, how it plays audio today, whether it has a backend, offline needs.
 
-**Option C ports decisions, not audio.** `python -m soundscape plan <manifest> --from 0 --to 3600 [--seed N] -o plan.json` exports every decision the engine makes for a time range; hold the port to it value for value, and fail when the plan's `engine_decisions_version` differs from the port's (ADR-026). Generate plans on arm64. `validate --profile aura` lists what AURA's port can't play yet.
+**Option C ports decisions, not audio.** `python -m soundscape plan <manifest> --from 0 --to 3600 [--seed N] -o plan.json` exports every decision the engine makes for a time range; hold the port to it value for value, and fail when the plan's `engine_decisions_version` differs from the port's (ADR-026). Generate plans on arm64. `validate --profile aura` lists what AURA's port can't play yet. Version 2 (ADR-028): a sequential take with `origin: "composed"` whose length is its slices plus the 10 s head wraps as a contiguous join (complementary fades), so composed music loops sample-exactly; the port must do the same.
 
 ## Gaps before shipping (any option)
 

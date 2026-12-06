@@ -16,6 +16,7 @@ Default choice per sound type. Override when you have a reason; write it in `rat
 | Fire crackle | procedural | recording | Classic procedural success |
 | Fantastical / non-existent sounds | generative | procedural | Nothing to record |
 | Signature sound with no licensable recording | generative (many candidates, strict QA) | procedural | Last resort for realism |
+| Music the brief asks for (a beat, a motif, a drone) | composed (music-production skill), rendered to an owned take | none: drop the layer | Every note written and revisable; AURA plays recordings only (ADR-028) |
 
 ## Hybrids
 
@@ -37,3 +38,22 @@ Engine-neutral, dotted: `family.model` (e.g. `drip.leaf-impact`, `wind.canopy-gu
 ## Recordings first (ADR-023)
 
 Listening tests overturned the procedural-first defaults: every synthesised layer in ab-001 was picked out as fake, while recordings-only pieces fooled a listener (ab-003, ab-004, ab-005). Default to recordings; use procedural or generative material only to fill a gap no recording covers, and only after a listening test shows it passes in context. The procedural models stay in the engine for that.
+
+## Music layers
+
+A melodic layer is composed with the music-production skill (`/music-skill`) and played as one owned recording (ADR-028). The engine plays continuous layers in 70 s slices that start every 60 s, so a loop joins on its own start only when its length is a whole multiple of 60 s and the take is the loop followed by its own first 10 s.
+
+1. **Length.** Choose tempo and bars so the loop lasts k × 60 s, and make `cycle_seconds` a multiple of it (72 BPM in 4/4: 270 bars = 900 s; 90 BPM: 225 bars = 600 s). One constant tempo.
+2. **Brief the composer** (the music-production skill): the loop's tempo and bars; a `loop` from bar 1, its last bar leading into the first, tails folded; the arrangement per evolution phase, by bar; the bands to leave to the soundmark (whale-beach-lofi kept keys above ~280 Hz and the bass below ~100 Hz for whale song between); master with headroom (true peak ≤ -1 dBTP, little limiting), since the engine sets the level.
+3. **Fit and catalogue.** `python -m soundscape music fit <render>/loop.wav -o take.wav`, then `python -m soundscape catalogue add take.wav --id music-<name> --origin composed --licence owned --tags music,... --project assets/composed/<id> --tool "music-production <version>" --bars <n> --bpm <bpm>`. Commit the project folder (compose.py, song.json, brief), never the audio.
+4. **The layer:**
+
+```json
+{ "id": "texture-music", "role": "texture", "behaviour": "continuous",
+  "source": { "type": "recording", "asset_ids": ["music-<name>"], "requirements": { "licence": ["owned"] } },
+  "spatial": { "zone": "near", "azimuth_deg": 0, "width": 1 },
+  "continuity": { "min_unique_material_s": 900, "crossfade_s": 0, "order": "sequential", "gain_drift_db": 0 } }
+```
+
+   Changes over the cycle live in the composition (drums out, chords slower), not in modulations: a `gain_db` ramp on music reads as a mixing fault. A constant `lowpass_hz` is fine.
+5. **Check.** `python -m soundscape catalogue check` fails a composed layer that is not sequential, drifts, pins more than one take, or whose file is not loop + head to the frame.

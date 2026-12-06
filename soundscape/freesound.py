@@ -233,7 +233,9 @@ def fetch_audio(catalogue_path, key: str | None = None, oauth: str | None = None
             continue
         sid = freesound_id(a)
         preview = "lossy-preview" in a.get("quality", {}).get("issues", [])
-        why = ("no Freesound source_url" if sid is None else
+        why = (f"composed: render {a['composition']['project']} again, `music fit` it and catalogue the take (ADR-028)"
+               if a.get("origin") == "composed" and sid is None else
+               "no Freesound source_url" if sid is None else
                "preview: set FREESOUND_API_KEY" if preview and not key else
                "original: set FREESOUND_OAUTH_TOKEN (python -m soundscape freesound login)" if not preview and not oauth else None)
         if why:

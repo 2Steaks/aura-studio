@@ -44,6 +44,8 @@ Turn "what exists here" into "what the listener hears, where, when, and how it c
 
 **Production method.** Use the decision table in [references/production-methods.md](references/production-methods.md). Short version: **recordings first** for everything listeners know well (beds, rain, drips, wind, animals); procedural or generative only to fill a gap, and only after it passes a listening test in context (ADR-023). Every recording layer still names a fallback so a missing asset is reported, not silent.
 
+**Music layers.** Music the brief asks for is composed, not recorded or synthesised: one continuous `texture` layer, sequential, one pinned composed take, no gain drift, its loop a multiple of 60 s and of the cycle. The recipe and why: [references/production-methods.md](references/production-methods.md#music-layers) (ADR-028).
+
 **Space.** Use the distance cues from environment-designer's reference (level, high-frequency loss, reverb send, width). Keep animals in fixed territories (a bird doesn't teleport between phrases). Spread events around the listener; don't stack everything at 0°. Use elevation: birds and canopy up, puddles and ground down.
 
 **Causality.** Real environments are linked: a gust shakes down drips, a wave set brings more shoreline surf. Express this with `triggers`. A few good causal links do more for realism than extra layers.
@@ -146,4 +148,5 @@ Endless cycle that returns to start (from `examples/rainfall`): `gentle-surge` r
 
 - A source seems implausible or missing → **environment-designer**.
 - Brief/use-context conflict (e.g. user wants "lots of birds" for sleep) → **soundscape-director**.
+- A composed music layer → the **music-production** skill (`/music-skill`): hand over tempo, bars (the loop's length), key or mode if the brief sets one, the bands to leave free for the soundmark, and the arrangement each evolution phase needs (e.g. drums out in a quiet phase). Its rendered `loop.wav` then goes through `music fit` and into the catalogue as composed.
 - Phase 2+: exact synthesis parameters → **procedural-audio-designer**; asset choice → **field-recording-curator**; prompt tuning → **generative-audio-designer**; final EQ/reverb/loudness → **audio-mixing-mastering**; scheduling semantics for endless playback → **generative-audio-engineer**. Those skills may refine your `source` and `processing` fields; they must not change roles, timing intent or evolution without your agreement.

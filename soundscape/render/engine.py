@@ -36,7 +36,7 @@ from .timeline import Event, Timeline, compile_timeline
 # Bump whenever a decision changes: a random draw added, reordered or removed, or a constant
 # that decisions depend on. Apps that port the decisions (AURA) test against `plan` exports
 # carrying this number, so a bump fails their conformance test until the port follows.
-ENGINE_DECISIONS_VERSION = 1
+ENGINE_DECISIONS_VERSION = 2   # 2: a composed take's wrap is contiguous (ADR-028)
 
 FIXED_FADE_S = 4.0
 SEGMENT_S = 60.0          # continuous layers are generated in independent segments ...
@@ -369,7 +369,13 @@ class Engine:
         L = len(x) if not regions else int((regions[0]["end_s"] - regions[0]["start_s"]) * self.sr)
         n = self._segment_len()
         steps = self._seq_steps(layer, L, n)
-        return bool(steps) and i % steps != 0
+        if not steps:
+            return False
+        # A composed take is its loop plus the loop's own first SEGMENT_XFADE_S (ADR-028): where the last slice
+        # ends exactly at the file's end, the wrap crossfades identical audio, so it is contiguous too
+        # (equal-power fades there would swell the music by 3 dB).
+        wraps_on_itself = a.get("origin") == "composed" and (L - n) % int(round(SEGMENT_S * self.sr)) == 0
+        return i % steps != 0 or wraps_on_itself
 
     def _rec_offset(self, lid, j, span):
         return int(rng_for(self.m["seed"], lid, "segment", j, 0).integers(0, span + 1))

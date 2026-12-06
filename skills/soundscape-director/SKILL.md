@@ -41,6 +41,8 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 
 **Gentle usually means less.** For calm use contexts, every added layer costs comfort: a listener preferred one raw recording over the same recording plus quiet drips and wind, "for gentleness" (ab-007). Add a layer only when the brief needs what it brings.
 
+**Music is a brief choice, not part of the place.** Add a melodic layer (a beat, a motif, a drone) only when the request asks for one; the environment-designer lists it as anthrophony that changes no fact of the scene. It is composed and rendered with the music-production skill, then plays as one owned take (ADR-028), so pick `cycle_seconds` as a whole number of bars that is also a multiple of 60 s (72 BPM in 4/4: 270 bars = 900 s), and tell the arranger which band the soundmark needs free. For sleep, prefer a drumless pulse to drums.
+
 **Measurable beats adjectival.** "No abrupt volume changes" becomes a check: `max_short_term_lufs_delta_10s <= 3`. Translate every `must_avoid` into either a layer decision or a check.
 
 ## Inputs and outputs
@@ -79,6 +81,7 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 - `python -m soundscape validate <file> [--strict] [--json] [--profile aura]` (this repo). `--json` gives machine-readable issues for agents; `--profile aura` adds what AURA can't play.
 - No network, no audio tools, no framework dependency. Any agent runtime that can read/write JSON and run Python can host this skill.
 - Optional: a grilling/interview skill (e.g. `grill-me`) for unusually ambiguous, high-stakes briefs. Not required.
+- Optional: the music-production skill (`/music-skill`, installed separately) for composed music layers; nature-only pieces don't need it.
 
 ## Quality gates
 
@@ -140,5 +143,6 @@ Judge this skill by:
 | Loudness, EQ, spatial render (Phase 2) | audio-mixing-mastering | `mix`, layer `processing` |
 | Rendered-audio QA (Phase 4) | audio-quality-engineer | `quality.checks` |
 | Learned user taste (Phase 5) | soundscape-preference-learner | user id → preferences |
+| A melodic layer the brief asks for (beat, motif, drone) | music-production skill (`/music-skill`), through composition-arranger's music-layer recipe | tempo, bars, mood, the band to leave free, what each evolution phase needs |
 
 Do **not** delegate the brief. Do not take the final approval either: it belongs to a person.

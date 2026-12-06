@@ -6,6 +6,7 @@
   python -m soundscape plan     <manifest.json> --from 0 --to 3600 [--seed N] [--sample-rate SR] -o plan.json   # every engine decision
   python -m soundscape stream   <manifest.json> -o out.wav --seconds 3600 [--then other.json --at 600 --transition 60] [--state s.json] [--resume s.json]
   python -m soundscape freesound login                                    # prints `export FREESOUND_OAUTH_TOKEN=...`
+  python -m soundscape music fit <loop.wav> -o <take.wav>                    # a composed loop -> a music layer's take (ADR-028)
   python -m soundscape catalogue fetch [--ids a,b]                         # download catalogued audio (not in git)
   python -m soundscape catalogue add <file> --id ID --tags a,b --licence CC0 [--segments auto] [--species ...]
 """
@@ -209,16 +210,55 @@ def _catalogue(args) -> int:
                         noisy_here = flags
                         warn += 1
                         print(f"  WARN {mp.parent.name}/{l['id']} uses {aid} ({', '.join(sorted(noisy_here))})")
-        return 1 if warn and args.strict else 0
+        # a composed loop must join on its bar line (ADR-028): an error, not a warning
+        import soundfile as sf
+        from .music import check_layer
+        by_id = {a["id"]: a for a in cat.assets}
+        bad = 0
+        for mp in sorted(Path("examples").glob("*/manifest.json")):
+            m = json.loads(mp.read_text())
+            for l in m["layers"]:
+                for aid in l.get("source", {}).get("asset_ids", []):
+                    a = by_id.get(aid)
+                    if not a or a.get("origin") != "composed":
+                        continue
+                    f = cat.base / a["path"]
+                    info = sf.info(str(f)) if f.exists() else None
+                    for problem in check_layer(l, a, m, info.frames if info else None, info.samplerate if info else None):
+                        bad += 1
+                        print(f"  FAIL {mp.parent.name}/{l['id']} ({aid}): {problem}")
+        return 1 if bad or (warn and args.strict) else 0
     if not (args.file and args.id and args.tags and args.licence):
         raise SystemExit("catalogue add needs FILE --id --tags --licence")
     kw = {"catalogue_path": path} if path else {}
+    composition = None
+    if args.origin == "composed":
+        if not args.project:
+            raise SystemExit("a composed asset needs --project (the music project's folder in this repo; ADR-028)")
+        import soundfile as sf
+        from .render.engine import SEGMENT_XFADE_S
+        info = sf.info(args.file)
+        composition = {"project": args.project,
+                       "loop_seconds": round((info.frames - round(SEGMENT_XFADE_S * info.samplerate)) / info.samplerate, 6)}
+        composition.update({k: v for k, v in (("tool", args.tool), ("bars", args.bars), ("bpm", args.bpm)) if v})
     a = add(args.file, args.id, [t.strip() for t in args.tags.split(",")], args.licence, origin=args.origin,
             description=args.description or "", species=args.species, attribution=args.attribution,
-            source_url=args.source_url, segments=args.segments, **kw)
+            source_url=args.source_url, segments=args.segments, composition=composition, **kw)
     print(json.dumps(a, indent=2))
     if a["quality"]["issues"]:
         print(f"  issues: {', '.join(a['quality']['issues'])}", file=sys.stderr)
+    return 0
+
+
+def _music(args) -> int:
+    from .music import fit
+    try:
+        r = fit(args.loop, args.output)
+    except ValueError as e:
+        raise SystemExit(f"music fit: {e}")
+    print(f"wrote {args.output}: {r['take_frames']} frames ({r['take_seconds']:g} s) at {r['sample_rate']} Hz = "
+          f"loop {r['loop_seconds']:g} s + head; stretched {r['loop_frames_in']} -> {r['loop_frames']} frames "
+          f"({r['stretch_ppm']:+.2f} ppm, {r['pitch_cents']:+.4f} cents)")
     return 0
 
 
@@ -359,6 +399,12 @@ def main(argv: list[str] | None = None) -> int:
     pr.add_argument("-o", "--output", help="apply: write the changed manifest here")
     pr.set_defaults(fn=_prefs)
 
+    mu = sub.add_parser("music", help="fit a composed loop for a music layer (ADR-028)")
+    mu.add_argument("action", choices=["fit"])
+    mu.add_argument("loop", help="one period of the loop, as rendered (e.g. music-production's loop.wav)")
+    mu.add_argument("-o", "--output", required=True, help="the take: the loop at a whole multiple of 60 s plus its first 10 s")
+    mu.set_defaults(fn=_music)
+
     c = sub.add_parser("catalogue", help="add recordings to / check the asset catalogue")
     c.add_argument("action", choices=["add", "check", "fetch"],
                    help="fetch: download catalogued audio into the local cache (never committed), checked by sha256")
@@ -368,7 +414,11 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--id")
     c.add_argument("--tags", help="comma-separated")
     c.add_argument("--licence", help="CC0 | CC-BY | owned | licensed | commercial-generated")
-    c.add_argument("--origin", default="field-recording", choices=["field-recording", "generated", "procedural-bake", "library"])
+    c.add_argument("--origin", default="field-recording", choices=["field-recording", "generated", "procedural-bake", "library", "composed"])
+    c.add_argument("--project", help="composed: the music project's folder in this repo (compose.py, song.json)")
+    c.add_argument("--tool", help="composed: what rendered it, e.g. 'music-production 0.11.0'")
+    c.add_argument("--bars", type=int, help="composed: bars in the loop")
+    c.add_argument("--bpm", type=float, help="composed: tempo")
     c.add_argument("--description")
     c.add_argument("--species")
     c.add_argument("--attribution")
