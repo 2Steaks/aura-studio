@@ -2249,6 +2249,121 @@
         }
       ],
       "species": "Megaptera novaeangliae"
+    },
+    {
+      "id": "fs-516524",
+      "path": "field-recording/fs-516524.ogg",
+      "sha256": "6b07f712c05ea1d9fc5b9133728ce4fa3b2975169221c97871aa4d087974b6f3",
+      "origin": "field-recording",
+      "description": "UK early morning urban birdsong in Spring",
+      "tags": [
+        "birds",
+        "birdsong",
+        "freesound",
+        "freesound-preview",
+        "garden"
+      ],
+      "licence": {
+        "type": "CC0",
+        "attribution": "richwise (Freesound)",
+        "source_url": "https://freesound.org/s/516524/"
+      },
+      "technical": {
+        "duration_s": 600.668,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.41,
+        "noise_floor_dbfs": -50.7,
+        "integrated_lufs": -39.6
+      },
+      "quality": {
+        "issues": [
+          "hum",
+          "lossy-preview",
+          "wind-noise",
+          "artefacts"
+        ],
+        "notes": "Rejected for warm-chords-birdsong (2026-12-06): birds sparse and uneven above 1.2 kHz (3 s levels p10 -70 / p90 -48 dBFS; 30 s means -51 to -68), high-band L/R correlation -0.24 (phasey, heard as 'static' before). Also flagged wind and hum. Copy check CLEAR (0.432)."
+      }
+    },
+    {
+      "id": "fs-741334",
+      "path": "field-recording/fs-741334.ogg",
+      "sha256": "39d3dd1ec74686fbb7c9a057b24257e6a4c4a3a6d4a7a4b01d8fcd780e724eb5",
+      "origin": "field-recording",
+      "description": "park May Netherlands 710 AM 220515_0345",
+      "tags": [
+        "birds",
+        "birdsong",
+        "freesound",
+        "freesound-preview",
+        "garden",
+        "park",
+        "spring",
+        "morning",
+        "chorus"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "klankbeeld (Freesound)",
+        "source_url": "https://freesound.org/s/741334/"
+      },
+      "technical": {
+        "duration_s": 286.837,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.39,
+        "noise_floor_dbfs": -45.1,
+        "integrated_lufs": -27.7
+      },
+      "quality": {
+        "issues": [
+          "lossy-preview"
+        ],
+        "notes": "Chosen for warm-chords-birdsong (2026-12-06). Above 1.2 kHz: steady (30 s means -37.0 to -41.1 dBFS), ~120 onsets/min (reference soundtrack 102), L/R correlation 0.44. 150-1200 Hz steady around -51 dBFS (used high-passed at 1.2 kHz). Soundtrack copy check vs whatsapp-2026-12-06: audio 0.276, CLEAR. Species not identified by listening yet (uploader: 'birds around in the trees', farmland-park edge, NL, May, 08:09)."
+      }
+    },
+    {
+      "id": "cedar-mill-morning",
+      "path": "composed/cedar-mill-morning.wav",
+      "sha256": "bf1d775ab4f997df496e1e2d331595173d9066ddd322f18921f5ebd70ca025d3",
+      "origin": "composed",
+      "description": "Cedar Mill Morning: warm drumless chord bed, D major, one chord a bar at 60 BPM, 240 s seamless loop plus its first 10 s (soundalike layer for warm-chords-birdsong; reference whatsapp-2026-12-06)",
+      "tags": [
+        "music",
+        "composed",
+        "pad",
+        "60-bpm",
+        "drumless",
+        "d-major"
+      ],
+      "licence": {
+        "type": "owned"
+      },
+      "technical": {
+        "duration_s": 250.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -4.46,
+        "noise_floor_dbfs": -23.6,
+        "integrated_lufs": -18.0
+      },
+      "quality": {
+        "issues": []
+      },
+      "composition": {
+        "project": "assets/composed/cedar-mill-morning",
+        "loop_seconds": 240.0,
+        "tool": "music-production 0.11.0",
+        "bars": 60,
+        "bpm": 60.0
+      }
     }
   ]
 }
