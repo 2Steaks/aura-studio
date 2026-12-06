@@ -105,3 +105,18 @@ def test_brief_reference_in_schema():
     assert validate(m).ok(strict=True)
     m["brief"]["reference"]["closeness"] = "exact"
     assert not validate(m).ok()
+
+
+@pytest.mark.skipif(not __import__("shutil").which("ffmpeg"), reason="needs FFmpeg")
+def test_undecodable_file_falls_back_to_ffmpeg(tmp_path, monkeypatch):
+    """A WhatsApp MP3 that libsndfile gave up on (2026-12-06) still loads, through FFmpeg."""
+    import subprocess
+    wav, mp3 = tmp_path / "a.wav", tmp_path / "a.mp3"
+    sf.write(wav, chords(PROG, 6), SR, subtype="PCM_16")
+    subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), str(mp3)], check=True)
+
+    def refuse(*a, **k):
+        raise sf.LibsndfileError(0, "Internal psf_fseek() failed.")
+    monkeypatch.setattr(T.sf, "read", refuse)
+    x = T.load(mp3)
+    assert x.shape[1] == 2 and abs(len(x) / SR - 6) < 0.2

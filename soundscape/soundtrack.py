@@ -41,9 +41,24 @@ MUSIC_KEY_FIT, MUSIC_STABILITY, SWELL_DB = 0.68, 0.2, 2.5
 CHROMA_COPY, CHROMA_REVIEW = 0.85, 0.7
 
 
+def _ffmpeg_decode(path, sr: int) -> tuple[np.ndarray, int]:
+    """Decode with FFmpeg, which skips damaged frames where libsndfile gives up."""
+    import shutil
+    import subprocess
+    exe = shutil.which("ffmpeg")
+    if not exe:
+        raise SystemExit(f"{path}: libsndfile can't decode it and FFmpeg isn't installed to try")
+    raw = subprocess.run([exe, "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "2", "-ar", str(sr), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).copy(), sr
+
+
 def load(path, sr: int = SR) -> np.ndarray:
     from scipy.signal import resample_poly
-    x, fsr = sf.read(str(path), always_2d=True, dtype="float32")
+    try:
+        x, fsr = sf.read(str(path), always_2d=True, dtype="float32")
+    except (sf.LibsndfileError, RuntimeError):
+        x, fsr = _ffmpeg_decode(path, sr)          # files from messengers and phones: trailing junk, odd frames
     if fsr != sr:
         g = math.gcd(fsr, sr)
         x = resample_poly(x, sr // g, fsr // g, axis=0).astype(np.float32)
