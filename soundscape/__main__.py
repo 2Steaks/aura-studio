@@ -6,6 +6,7 @@
   python -m soundscape plan     <manifest.json> --from 0 --to 3600 [--seed N] [--sample-rate SR] -o plan.json   # every engine decision
   python -m soundscape stream   <manifest.json> -o out.wav --seconds 3600 [--then other.json --at 600 --transition 60] [--state s.json] [--resume s.json]
   python -m soundscape freesound login                                    # prints `export FREESOUND_OAUTH_TOKEN=...`
+  python -m soundscape soundtrack analyse <file> --id ID | compare <render> --id ID [--asset]   # replicate, not copy (ADR-029)
   python -m soundscape music fit <loop.wav> -o <take.wav>                    # a composed loop -> a music layer's take (ADR-028)
   python -m soundscape catalogue fetch [--ids a,b]                         # download catalogued audio (not in git)
   python -m soundscape catalogue add <file> --id ID --tags a,b --licence CC0 [--segments auto] [--species ...]
@@ -250,6 +251,35 @@ def _catalogue(args) -> int:
     return 0
 
 
+def _soundtrack(args) -> int:
+    from . import soundtrack as T
+    base = Path(args.dir) if args.dir else T.HOME
+    if args.action == "analyse":
+        p = T.analyse(args.file, args.id, out_dir=base / args.id)
+        if args.json:
+            print(json.dumps({k: v for k, v in p.items() if k != "fingerprints"}, indent=1))
+            return 0
+        m = p["music"]
+        print(f"{args.id}: {p['duration_s']:g} s, {p['integrated_lufs']} LUFS, LRA {p['loudness_range_lu']} LU; "
+              f"key {m['key']} {m['mode']} ({m['confidence']}), tempo {m['tempo']['bpm']} BPM (pulse {m['tempo']['strength']})")
+        for sec in p["sections"]:
+            likely = [k for k, v in sec["hints"].items() if v["likely"]] or ["nothing clear"]
+            print(f"  {sec['start_s']:7.1f}-{sec['end_s']:7.1f} s  {sec['lufs_mean']} LUFS  {', '.join(likely)}")
+        print(f"profile and spectrogram: {base / args.id}/ (hints are heuristics: check them on spectrogram.png)")
+        return 0
+    r = T.compare(args.file, T.load_profile(args.id, base), asset=args.asset)
+    if args.json:
+        print(json.dumps(r, indent=1))
+    else:
+        print(f"{r['file']} against {r['reference']}: {'; '.join(r['verdict'])}")
+        print(f"  audio similarity {r['audio_similarity']['max']} (copy >= {T.AUDIO_COPY}, review >= {T.AUDIO_REVIEW})")
+        if "chroma_similarity" in r:
+            print(f"  melody/harmony similarity {r['chroma_similarity']['max']} (copy >= {T.CHROMA_COPY}, review >= {T.CHROMA_REVIEW})")
+            for f in r["character"]["findings"]:
+                print(f"  character: {f}")
+    return 2 if any(v.startswith("COPY") for v in r["verdict"]) else 1 if any(v.startswith("REVIEW") for v in r["verdict"]) else 0
+
+
 def _music(args) -> int:
     from .music import fit
     try:
@@ -398,6 +428,15 @@ def main(argv: list[str] | None = None) -> int:
     pr.add_argument("--spec", help="evidence: spec.json given as a loose file (records identify vs prefer)")
     pr.add_argument("-o", "--output", help="apply: write the changed manifest here")
     pr.set_defaults(fn=_prefs)
+
+    so = sub.add_parser("soundtrack", help="a soundtrack to replicate without copying (ADR-029)")
+    so.add_argument("action", choices=["analyse", "compare"])
+    so.add_argument("file", help="analyse: the soundtrack (local file); compare: a render or a candidate recording")
+    so.add_argument("--id", required=True, help="the soundtrack's id (its profile: ~/.soundscape/soundtracks/<id>/)")
+    so.add_argument("--asset", action="store_true", help="compare: a candidate recording; only the copy check runs")
+    so.add_argument("--dir", help="where profiles live (default ~/.soundscape/soundtracks)")
+    so.add_argument("--json", action="store_true")
+    so.set_defaults(fn=_soundtrack)
 
     mu = sub.add_parser("music", help="fit a composed loop for a music layer (ADR-028)")
     mu.add_argument("action", choices=["fit"])

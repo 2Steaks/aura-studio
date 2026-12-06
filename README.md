@@ -2,7 +2,7 @@
 
 AI sound-design system: portable agent skills that turn a natural-language request into a renderable **composition manifest**, plus the tooling that validates it.
 
-**Status:** Phases 1–5 built: manifests and creative skills, asset catalogue of vetted field recordings (recordings first, ADR-023), deterministic renderer, stereo/binaural mixing, endless playback, quality assurance (reference library, blind A/B listening tests, regression benchmarks) and listener preference learning (`prefs`, ADR-025). All 10 skills. Woodland, endless woodland and rain are signed off by a listener. Audio credits: `CREDITS.md`.
+**Status:** Phases 1–5 built: manifests and creative skills, asset catalogue of vetted field recordings (recordings first, ADR-023), deterministic renderer, stereo/binaural mixing, endless playback, quality assurance (reference library, blind A/B listening tests, regression benchmarks) and listener preference learning (`prefs`, ADR-025). All 11 skills (soundtrack-analyst replicates a supplied soundtrack without copying it, ADR-029). Woodland, endless woodland and rain are signed off by a listener. Audio credits: `CREDITS.md`.
 
 ## What's here
 

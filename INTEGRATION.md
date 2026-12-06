@@ -4,7 +4,7 @@ For a Claude Code session opened in the app's repository (e.g. Aura). Read this,
 
 ## What this repo is
 
-- **10 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `soundscape-director`.
+- **11 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `soundscape-director`.
 - **A Python engine** (`soundscape/`): manifests in, audio out. One-shot render, endless streaming player (stateless windows, resume, transitions), quality analysis, blind listening tests, listener preferences.
 - **Pieces signed off by a person after blind tests:** `examples/woodland`, `examples/woodland-endless`, `examples/rainfall`. `examples/ocean` is not reworked yet (still synthesised).
 - **Decisions and limits:** `documentation/architecture.md` (ADRs 001-027, known limitations). **Open work:** `documentation/tickets.md`.

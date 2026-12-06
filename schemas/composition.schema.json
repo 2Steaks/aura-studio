@@ -94,7 +94,18 @@
         "use_context": { "enum": ["sleep", "relaxation", "focus", "meditation", "background", "immersion"] },
         "must_include": { "type": "array", "items": { "type": "string" } },
         "must_avoid": { "type": "array", "items": { "type": "string" } },
-        "assumptions": { "type": "array", "items": { "type": "string" } }
+        "assumptions": { "type": "array", "items": { "type": "string" } },
+        "reference": {
+          "description": "A soundtrack this piece replicates without copying (ADR-029). Only its identity is kept here: its profile lives in ~/.soundscape/soundtracks/<id>/, its audio nowhere in the repo.",
+          "type": "object", "additionalProperties": false, "required": ["id", "sha256", "closeness"],
+          "properties": {
+            "id": { "$ref": "#/$defs/slug" },
+            "file": { "type": "string", "description": "The file's name as supplied, not a path into the repo." },
+            "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+            "closeness": { "enum": ["close", "feel", "loose"], "description": "close: sections, movement and character mirrored; feel: character within range; loose: kinds of sound and mood only." },
+            "owner": { "type": "string", "description": "Who holds the rights to the soundtrack, if known." }
+          }
+        }
       }
     },
 

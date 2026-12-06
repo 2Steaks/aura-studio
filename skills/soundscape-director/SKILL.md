@@ -47,7 +47,7 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 
 ## Inputs and outputs
 
-**Input:** user request (text), optional listener preferences (`~/.soundscape/preferences/<listener>.json`, via soundscape-preference-learner), optional existing manifest for revisions.
+**Input:** user request (text), optional listener preferences (`~/.soundscape/preferences/<listener>.json`, via soundscape-preference-learner), optional existing manifest for revisions, optional reference soundtrack (a local file, via soundtrack-analyst).
 
 **Output:** a composition manifest (`schemas/composition.schema.json`). The director writes:
 
@@ -61,6 +61,7 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 
 ## Workflow
 
+0. **A soundtrack to replicate?** Hand it to soundtrack-analyst first: its profile gives the kinds of sound per section, loudness and, for a close soundalike, the section map. Record `brief.reference` (id, sha256, closeness) and put its copy report in your sign-off review. Close in character, far in material: never the soundtrack's audio, melody or chord sequence (ADR-029).
 0. **Known listener?** Run `python -m soundscape prefs show --listener <id>`; after the arranger delivers, `prefs apply` and fold the APPLIED changes and SUGGESTIONS into Gate 2. Record what came from preferences in `brief.assumptions` so the listener can correct it.
 1. **Read the request.** If it is missing something that changes the scene (indoors vs outdoors, sleep vs focus) and you can't infer it, ask **at most 3** questions, multiple choice where possible. Otherwise decide and record the assumption.
 2. **Write the brief** and mood (check with `python -m soundscape validate <file> --partial`). Pick duration: `fixed` for first renders and tests; `endless` with `cycle_seconds` for playback.
@@ -95,6 +96,7 @@ Ready for sign-off only when **all** hold:
 - [ ] Assumptions are written down, not hidden.
 - [ ] Evolution exists and moves slowly enough for the context.
 - [ ] A blind listening test on this revision exists, its result is decoded, and every listener comment has a cause or an open ticket.
+- [ ] With `brief.reference`: the render's copy report is CLEAR, or each REVIEW passage is explained in the review notes.
 - [ ] The approving review names a person, not a skill.
 
 ## Examples
@@ -143,6 +145,7 @@ Judge this skill by:
 | Loudness, EQ, spatial render (Phase 2) | audio-mixing-mastering | `mix`, layer `processing` |
 | Rendered-audio QA (Phase 4) | audio-quality-engineer | `quality.checks` |
 | Learned user taste (Phase 5) | soundscape-preference-learner | user id → preferences |
+| A soundtrack the person wants replicated, and its copy check | soundtrack-analyst | the file, its owner, the closeness asked for |
 | A melodic layer the brief asks for (beat, motif, drone) | music-production skill (`/music-skill`), through composition-arranger's music-layer recipe | tempo, bars, mood, the band to leave free, what each evolution phase needs |
 
 Do **not** delegate the brief. Do not take the final approval either: it belongs to a person.

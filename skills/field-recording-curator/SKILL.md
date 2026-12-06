@@ -82,6 +82,7 @@ Real recordings carry the realism synthesis can't: birdsong, distant beds, water
 - [ ] No `clipping`; `wind-noise` and `handling-noise` only if the use is masked (explain in description).
 - [ ] Beds: no `hum` (unless high-passed ≥ 150 Hz with traffic ruled out), no `machine-tone` in the usable regions, stereo correlation not negative, not a looped upload (or only its first pass), uploader text read.
 - [ ] Meets the layer's `requirements` (sample rate, duration, noise floor).
+- [ ] With a reference soundtrack (`brief.reference`): `python -m soundscape soundtrack compare <file> --id <id> --asset` is not COPY. Find the same kind of sound, never the soundtrack's own recording (ADR-029).
 - [ ] Species/content verified by listening, not by the uploader's title alone.
 - [ ] Event assets have segments; each segment is one clean phrase or event.
 - [ ] Tags include every tag the target layer searches for.
