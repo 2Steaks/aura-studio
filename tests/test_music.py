@@ -135,3 +135,18 @@ def test_cli_fit(tmp_path, capsys):
     assert main(["music", "fit", str(tmp_path / "loop.wav"), "-o", str(tmp_path / "take.wav")]) == 0
     assert "loop 60 s + head" in capsys.readouterr().out
     assert sf.info(str(tmp_path / "take.wav")).frames == int((SEGMENT_S + SEGMENT_XFADE_S) * SR)
+
+
+def test_composed_assets_skip_field_recording_contamination_flags(tmp_path):
+    """A held chord is a harmonic series that stays put: 'machine-tone' on a field recording, music on a composed take."""
+    from soundscape import catalogue
+    t = np.arange(70 * SR) / SR
+    x = sum(0.1 / k * np.sin(2 * np.pi * 220 * k * t) for k in range(1, 7))
+    sf.write(tmp_path / "held.wav", np.stack([x, x], 1), SR, subtype="PCM_24")
+    cat = tmp_path / "catalogue.json"
+    cat.write_text(json.dumps({"catalogue_version": "0.1.0", "assets": []}))
+    as_field = catalogue.add(str(tmp_path / "held.wav"), "as-field", ["x"], "owned", cat)
+    as_music = catalogue.add(str(tmp_path / "held.wav"), "as-music", ["x"], "owned", cat, origin="composed",
+                             composition={"project": "p", "loop_seconds": 60.0})
+    assert "machine-tone" in as_field["quality"]["issues"]
+    assert not {"machine-tone", "hum", "looped-upload", "wind-noise"} & set(as_music["quality"]["issues"])

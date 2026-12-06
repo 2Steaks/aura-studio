@@ -203,6 +203,9 @@ def add(file: str, asset_id: str, tags: list[str], licence: str, catalogue_path=
     if copy and src.resolve() != dest.resolve():
         shutil.copy2(src, dest)
     tech, issues = measure(dest)
+    if origin == "composed":
+        # these look for a field recording's contamination; music is built of held tones, bass and its own repeats
+        issues = [i for i in issues if i not in ("wind-noise", "hum", "machine-tone", "looped-upload")]
     asset = {
         "id": asset_id,
         "path": str(dest.relative_to(catalogue_path.parent)),
