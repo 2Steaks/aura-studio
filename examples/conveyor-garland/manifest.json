@@ -2,53 +2,55 @@
   "$schema": "../../schemas/composition.schema.json",
   "manifest_version": "0.1.0",
   "id": "conveyor-garland-endless",
-  "title": "Conveyor Garland: a dark focus pulse (endless)",
-  "status": "draft",
+  "title": "Conveyor Garland: a punchy, dark focus beat (endless)",
+  "status": "review",
   "brief": {
-    "request": "/soundscape-director with a supplied soundtrack: /Users/bensimpson/Documents/endel.m4a (136.6 s, mono AAC; from the Endel app, judging by its name).",
-    "interpretation": "A dark, steady electronic focus pulse, endless, all music and no place: a warm low pad with a drone under it, soft plucked synth notes that dip slightly in pitch, going round in an eighth-note pattern at 120 BPM, and faint ticks that come and go, sparse at first, then on every eighth, then thinning again. Nothing bright: almost everything sits between 100 Hz and 2 kHz. New key, new chords, new pattern and new sounds: like the reference, not the reference.",
+    "request": "/soundscape-director with a supplied soundtrack: /Users/bensimpson/Documents/endel.m4a. After rev 1: \"it's nothing like the endel track\"; then \"try this version: /Users/bensimpson/Downloads/beats.mp3\"; \"it's not an endel track and yes it should be a focus piece, but its too spacey and the beats in the original track are quite sharp and punchy and I feel like it's those kind of slightly unpredictable beats that help with my ADHD, like almost like a pinging\".",
+    "interpretation": "A punchy, dark electronic focus beat, endless, all music and no place, after beats.mp3: a deep kick pair each 2 s bar, short low pings that fall in pitch tumbling round it on sixteenths, never quite the same twice (the slightly unpredictable pinging that helps the owner focus), a warm pad that moves through E minor chords and breathes in and out of a box, a low bass in the middle stretch, and a quiet, deep synth tune in four-bar sentences, each ending on an odd falling note. Dry and close, not spacey. New chords, new tune, new sounds: like the reference, not the reference.",
     "use_context": "focus",
     "must_include": [
-      "a warm, dark sustained pad with a low drone under it",
-      "soft plucked synth notes in a steady eighth-note pattern at about 120 BPM",
-      "faint ticks that move from sparse to every eighth and back"
+      "sharp, punchy kicks",
+      "short low pings, slightly unpredictable, on a sixteenth-note grid",
+      "a warm pad that varies in pitch and goes gently clearer and more muffled",
+      "a quiet, deep synth tune in the background whose sentences end on an odd sound"
     ],
     "must_avoid": [
-      "the reference's audio, notes, pattern or pitch set",
+      "the reference's audio, chord sequence, bass line or tune",
+      "a spacey, reverberant sound",
+      "pings so irregular they fight the kick",
+      "a cheap keyboard sound for the tune",
       "bright or harsh highs",
-      "a kick, snare or anything that thumps",
-      "a melody that asks to be followed",
       "abrupt volume changes"
     ],
     "reference": {
-      "id": "endel-2026-12-07",
-      "file": "endel.m4a",
-      "sha256": "8ad93b7b4a5cf630b01c5fbf3fe5361b7348577466cfe4f7d0446cd41aaf07d9",
+      "id": "endel-beats-2026-12-07",
+      "file": "beats.mp3",
+      "sha256": "7d593ff078c61aff23c0a682cf3fd3cbad50a370c4b743819198790630acefc2",
       "closeness": "close",
-      "owner": "Endel (assumed from the file name)"
+      "owner": "unknown (supplied by the owner of this piece; not Endel)"
     },
     "assumptions": [
-      "Close soundalike, as for the last reference, endless for AURA, with each part its own layer so AURA gives it a slider.",
-      "Focus, from the reference's steady 120 BPM eighths and ticks; at -22 LUFS (the reference recording sits at -33.6, a capture level, not a design).",
-      "The owner is Endel, judging by the file name; the soundtrack never enters the repo (ADR-029). Endel's soundscapes are generative and never repeat; this piece is a 3-minute loop.",
-      "The reference is mono throughout (L/R 1.0), most likely the recording, not the design: the piece is near-mono in the bass and narrow above (pad width 0.35, plucks 0.3).",
-      "The reference stays on an E drone with E, G, A, C and D and no chord sequence; the piece takes D Dorian and its own chords, one every 12 s, so its harmony moves where the reference's doesn't.",
-      "A 180 s cycle (90 bars at 120 BPM), not longer: AURA's piece budget is 15 MB and three 190 s takes are about 12 MB; four minutes would be over it.",
-      "Its sparse-then-busy shape (ticks sparse for 66 s, then about four a second) becomes three 60 s sections: sparse, busy, thinning back, so the loop joins."
+      "Close soundalike, endless for AURA, each part a layer so AURA gives it a slider: pad (pad, bass and tune), pings, beat (kick).",
+      "Focus (confirmed by the owner); at -22 LUFS (the reference sits at -20.3).",
+      "The reference was replaced after rev 1: endel.m4a (endel-2026-12-07) is no longer this piece's reference; nothing of either file is in the repo (ADR-029).",
+      "120 BPM in 4/4, a 2 s bar: the reference's kicks fall every 2 s and its low pings fit a sixteenth grid there best; E minor, its key, with our own chords (Em9, Cmaj7, Am9, Gmaj7, Dadd9, Bm7), one every 10 s.",
+      "The reference's held bass and busier kicks after its first 48 s become a middle stretch (60-150 s) with the way back to the start for the loop.",
+      "A 180 s cycle: AURA's piece budget is 15 MB and three 190 s takes are about 12 MB; so the tune shares the pad's slider rather than having its own.",
+      "Shaped with the owner over five listening rounds: pings fewer and on the kick's grid, the pad lower and moving more, the tune a deeper, quieter synth."
     ]
   },
   "mood": {
     "descriptors": [
       "dark",
+      "punchy",
       "steady",
-      "warm",
       "absorbed",
-      "unhurried"
+      "warm"
     ],
-    "energy": 0.4,
-    "tension": 0.2,
-    "brightness": 0.2,
-    "notes": "From the profile: weight at 125-250 Hz (15-17 dB over 1 kHz), 8 kHz 22 dB under; onsets about 230 a minute; loudness range 2.5 LU in its steady second half."
+    "energy": 0.55,
+    "tension": 0.25,
+    "brightness": 0.25,
+    "notes": "From the profile of beats.mp3: weight at 63-500 Hz, 4 kHz 25 dB under 1 kHz; kicks every 2 s; loudness range 3.3 LU."
   },
   "duration": {
     "mode": "endless",
@@ -65,8 +67,9 @@
     },
     "avoid": [
       "a copy: COPY on either soundtrack check, or an unexplained REVIEW",
-      "a pulse that sounds mechanical or a loop that is noticed within a minute",
-      "harsh highs"
+      "pings that fight the kick, or a pattern noticed as a loop within a minute",
+      "harsh highs",
+      "a spacey wash"
     ],
     "checks": [
       {
@@ -85,16 +88,16 @@
       },
       {
         "id": "steady-like-reference",
-        "description": "As steady as the reference's second half (its short-term loudness spans 2.5 LU)",
+        "description": "About as steady as the reference (its loudness range is 3.3 LU)",
         "metric": "max_short_term_lufs_delta_10s",
         "threshold": 3,
         "comparison": "<="
       },
       {
         "id": "transient-ceiling",
-        "description": "No startling transients (plucks and ticks)",
+        "description": "Punchy, not startling: kicks and pings within 10 LU of the short-term level",
         "metric": "max_momentary_minus_short_term_lu",
-        "threshold": 8,
+        "threshold": 10,
         "comparison": "<="
       },
       {
@@ -116,7 +119,7 @@
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-07T10:00:00Z",
-    "revision": 1,
+    "revision": 2,
     "contributors": [
       {
         "skill": "soundscape-director",
@@ -162,13 +165,19 @@
         "verdict": "changes-requested",
         "revision": 1,
         "notes": "Close soundalike of endel-2026-12-07 (136.6 s, mono, owner Endel assumed). Built: Conveyor Garland (composed, music-production 0.11.0, 6 rounds, D Dorian, 120 BPM, 90-bar 180 s loop) as three loop layers: pad and drone, plucks, ticks (each a slider in AURA). 480 s stream: -22.0 LUFS, true peak -7.6, steady 1.62 LU (<= 3), no clicks, cycle seam 0.0; 180 s render: transient 2.83 (<= 8), LRA 1.87. Copy check on the stream: audio 0.558, melody/harmony 0.293: CLEAR (audio similarity is the shared 120 BPM eighth-note pulse; it was 0.49-0.57 across all rounds, under REVIEW at 0.6). Character vs reference: spectrum within the analyst's limits from 63 Hz to 8 kHz (r1 was 22-24 dB too bright above 8 kHz: the ticks; r1-r6 fixed by stem); left: 16 kHz -20 dB (layer and master low-passes; the reference has almost nothing there) and loudness range 4.3 LU lower (the reference's 6.1 LU includes its own fade-in; its steady half is 2.5 LU). Open: (1) Ben listens to the stream, nobody has yet; (2) a blind test against the reference; (3) the music repeats exactly every 180 s (repetition 1.0), by design for a composed loop and for AURA's 15 MB budget; Endel's never repeats: listen for it."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "ready-for-sign-off",
+        "revision": 2,
+        "notes": "Rev 2 against beats.mp3 (endel-beats-2026-12-07, owner unknown, not Endel), after the owner heard rev 1 as nothing like endel.m4a. Rebuilt with the music-production skill in five listening rounds with the owner (v2 too spacey and pings missing; v3 pings too irregular and a conflicting regular beat; v4 a basic keyboard tune and a monotonous pad; v5 a cheap-sounding vibraphone; v6: 'good enough, let's get it in Aura'). Built: E minor, 120 BPM, 90-bar 180 s loop, three loop layers: pad (pad, bass, tune), pings, beat. 480 s stream: -22.03 LUFS, true peak -7.74, steady 1.46 LU (<= 3), no clicks, cycle seam 0.0; 180 s render: transient 4.58 (<= 10), LRA 3.05. The engine render matches the approved v6 mix within 0.6 dB per octave band to 2 kHz (1.7 dB at 4 kHz; above 8 kHz the layer low-passes remove what little there was). Copy check on the stream: against beats.mp3 audio 0.479, melody/harmony 0.352, CLEAR; against endel.m4a audio 0.554, melody/harmony 0.327, CLEAR. Character vs beats.mp3: 63-250 Hz 7-11 dB heavier relative to 1 kHz (the deeper pad and tune the owner asked for), 16 kHz -13 dB, slower swells 5 dB less active, narrower. Open: (1) the owner's sign-off on this revision; (2) the music repeats exactly every 180 s, by design for AURA's 15 MB budget."
       }
     ]
   },
   "environment": {
     "name": "No place: music only",
     "biome": "none",
-    "description": "No environment: the reference is music alone (no hiss, swells or calls on its spectrogram). The listener is at their desk; the piece is in their headphones. Soundmark: the plucked belt going round over the pad.",
+    "description": "No environment: the reference is music alone. The listener is at their desk, on headphones. Soundmark: the low pings tumbling round the kick.",
     "acoustic_space": {
       "type": "enclosed-small",
       "reverb": {
@@ -187,42 +196,42 @@
     },
     "sound_sources": [
       {
-        "id": "pad-drone",
-        "name": "Warm pad with a low drone (composed)",
+        "id": "pad",
+        "name": "Warm pad in and out of a box, a low bass, a quiet synth tune (composed)",
         "category": "anthrophony",
         "zone": "all-around",
         "behaviour": "continuous",
-        "plausibility": "Not a sound of a place: the reference's sustained bed, made anew.",
-        "activity": "Constant; a chord every 12 s over a root struck every two bars.",
+        "plausibility": "Not a sound of a place: the reference's held bed and its tune, made anew.",
+        "activity": "Constant; a chord every 10 s, the tune in four-bar sentences, the bass from 60 to 150 s.",
         "frequency_range_hz": [
-          55,
+          30,
           5000
         ]
       },
       {
-        "id": "plucked-belt",
-        "name": "Soft gliding plucks in eighths (composed)",
+        "id": "pings",
+        "name": "Short low pings, a few high ones (composed)",
         "category": "anthrophony",
         "zone": "near",
         "behaviour": "continuous",
-        "plausibility": "The reference's plucked pattern, made anew.",
-        "activity": "About three to five notes a bar at 120 BPM, never lining up the same way twice in a pass.",
+        "plausibility": "The reference's pinging, made anew.",
+        "activity": "About five a bar on sixteenths, a two-bar cell changing a step each time round.",
         "frequency_range_hz": [
-          120,
-          6500
+          35,
+          2500
         ]
       },
       {
-        "id": "ticks",
-        "name": "Faint dark ticks (composed)",
+        "id": "kick",
+        "name": "Punchy dark kick (composed)",
         "category": "anthrophony",
         "zone": "near",
         "behaviour": "continuous",
-        "plausibility": "The reference's faint ticks, made anew.",
-        "activity": "Sparse off-beats for a minute, every eighth for a minute, then thinning.",
+        "plausibility": "The reference's kicks, made anew.",
+        "activity": "A pair each 2 s bar, more in the middle stretch.",
         "frequency_range_hz": [
-          1500,
-          6000
+          30,
+          3500
         ]
       }
     ],
@@ -232,8 +241,8 @@
         "reason": "None in the reference."
       },
       {
-        "sound": "kick or snare",
-        "reason": "The reference has no thump; its pulse is ticks and plucks."
+        "sound": "a long reverb or wide wash",
+        "reason": "The owner heard it as too spacey."
       }
     ]
   },
@@ -248,14 +257,14 @@
   "layers": [
     {
       "id": "bed-pad",
-      "name": "Warm pad and drone, D Dorian, 120 BPM, 90-bar seamless loop (composed, rendered)",
+      "name": "Warm pad, low bass and quiet tune, E minor, 120 BPM, 90-bar seamless loop (composed, rendered)",
       "role": "bed",
       "behaviour": "continuous",
-      "source_ref": "pad-drone",
+      "source_ref": "pad",
       "source": {
         "type": "recording",
         "search": {
-          "text": "warm dark pad drone d dorian seamless loop",
+          "text": "warm pad bass synth tune e minor seamless loop",
           "tags": [
             "music",
             "composed",
@@ -284,7 +293,7 @@
         }
       },
       "level": {
-        "gain_db": -15
+        "gain_db": -15.1
       },
       "continuity": {
         "min_unique_material_s": 180,
@@ -293,75 +302,22 @@
         "gain_drift_db": 0
       },
       "processing": {
-        "highpass_hz": 40,
+        "highpass_hz": 30,
         "lowpass_hz": 6000,
         "reverb_send": 0
       },
-      "rationale": "The reference's bed made anew (ADR-028/029): a warm pad and a low drone, its weight at 100-250 Hz like the reference's. The music's pad loop layer; 180 s plus its first 10 s, sequential, so it wraps sample-exactly once per cycle."
+      "rationale": "The reference's held bed and its tune made anew (ADR-028/029): the pad moving through our own chords, in and out of a box every 18 s, its register rising and falling; the bass in the middle stretch; the tune in the background. Sequential, 180 s plus its first 10 s, so it wraps sample-exactly once per cycle. Gain: the composition's balance (the take's RMS -21.1 dBFS)."
     },
     {
-      "id": "texture-plucks",
-      "name": "Soft gliding plucks in eighths (composed, rendered)",
+      "id": "texture-pings",
+      "name": "Short low pings (composed, rendered)",
       "role": "texture",
       "behaviour": "continuous",
-      "source_ref": "plucked-belt",
+      "source_ref": "pings",
       "source": {
         "type": "recording",
         "search": {
-          "text": "soft gliding pluck eighth notes seamless loop",
-          "tags": [
-            "music",
-            "composed",
-            "pluck",
-            "120-bpm"
-          ]
-        },
-        "asset_ids": [
-          "conveyor-garland-plucks"
-        ],
-        "requirements": {
-          "min_sample_rate": 48000,
-          "channels": "stereo",
-          "licence": [
-            "owned"
-          ],
-          "min_duration_s": 190
-        }
-      },
-      "spatial": {
-        "zone": "near",
-        "azimuth_deg": 0,
-        "width": 1,
-        "movement": {
-          "type": "static"
-        }
-      },
-      "level": {
-        "gain_db": -17.5
-      },
-      "continuity": {
-        "min_unique_material_s": 180,
-        "crossfade_s": 0,
-        "order": "sequential",
-        "gain_drift_db": 0
-      },
-      "processing": {
-        "highpass_hz": 100,
-        "lowpass_hz": 7000,
-        "reverb_send": 0
-      },
-      "rationale": "The soundmark: soft plucks that dip in pitch, a seven-note belt over eighths, as the reference's plucked pattern but on new notes. Gain keeps the composition's balance with the pad (2.5 dB under it before calibration)."
-    },
-    {
-      "id": "texture-ticks",
-      "name": "Faint dark ticks (composed, rendered)",
-      "role": "texture",
-      "behaviour": "continuous",
-      "source_ref": "ticks",
-      "source": {
-        "type": "recording",
-        "search": {
-          "text": "soft dark closed hat ticks seamless loop",
+          "text": "short low pitched pings sixteenths seamless loop",
           "tags": [
             "music",
             "composed",
@@ -370,7 +326,7 @@
           ]
         },
         "asset_ids": [
-          "conveyor-garland-ticks"
+          "conveyor-garland-pings"
         ],
         "requirements": {
           "min_sample_rate": 48000,
@@ -390,7 +346,7 @@
         }
       },
       "level": {
-        "gain_db": -42.6
+        "gain_db": -24.0
       },
       "continuity": {
         "min_unique_material_s": 180,
@@ -399,11 +355,64 @@
         "gain_drift_db": 0
       },
       "processing": {
-        "highpass_hz": 1200,
-        "lowpass_hz": 7000,
+        "highpass_hz": 30,
+        "lowpass_hz": 4000,
         "reverb_send": 0
       },
-      "rationale": "The reference's faint ticks, sparse to every eighth and back within the take. Gain keeps the composition's balance (27.6 dB under the pad before calibration): the take is mostly silence between ticks, so its RMS is low."
+      "rationale": "The soundmark: the slightly unpredictable pinging the owner asked for, on the kick's grid. Gain keeps the composition's balance (the take's RMS -30.0 dBFS: mostly silence between pings)."
+    },
+    {
+      "id": "texture-beat",
+      "name": "Punchy dark kick (composed, rendered)",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "kick",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "punchy dark kick pair seamless loop",
+          "tags": [
+            "music",
+            "composed",
+            "percussion",
+            "120-bpm"
+          ]
+        },
+        "asset_ids": [
+          "conveyor-garland-beat"
+        ],
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "stereo",
+          "licence": [
+            "owned"
+          ],
+          "min_duration_s": 190
+        }
+      },
+      "spatial": {
+        "zone": "near",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -13.7
+      },
+      "continuity": {
+        "min_unique_material_s": 180,
+        "crossfade_s": 0,
+        "order": "sequential",
+        "gain_drift_db": 0
+      },
+      "processing": {
+        "highpass_hz": 30,
+        "lowpass_hz": 4000,
+        "reverb_send": 0
+      },
+      "rationale": "The reference's kicks made anew: sharp and punchy, a pair each bar. Gain keeps the composition's balance (the take's RMS -19.7 dBFS)."
     }
   ],
   "evolution": {
@@ -412,19 +421,19 @@
         "id": "escalator",
         "start_s": 0,
         "end_s": 60,
-        "description": "Sparse: pad, the belt and ticks now and then (the reference's first 66 s)."
+        "description": "Kick pairs, pings and the pad; the tune enters (the reference's first 48 s)."
       },
       {
         "id": "beehive",
         "start_s": 60,
-        "end_s": 120,
-        "description": "Busy: ticks on every eighth, the belt fuller (the reference's second half)."
+        "end_s": 150,
+        "description": "The low bass under the pad, busier kicks, a few high pings (the reference's second part)."
       },
       {
         "id": "garland",
-        "start_s": 120,
+        "start_s": 150,
         "end_s": 180,
-        "description": "Thinning back to the opening's density so the cycle joins."
+        "description": "The bass leaves and the pings thin out so the cycle joins."
       }
     ]
   },
@@ -445,34 +454,35 @@
     "frequency_plan": [
       {
         "band_hz": [
-          40,
-          400
+          30,
+          250
+        ],
+        "owners": [
+          "texture-beat",
+          "texture-pings",
+          "bed-pad"
+        ],
+        "notes": "Kick, pings and the bass: separated in time (pings never on the kick's steps; the pad ducks under the kick)."
+      },
+      {
+        "band_hz": [
+          250,
+          2500
         ],
         "owners": [
           "bed-pad"
         ],
-        "notes": "The drone and the pad's body, near-mono."
+        "notes": "The pad's body and the tune, kept a semitone clear of each other."
       },
       {
         "band_hz": [
-          400,
-          3000
+          2500,
+          6000
         ],
         "owners": [
-          "texture-plucks",
           "bed-pad"
         ],
-        "notes": "The plucks over the pad's upper voices."
-      },
-      {
-        "band_hz": [
-          3000,
-          7000
-        ],
-        "owners": [
-          "texture-ticks"
-        ],
-        "notes": "Faint ticks only; nothing bright, as in the reference."
+        "notes": "Only the pad's opening and the kick's soft attack; nothing bright, as in the reference."
       }
     ]
   }

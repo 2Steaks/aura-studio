@@ -2365,16 +2365,17 @@
     {
       "id": "conveyor-garland-pad",
       "path": "composed/conveyor-garland-pad.wav",
-      "sha256": "4d480590b8a61c07e9df2bf3e14bb9380c9fe27afa7a96f60e85950527d3bd21",
+      "sha256": "7918ce7fc5dfa77eabb36fcdf50d38aae8ba590971b784ea4c4b57f2e98f4c2b",
       "origin": "composed",
-      "description": "Conveyor Garland (pad layer): warm analogue pad and a low drone, D Dorian, a chord every six bars; 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-2026-12-07)",
+      "description": "Conveyor Garland (pad layer, rev 2): a warm analogue pad going in and out of a box (its low-pass opening and closing every 18 s), a chord every five bars, its register rising and falling; a low sine bass in the middle; a quiet synth tune in four-bar sentences; E minor, 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-beats-2026-12-07)",
       "tags": [
         "music",
         "composed",
         "pad",
-        "drone",
+        "bass",
+        "melody",
         "120-bpm",
-        "d-dorian"
+        "e-minor"
       ],
       "licence": {
         "type": "owned"
@@ -2385,9 +2386,9 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -6.17,
-        "noise_floor_dbfs": -24.9,
-        "integrated_lufs": -19.6
+        "true_peak_dbtp": -7.21,
+        "noise_floor_dbfs": -25.5,
+        "integrated_lufs": -19.8
       },
       "quality": {
         "issues": []
@@ -2401,54 +2402,54 @@
       }
     },
     {
-      "id": "conveyor-garland-plucks",
-      "path": "composed/conveyor-garland-plucks.wav",
-      "sha256": "023cebc6b14fbc5c44fd6b3e905531985880f9aef6afdacd73117f790059de72",
+      "id": "conveyor-garland-pings",
+      "path": "composed/conveyor-garland-pings.wav",
+      "sha256": "6ccf34b3bcef6124e3409d4f53f3a3c193eaff5daccb20dc843300013aaeb400",
       "origin": "composed",
-      "description": "Conveyor Garland (plucks layer): soft gliding plucks on a seven-note belt over eighths; 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-2026-12-07)",
-      "tags": [
-        "music",
-        "composed",
-        "pluck",
-        "arpeggio",
-        "120-bpm",
-        "d-dorian"
-      ],
-      "licence": {
-        "type": "owned"
-      },
-      "technical": {
-        "duration_s": 190.0,
-        "sample_rate": 48000,
-        "channels": 2,
-        "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -7.88,
-        "noise_floor_dbfs": -29.6,
-        "integrated_lufs": -21.3
-      },
-      "quality": {
-        "issues": []
-      },
-      "composition": {
-        "project": "assets/composed/conveyor-garland",
-        "loop_seconds": 180.0,
-        "tool": "music-production 0.11.0",
-        "bars": 90,
-        "bpm": 120.0
-      }
-    },
-    {
-      "id": "conveyor-garland-ticks",
-      "path": "composed/conveyor-garland-ticks.wav",
-      "sha256": "03b50d0a603a79d1643da681d0e9168968d043637e7c787dd1511871ee3c0b96",
-      "origin": "composed",
-      "description": "Conveyor Garland (ticks layer): soft dark closed-hat ticks, sparse then every eighth then thinning; 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-2026-12-07)",
+      "description": "Conveyor Garland (pings layer, rev 2): short low pings that fall an octave in 25 ms, on sixteenths in a two-bar cell that changes a step each time round; a few soft high blips; E minor, 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-beats-2026-12-07)",
       "tags": [
         "music",
         "composed",
         "percussion",
-        "ticks",
+        "pings",
+        "120-bpm",
+        "e-minor"
+      ],
+      "licence": {
+        "type": "owned"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -9.79,
+        "noise_floor_dbfs": -200.0,
+        "integrated_lufs": -27.0
+      },
+      "quality": {
+        "issues": []
+      },
+      "composition": {
+        "project": "assets/composed/conveyor-garland",
+        "loop_seconds": 180.0,
+        "tool": "music-production 0.11.0",
+        "bars": 90,
+        "bpm": 120.0
+      }
+    },
+    {
+      "id": "conveyor-garland-beat",
+      "path": "composed/conveyor-garland-beat.wav",
+      "sha256": "5c2334c105be9874ff73b88237617ae777ef2ba59c9fffdd3c43566c76f9ba75",
+      "origin": "composed",
+      "description": "Conveyor Garland (beat layer, rev 2): a punchy, dark 909 kick: a pair each bar, busier in the middle; E minor, 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-beats-2026-12-07)",
+      "tags": [
+        "music",
+        "composed",
+        "percussion",
+        "kick",
         "120-bpm"
       ],
       "licence": {
@@ -2460,9 +2461,9 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -22.7,
-        "noise_floor_dbfs": -200.0,
-        "integrated_lufs": -41.3
+        "true_peak_dbtp": -9.25,
+        "noise_floor_dbfs": -127.4,
+        "integrated_lufs": -17.9
       },
       "quality": {
         "issues": []
