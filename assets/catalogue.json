@@ -1331,7 +1331,7 @@
       "path": "field-recording/fs-326444.ogg",
       "sha256": "11ae68a260f110063f989d2991bf544962d1a2fb2128c33601f69e2ab50c9de7",
       "origin": "field-recording",
-      "description": "Mets\u00e4, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
+      "description": "Metsä, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
       "tags": [
         "after-rain",
         "ambience",
@@ -2290,15 +2290,14 @@
     },
     {
       "id": "fs-741334",
-      "path": "field-recording/fs-741334.ogg",
-      "sha256": "39d3dd1ec74686fbb7c9a057b24257e6a4c4a3a6d4a7a4b01d8fcd780e724eb5",
+      "path": "field-recording/fs-741334.wav",
+      "sha256": "11d20142a47f8ab800f08ec0687d23feb73a3806b0360a7e9cf3ec82be1f1d59",
       "origin": "field-recording",
       "description": "park May Netherlands 710 AM 220515_0345",
       "tags": [
         "birds",
         "birdsong",
         "freesound",
-        "freesound-preview",
         "garden",
         "park",
         "spring",
@@ -2316,15 +2315,13 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -12.39,
-        "noise_floor_dbfs": -45.1,
-        "integrated_lufs": -27.7
+        "true_peak_dbtp": -12.13,
+        "noise_floor_dbfs": -45.0,
+        "integrated_lufs": -27.4
       },
       "quality": {
-        "issues": [
-          "lossy-preview"
-        ],
-        "notes": "Chosen for warm-chords-birdsong (2026-12-06). Above 1.2 kHz: steady (30 s means -37.0 to -41.1 dBFS), ~120 onsets/min (reference soundtrack 102), L/R correlation 0.44. 150-1200 Hz steady around -51 dBFS (used high-passed at 1.2 kHz). Soundtrack copy check vs whatsapp-2026-12-06: audio 0.276, CLEAR. Species not identified by listening yet (uploader: 'birds around in the trees', farmland-park edge, NL, May, 08:09)."
+        "issues": [],
+        "notes": "Freesound original (24-bit WAV), downloaded 2026-12-07. Chosen for warm-chords-birdsong (2026-12-06). Above 1.2 kHz: steady (30 s means -37.0 to -41.1 dBFS), ~120 onsets/min (reference soundtrack 102), L/R correlation 0.44. 150-1200 Hz steady around -51 dBFS (used high-passed at 1.2 kHz). Soundtrack copy check vs whatsapp-2026-12-06: audio 0.276, CLEAR. Species not identified by listening yet (uploader: 'birds around in the trees', farmland-park edge, NL, May, 08:09)."
       }
     },
     {
