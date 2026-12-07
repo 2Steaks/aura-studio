@@ -1331,7 +1331,7 @@
       "path": "field-recording/fs-326444.ogg",
       "sha256": "11ae68a260f110063f989d2991bf544962d1a2fb2128c33601f69e2ab50c9de7",
       "origin": "field-recording",
-      "description": "Mets\u00e4, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
+      "description": "Metsä, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
       "tags": [
         "after-rain",
         "ambience",
@@ -2365,7 +2365,7 @@
     {
       "id": "conveyor-garland-pad",
       "path": "composed/conveyor-garland-pad.wav",
-      "sha256": "7918ce7fc5dfa77eabb36fcdf50d38aae8ba590971b784ea4c4b57f2e98f4c2b",
+      "sha256": "c8f72895dc221ee89626ecfb593be049b55265e4f06b459d57959bc05abc9d72",
       "origin": "composed",
       "description": "Conveyor Garland (pad layer, rev 2): a warm analogue pad going in and out of a box (its low-pass opening and closing every 18 s), a chord every five bars, its register rising and falling; a low sine bass in the middle; a quiet synth tune in four-bar sentences; E minor, 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-beats-2026-12-07)",
       "tags": [
@@ -2386,9 +2386,9 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -7.21,
-        "noise_floor_dbfs": -25.5,
-        "integrated_lufs": -19.8
+        "true_peak_dbtp": -7.1,
+        "noise_floor_dbfs": -26.0,
+        "integrated_lufs": -19.6
       },
       "quality": {
         "issues": []
@@ -2404,7 +2404,7 @@
     {
       "id": "conveyor-garland-pings",
       "path": "composed/conveyor-garland-pings.wav",
-      "sha256": "6ccf34b3bcef6124e3409d4f53f3a3c193eaff5daccb20dc843300013aaeb400",
+      "sha256": "71363045a1b92035a015ff46aa3dc2de88fdd86975561878f247f79979d19717",
       "origin": "composed",
       "description": "Conveyor Garland (pings layer, rev 2): short low pings that fall an octave in 25 ms, on sixteenths in a two-bar cell that changes a step each time round; a few soft high blips; E minor, 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-beats-2026-12-07)",
       "tags": [
@@ -2424,9 +2424,9 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -9.79,
+        "true_peak_dbtp": -10.26,
         "noise_floor_dbfs": -200.0,
-        "integrated_lufs": -27.0
+        "integrated_lufs": -27.5
       },
       "quality": {
         "issues": []
@@ -2442,7 +2442,7 @@
     {
       "id": "conveyor-garland-beat",
       "path": "composed/conveyor-garland-beat.wav",
-      "sha256": "5c2334c105be9874ff73b88237617ae777ef2ba59c9fffdd3c43566c76f9ba75",
+      "sha256": "eaea8995ff9556a817597d20596903276649f9724178ad805e5e19b1b1eeb997",
       "origin": "composed",
       "description": "Conveyor Garland (beat layer, rev 2): a punchy, dark 909 kick: a pair each bar, busier in the middle; E minor, 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-beats-2026-12-07)",
       "tags": [
@@ -2461,9 +2461,9 @@
         "channels": 2,
         "channel_layout": "stereo",
         "bit_depth": 24,
-        "true_peak_dbtp": -9.25,
-        "noise_floor_dbfs": -127.4,
-        "integrated_lufs": -17.9
+        "true_peak_dbtp": -9.72,
+        "noise_floor_dbfs": -127.9,
+        "integrated_lufs": -18.4
       },
       "quality": {
         "issues": []

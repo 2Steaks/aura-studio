@@ -114,11 +114,11 @@ for (b0, sym), v in zip(CHANGES, pv):
 for p, (s0, ve) in open_.items():
     pad.note(s0, 1, p, (BARS + 1 - s0) * 4, velocity=ve)
 
-# ---- bass: held roots in the beehive (E1-D#2), struck on beat 1, now and then again on beat 3 -------------------
+# ---- bass: held roots in the beehive (E2-D#3), struck on beat 1, now and then again on beat 3 -------------------
 for b0, sym in CHANGES:
     if not 31 <= b0 <= 75:
         continue
-    root = 28 + (parse(sym)['root'] - 4) % 12
+    root = 40 + (parse(sym)['root'] - 4) % 12  # E2-D#3: an octave up (AURA's sub ceiling, rev 2)
     for b in range(b0, end_of(b0)):
         if R['bass'].random() < 0.3:
             bass.note(b, 1, root, 1.9, velocity=70)
@@ -254,7 +254,7 @@ song.project['plan'] = {
 song.project['decisions'] = [
     'rev 2 against the second reference (beats.mp3, owner unknown, not Endel): the owner heard rev 1 as nothing like the first reference and supplied this one; rebuilt in five listening rounds with the owner.',
     'treatment pad: high-pass 70 Hz, a low-pass sweep from 0.6 to 4.8 kHz every 18 s (the owner: in and out of a box, gently), a high shelf +6 dB from 1.5 kHz so the opening is heard, slight tape wow (6 cents at 0.2 Hz) for its colour to move, ducked 3 dB by the kick, reverb send -22 dB, width 0.4: the owner found it too spacey, then too monotonous.',
-    'treatment bass: sine and triangle, low-pass 400 Hz, centred.',
+    'treatment bass: sine and triangle, low-pass 400 Hz, centred; an octave up (E2-D#3) and the piece high-passed (pad 60, pings 60, kick 90 Hz in the manifest) after AURA measured 43% of its energy below 60 Hz against a 15% ceiling (the reference has 12%).',
     'treatment ping: dry, high-pass 35 Hz, low-pass 2.5 kHz, width 0.2: a sine struck an octave high that falls in 25 ms and is gone in a tenth of a second, the reference\'s pinging.',
     'treatment high: soft sine blips, reverb send -24 dB, on the rhythm bus with the pings.',
     'treatment tune: Surge XT noisegeek/leads/back_to_tyrell, an octave low (E3-G4), -24 dBFS, low-pass 2.2 kHz, reverb send -14 dB: deeper and in the background, as the owner asked; a triangle synth and then a sampled vibraphone were heard as a cheap keyboard.',

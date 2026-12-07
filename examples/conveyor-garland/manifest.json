@@ -170,7 +170,7 @@
         "reviewer": "soundscape-director",
         "verdict": "ready-for-sign-off",
         "revision": 2,
-        "notes": "Rev 2 against beats.mp3 (endel-beats-2026-12-07, owner unknown, not Endel), after the owner heard rev 1 as nothing like endel.m4a. Rebuilt with the music-production skill in five listening rounds with the owner (v2 too spacey and pings missing; v3 pings too irregular and a conflicting regular beat; v4 a basic keyboard tune and a monotonous pad; v5 a cheap-sounding vibraphone; v6: 'good enough, let's get it in Aura'). Built: E minor, 120 BPM, 90-bar 180 s loop, three loop layers: pad (pad, bass, tune), pings, beat. 480 s stream: -22.03 LUFS, true peak -7.74, steady 1.46 LU (<= 3), no clicks, cycle seam 0.0; 180 s render: transient 4.58 (<= 10), LRA 3.05. The engine render matches the approved v6 mix within 0.6 dB per octave band to 2 kHz (1.7 dB at 4 kHz; above 8 kHz the layer low-passes remove what little there was). Copy check on the stream: against beats.mp3 audio 0.479, melody/harmony 0.352, CLEAR; against endel.m4a audio 0.554, melody/harmony 0.327, CLEAR. Character vs beats.mp3: 63-250 Hz 7-11 dB heavier relative to 1 kHz (the deeper pad and tune the owner asked for), 16 kHz -13 dB, slower swells 5 dB less active, narrower. Open: (1) the owner's sign-off on this revision; (2) the music repeats exactly every 180 s, by design for AURA's 15 MB budget."
+        "notes": "Rev 2 against beats.mp3 (endel-beats-2026-12-07, owner unknown, not Endel), after the owner heard rev 1 as nothing like endel.m4a. Rebuilt with the music-production skill in five listening rounds with the owner (v2 too spacey and pings missing; v3 pings too irregular and a conflicting regular beat; v4 a basic keyboard tune and a monotonous pad; v5 a cheap-sounding vibraphone; v6: 'good enough, let's get it in Aura'). Built: E minor, 120 BPM, 90-bar 180 s loop, three loop layers: pad (pad, bass, tune), pings, beat. After v6, for AURA: 43% of v6's energy sat below 60 Hz against AURA's 15% ceiling (the reference has 12%), so the bass went up an octave (E2-D#3) and the layers are high-passed (pad 60, pings 60, kick 90 Hz): now 5%. The owner has not heard this change. 480 s stream: -22.03 LUFS, true peak -7.04, steady 2.26 LU (<= 3), no clicks, cycle seam 0.0; 180 s render: transient 3.10 (<= 10), LRA 3.48. Copy check on the stream: against beats.mp3 audio 0.479, melody/harmony 0.326, CLEAR; against endel.m4a audio 0.554, melody/harmony 0.322, CLEAR. Character vs beats.mp3: 125-250 Hz 7-13 dB heavier relative to 1 kHz (the deeper pad and tune the owner asked for), 16 kHz -13 dB, slower swells 5 dB less active, narrower. Open: (1) the owner's listening to the bass change and sign-off on this revision; (2) the music repeats exactly every 180 s, by design for AURA's 15 MB budget."
       }
     ]
   },
@@ -293,7 +293,7 @@
         }
       },
       "level": {
-        "gain_db": -15.1
+        "gain_db": -15.5
       },
       "continuity": {
         "min_unique_material_s": 180,
@@ -302,11 +302,11 @@
         "gain_drift_db": 0
       },
       "processing": {
-        "highpass_hz": 30,
+        "highpass_hz": 60,
         "lowpass_hz": 6000,
         "reverb_send": 0
       },
-      "rationale": "The reference's held bed and its tune made anew (ADR-028/029): the pad moving through our own chords, in and out of a box every 18 s, its register rising and falling; the bass in the middle stretch; the tune in the background. Sequential, 180 s plus its first 10 s, so it wraps sample-exactly once per cycle. Gain: the composition's balance (the take's RMS -21.1 dBFS)."
+      "rationale": "The reference's held bed and its tune made anew (ADR-028/029): the pad moving through our own chords, in and out of a box every 18 s, its register rising and falling; the bass in the middle stretch; the tune in the background. Sequential, 180 s plus its first 10 s, so it wraps sample-exactly once per cycle. Gain keeps the composition's balance (the take's RMS -21.5 dBFS). High-pass 60 Hz: AURA holds a Soundscape under 15% of its energy below 60 Hz (the reference has 12%)."
     },
     {
       "id": "texture-pings",
@@ -346,7 +346,7 @@
         }
       },
       "level": {
-        "gain_db": -24.0
+        "gain_db": -24.4
       },
       "continuity": {
         "min_unique_material_s": 180,
@@ -355,11 +355,11 @@
         "gain_drift_db": 0
       },
       "processing": {
-        "highpass_hz": 30,
+        "highpass_hz": 60,
         "lowpass_hz": 4000,
         "reverb_send": 0
       },
-      "rationale": "The soundmark: the slightly unpredictable pinging the owner asked for, on the kick's grid. Gain keeps the composition's balance (the take's RMS -30.0 dBFS: mostly silence between pings)."
+      "rationale": "The soundmark: the slightly unpredictable pinging the owner asked for, on the kick's grid. Gain keeps the composition's balance (the take's RMS -30.4 dBFS). High-pass 60 Hz: AURA holds a Soundscape under 15% of its energy below 60 Hz (the reference has 12%)."
     },
     {
       "id": "texture-beat",
@@ -399,7 +399,7 @@
         }
       },
       "level": {
-        "gain_db": -13.7
+        "gain_db": -14.2
       },
       "continuity": {
         "min_unique_material_s": 180,
@@ -408,11 +408,11 @@
         "gain_drift_db": 0
       },
       "processing": {
-        "highpass_hz": 30,
+        "highpass_hz": 90,
         "lowpass_hz": 4000,
         "reverb_send": 0
       },
-      "rationale": "The reference's kicks made anew: sharp and punchy, a pair each bar. Gain keeps the composition's balance (the take's RMS -19.7 dBFS)."
+      "rationale": "The reference's kicks made anew: sharp and punchy, a pair each bar. Gain keeps the composition's balance (the take's RMS -20.2 dBFS). High-pass 90 Hz: AURA holds a Soundscape under 15% of its energy below 60 Hz (the reference has 12%)."
     }
   ],
   "evolution": {

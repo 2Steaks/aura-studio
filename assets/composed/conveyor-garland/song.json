@@ -964,537 +964,537 @@
       "engine": "synth",
       "notes": [
         {
-          "id": "bass_b031_t000_p28",
+          "id": "bass_b031_t000_p40",
           "on": 120.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b032_t000_p28",
+          "id": "bass_b032_t000_p40",
           "on": 124.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b033_t000_p28",
+          "id": "bass_b033_t000_p40",
           "on": 128.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b034_t000_p28",
+          "id": "bass_b034_t000_p40",
           "on": 132.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b035_t000_p28",
+          "id": "bass_b035_t000_p40",
           "on": 136.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b036_t000_p31",
+          "id": "bass_b036_t000_p43",
           "on": 140.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b037_t000_p31",
+          "id": "bass_b037_t000_p43",
           "on": 144.0,
           "duration": 1.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b037_t096_p31",
+          "id": "bass_b037_t096_p43",
           "on": 146.0,
           "duration": 1.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b038_t000_p31",
+          "id": "bass_b038_t000_p43",
           "on": 148.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b039_t000_p31",
+          "id": "bass_b039_t000_p43",
           "on": 152.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b040_t000_p31",
+          "id": "bass_b040_t000_p43",
           "on": 156.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b041_t000_p33",
+          "id": "bass_b041_t000_p45",
           "on": 160.0,
           "duration": 1.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b041_t096_p33",
+          "id": "bass_b041_t096_p45",
           "on": 162.0,
           "duration": 1.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b042_t000_p33",
+          "id": "bass_b042_t000_p45",
           "on": 164.0,
           "duration": 3.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b043_t000_p33",
+          "id": "bass_b043_t000_p45",
           "on": 168.0,
           "duration": 3.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b044_t000_p33",
+          "id": "bass_b044_t000_p45",
           "on": 172.0,
           "duration": 3.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b045_t000_p33",
+          "id": "bass_b045_t000_p45",
           "on": 176.0,
           "duration": 3.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b046_t000_p28",
+          "id": "bass_b046_t000_p40",
           "on": 180.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b047_t000_p28",
+          "id": "bass_b047_t000_p40",
           "on": 184.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b048_t000_p28",
+          "id": "bass_b048_t000_p40",
           "on": 188.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b049_t000_p28",
+          "id": "bass_b049_t000_p40",
           "on": 192.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b050_t000_p28",
+          "id": "bass_b050_t000_p40",
           "on": 196.0,
           "duration": 3.9,
-          "pitch": 28
+          "pitch": 40
         },
         {
-          "id": "bass_b051_t000_p35",
+          "id": "bass_b051_t000_p47",
           "on": 200.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b051_t096_p35",
+          "id": "bass_b051_t096_p47",
           "on": 202.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b052_t000_p35",
+          "id": "bass_b052_t000_p47",
           "on": 204.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b052_t096_p35",
+          "id": "bass_b052_t096_p47",
           "on": 206.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b053_t000_p35",
+          "id": "bass_b053_t000_p47",
           "on": 208.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b053_t096_p35",
+          "id": "bass_b053_t096_p47",
           "on": 210.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b054_t000_p35",
+          "id": "bass_b054_t000_p47",
           "on": 212.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b054_t096_p35",
+          "id": "bass_b054_t096_p47",
           "on": 214.0,
           "duration": 1.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b055_t000_p35",
+          "id": "bass_b055_t000_p47",
           "on": 216.0,
           "duration": 3.9,
-          "pitch": 35
+          "pitch": 47
         },
         {
-          "id": "bass_b056_t000_p33",
+          "id": "bass_b056_t000_p45",
           "on": 220.0,
           "duration": 3.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b057_t000_p33",
+          "id": "bass_b057_t000_p45",
           "on": 224.0,
           "duration": 1.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b057_t096_p33",
+          "id": "bass_b057_t096_p45",
           "on": 226.0,
           "duration": 1.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b058_t000_p33",
+          "id": "bass_b058_t000_p45",
           "on": 228.0,
           "duration": 3.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b059_t000_p33",
+          "id": "bass_b059_t000_p45",
           "on": 232.0,
           "duration": 1.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b059_t096_p33",
+          "id": "bass_b059_t096_p45",
           "on": 234.0,
           "duration": 1.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b060_t000_p33",
+          "id": "bass_b060_t000_p45",
           "on": 236.0,
           "duration": 3.9,
-          "pitch": 33
+          "pitch": 45
         },
         {
-          "id": "bass_b061_t000_p31",
+          "id": "bass_b061_t000_p43",
           "on": 240.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b062_t000_p31",
+          "id": "bass_b062_t000_p43",
           "on": 244.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b063_t000_p31",
+          "id": "bass_b063_t000_p43",
           "on": 248.0,
           "duration": 1.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b063_t096_p31",
+          "id": "bass_b063_t096_p43",
           "on": 250.0,
           "duration": 1.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b064_t000_p31",
+          "id": "bass_b064_t000_p43",
           "on": 252.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b065_t000_p31",
+          "id": "bass_b065_t000_p43",
           "on": 256.0,
           "duration": 3.9,
-          "pitch": 31
+          "pitch": 43
         },
         {
-          "id": "bass_b066_t000_p38",
+          "id": "bass_b066_t000_p50",
           "on": 260.0,
           "duration": 1.9,
-          "pitch": 38
+          "pitch": 50
         },
         {
-          "id": "bass_b066_t096_p38",
+          "id": "bass_b066_t096_p50",
           "on": 262.0,
           "duration": 1.9,
-          "pitch": 38
+          "pitch": 50
         },
         {
-          "id": "bass_b067_t000_p38",
+          "id": "bass_b067_t000_p50",
           "on": 264.0,
           "duration": 3.9,
-          "pitch": 38
+          "pitch": 50
         },
         {
-          "id": "bass_b068_t000_p38",
+          "id": "bass_b068_t000_p50",
           "on": 268.0,
           "duration": 3.9,
-          "pitch": 38
+          "pitch": 50
         },
         {
-          "id": "bass_b069_t000_p38",
+          "id": "bass_b069_t000_p50",
           "on": 272.0,
           "duration": 3.9,
-          "pitch": 38
+          "pitch": 50
         },
         {
-          "id": "bass_b070_t000_p38",
+          "id": "bass_b070_t000_p50",
           "on": 276.0,
           "duration": 3.9,
-          "pitch": 38
+          "pitch": 50
         },
         {
-          "id": "bass_b071_t000_p36",
+          "id": "bass_b071_t000_p48",
           "on": 280.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b071_t096_p36",
+          "id": "bass_b071_t096_p48",
           "on": 282.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b072_t000_p36",
+          "id": "bass_b072_t000_p48",
           "on": 284.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b072_t096_p36",
+          "id": "bass_b072_t096_p48",
           "on": 286.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b073_t000_p36",
+          "id": "bass_b073_t000_p48",
           "on": 288.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b073_t096_p36",
+          "id": "bass_b073_t096_p48",
           "on": 290.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b074_t000_p36",
+          "id": "bass_b074_t000_p48",
           "on": 292.0,
           "duration": 3.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b075_t000_p36",
+          "id": "bass_b075_t000_p48",
           "on": 296.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         },
         {
-          "id": "bass_b075_t096_p36",
+          "id": "bass_b075_t096_p48",
           "on": 298.0,
           "duration": 1.9,
-          "pitch": 36
+          "pitch": 48
         }
       ],
       "performance": {
         "notes": {
-          "bass_b031_t000_p28": {
+          "bass_b031_t000_p40": {
             "velocity": 74
           },
-          "bass_b032_t000_p28": {
+          "bass_b032_t000_p40": {
             "velocity": 66
           },
-          "bass_b033_t000_p28": {
+          "bass_b033_t000_p40": {
             "velocity": 74
           },
-          "bass_b034_t000_p28": {
+          "bass_b034_t000_p40": {
             "velocity": 66
           },
-          "bass_b035_t000_p28": {
+          "bass_b035_t000_p40": {
             "velocity": 69
           },
-          "bass_b036_t000_p31": {
+          "bass_b036_t000_p43": {
             "velocity": 69
           },
-          "bass_b037_t000_p31": {
+          "bass_b037_t000_p43": {
             "velocity": 70
           },
-          "bass_b037_t096_p31": {
+          "bass_b037_t096_p43": {
             "velocity": 58
           },
-          "bass_b038_t000_p31": {
+          "bass_b038_t000_p43": {
             "velocity": 69
           },
-          "bass_b039_t000_p31": {
+          "bass_b039_t000_p43": {
             "velocity": 73
           },
-          "bass_b040_t000_p31": {
+          "bass_b040_t000_p43": {
             "velocity": 72
           },
-          "bass_b041_t000_p33": {
+          "bass_b041_t000_p45": {
             "velocity": 70
           },
-          "bass_b041_t096_p33": {
+          "bass_b041_t096_p45": {
             "velocity": 58
           },
-          "bass_b042_t000_p33": {
+          "bass_b042_t000_p45": {
             "velocity": 67
           },
-          "bass_b043_t000_p33": {
+          "bass_b043_t000_p45": {
             "velocity": 71
           },
-          "bass_b044_t000_p33": {
+          "bass_b044_t000_p45": {
             "velocity": 70
           },
-          "bass_b045_t000_p33": {
+          "bass_b045_t000_p45": {
             "velocity": 67
           },
-          "bass_b046_t000_p28": {
+          "bass_b046_t000_p40": {
             "velocity": 73
           },
-          "bass_b047_t000_p28": {
+          "bass_b047_t000_p40": {
             "velocity": 70
           },
-          "bass_b048_t000_p28": {
+          "bass_b048_t000_p40": {
             "velocity": 66
           },
-          "bass_b049_t000_p28": {
+          "bass_b049_t000_p40": {
             "velocity": 68
           },
-          "bass_b050_t000_p28": {
+          "bass_b050_t000_p40": {
             "velocity": 68
           },
-          "bass_b051_t000_p35": {
+          "bass_b051_t000_p47": {
             "velocity": 70
           },
-          "bass_b051_t096_p35": {
+          "bass_b051_t096_p47": {
             "velocity": 58
           },
-          "bass_b052_t000_p35": {
+          "bass_b052_t000_p47": {
             "velocity": 70
           },
-          "bass_b052_t096_p35": {
+          "bass_b052_t096_p47": {
             "velocity": 58
           },
-          "bass_b053_t000_p35": {
+          "bass_b053_t000_p47": {
             "velocity": 70
           },
-          "bass_b053_t096_p35": {
+          "bass_b053_t096_p47": {
             "velocity": 58
           },
-          "bass_b054_t000_p35": {
+          "bass_b054_t000_p47": {
             "velocity": 70
           },
-          "bass_b054_t096_p35": {
+          "bass_b054_t096_p47": {
             "velocity": 58
           },
-          "bass_b055_t000_p35": {
+          "bass_b055_t000_p47": {
             "velocity": 66
           },
-          "bass_b056_t000_p33": {
+          "bass_b056_t000_p45": {
             "velocity": 68
           },
-          "bass_b057_t000_p33": {
+          "bass_b057_t000_p45": {
             "velocity": 70
           },
-          "bass_b057_t096_p33": {
+          "bass_b057_t096_p45": {
             "velocity": 58
           },
-          "bass_b058_t000_p33": {
+          "bass_b058_t000_p45": {
             "velocity": 72
           },
-          "bass_b059_t000_p33": {
+          "bass_b059_t000_p45": {
             "velocity": 70
           },
-          "bass_b059_t096_p33": {
+          "bass_b059_t096_p45": {
             "velocity": 58
           },
-          "bass_b060_t000_p33": {
+          "bass_b060_t000_p45": {
             "velocity": 66
           },
-          "bass_b061_t000_p31": {
+          "bass_b061_t000_p43": {
             "velocity": 67
           },
-          "bass_b062_t000_p31": {
+          "bass_b062_t000_p43": {
             "velocity": 72
           },
-          "bass_b063_t000_p31": {
+          "bass_b063_t000_p43": {
             "velocity": 70
           },
-          "bass_b063_t096_p31": {
+          "bass_b063_t096_p43": {
             "velocity": 58
           },
-          "bass_b064_t000_p31": {
+          "bass_b064_t000_p43": {
             "velocity": 69
           },
-          "bass_b065_t000_p31": {
+          "bass_b065_t000_p43": {
             "velocity": 73
           },
-          "bass_b066_t000_p38": {
+          "bass_b066_t000_p50": {
             "velocity": 70
           },
-          "bass_b066_t096_p38": {
+          "bass_b066_t096_p50": {
             "velocity": 58
           },
-          "bass_b067_t000_p38": {
+          "bass_b067_t000_p50": {
             "velocity": 74
           },
-          "bass_b068_t000_p38": {
+          "bass_b068_t000_p50": {
             "velocity": 69
           },
-          "bass_b069_t000_p38": {
+          "bass_b069_t000_p50": {
             "velocity": 69
           },
-          "bass_b070_t000_p38": {
+          "bass_b070_t000_p50": {
             "velocity": 73
           },
-          "bass_b071_t000_p36": {
+          "bass_b071_t000_p48": {
             "velocity": 70
           },
-          "bass_b071_t096_p36": {
+          "bass_b071_t096_p48": {
             "velocity": 58
           },
-          "bass_b072_t000_p36": {
+          "bass_b072_t000_p48": {
             "velocity": 70
           },
-          "bass_b072_t096_p36": {
+          "bass_b072_t096_p48": {
             "velocity": 58
           },
-          "bass_b073_t000_p36": {
+          "bass_b073_t000_p48": {
             "velocity": 70
           },
-          "bass_b073_t096_p36": {
+          "bass_b073_t096_p48": {
             "velocity": 58
           },
-          "bass_b074_t000_p36": {
+          "bass_b074_t000_p48": {
             "velocity": 66
           },
-          "bass_b075_t000_p36": {
+          "bass_b075_t000_p48": {
             "velocity": 70
           },
-          "bass_b075_t096_p36": {
+          "bass_b075_t096_p48": {
             "velocity": 58
           }
         },
@@ -10157,7 +10157,7 @@
   "decisions": [
     "rev 2 against the second reference (beats.mp3, owner unknown, not Endel): the owner heard rev 1 as nothing like the first reference and supplied this one; rebuilt in five listening rounds with the owner.",
     "treatment pad: high-pass 70 Hz, a low-pass sweep from 0.6 to 4.8 kHz every 18 s (the owner: in and out of a box, gently), a high shelf +6 dB from 1.5 kHz so the opening is heard, slight tape wow (6 cents at 0.2 Hz) for its colour to move, ducked 3 dB by the kick, reverb send -22 dB, width 0.4: the owner found it too spacey, then too monotonous.",
-    "treatment bass: sine and triangle, low-pass 400 Hz, centred.",
+    "treatment bass: sine and triangle, low-pass 400 Hz, centred; an octave up (E2-D#3) and the piece high-passed (pad 60, pings 60, kick 90 Hz in the manifest) after AURA measured 43% of its energy below 60 Hz against a 15% ceiling (the reference has 12%).",
     "treatment ping: dry, high-pass 35 Hz, low-pass 2.5 kHz, width 0.2: a sine struck an octave high that falls in 25 ms and is gone in a tenth of a second, the reference's pinging.",
     "treatment high: soft sine blips, reverb send -24 dB, on the rhythm bus with the pings.",
     "treatment tune: Surge XT noisegeek/leads/back_to_tyrell, an octave low (E3-G4), -24 dBFS, low-pass 2.2 kHz, reverb send -14 dB: deeper and in the background, as the owner asked; a triangle synth and then a sampled vibraphone were heard as a cheap keyboard.",
