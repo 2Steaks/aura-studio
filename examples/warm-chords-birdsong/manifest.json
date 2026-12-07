@@ -3,7 +3,7 @@
   "manifest_version": "0.1.0",
   "id": "warm-chords-birdsong-endless",
   "title": "Warm slow chords with garden birdsong (endless)",
-  "status": "draft",
+  "status": "approved",
   "brief": {
     "request": "Accept a soundtrack and replicate it without copying, as a close soundalike: the separate layers like we're already doing, and composing. (Supplied: a 20.6 s WhatsApp audio clip, owner unknown.)",
     "interpretation": "A warm, slow, drumless chord bed with songbirds chirping softly behind it, endless. The music holds one chord for about 4 seconds, then moves on; it is bass-heavy, dark (nothing much above 8 kHz), close to mono in the bass and wide in the highs. The birds are a steady, light chorus 15-20 dB under the music, never a soloist. New chords, new voicings and new recordings: like the reference, not the reference.",
@@ -162,6 +162,12 @@
         "verdict": "changes-requested",
         "revision": 2,
         "notes": "Close soundalike of whatsapp-2026-12-06 (20.6 s, owner unknown). Built: cedar-mill-morning (composed, music-production 0.11.0, 7 rounds, D major, one chord a bar at 60 BPM, 240 s loop) under fs-741334 garden/park birds (fs-516524 rejected: sparse, phasey highs). 480 s stream: -24.0 LUFS, true peak -11.3, steady 1.21 LU (<= 3), transient 2.46 (<= 6), no clicks, cycle seam 0.0 (rev 1-2 failed at 0.94: the music dropped 1.7 LU at its wrap; fixed in the composition). Copy check on the stream: audio 0.253, melody/harmony 0.37: CLEAR; every recording compared with --asset (CLEAR). Character vs reference: spectrum within the analyst's limits up to 8 kHz; left: 16 kHz -13 dB (the 8 kHz bird low-pass; the reference's top is mostly codec loss), burst activity -2.1 dB and highs less wide (L/R +0.42): the reference's birds sit closer and wider. Open: (1) Ben listens to the stream (no listening yet; then a blind test against the reference at the loop wrap and a bird-busy minute); (2) the birds' species, by listening; (3) fs-741334 is a lossy preview: fetch the original with FREESOUND_OAUTH_TOKEN before shipping; (4) music repeats exactly every 240 s (repetition 1.0), by design for a composed loop; listen for it."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "approved",
+        "revision": 2,
+        "notes": "Listened to the 480 s stream (warm-chords-birdsong-r3.mp3) on 2026-12-07: \"it's beautiful\". No blind test against the reference. Still open: bird species unidentified; fs-741334 is a lossy preview, to be replaced by the original before shipping."
       }
     ]
   },
