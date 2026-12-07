@@ -1331,7 +1331,7 @@
       "path": "field-recording/fs-326444.ogg",
       "sha256": "11ae68a260f110063f989d2991bf544962d1a2fb2128c33601f69e2ab50c9de7",
       "origin": "field-recording",
-      "description": "Metsä, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
+      "description": "Mets\u00e4, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
       "tags": [
         "after-rain",
         "ambience",
@@ -2360,6 +2360,119 @@
         "tool": "music-production 0.11.0",
         "bars": 60,
         "bpm": 60.0
+      }
+    },
+    {
+      "id": "conveyor-garland-pad",
+      "path": "composed/conveyor-garland-pad.wav",
+      "sha256": "4d480590b8a61c07e9df2bf3e14bb9380c9fe27afa7a96f60e85950527d3bd21",
+      "origin": "composed",
+      "description": "Conveyor Garland (pad layer): warm analogue pad and a low drone, D Dorian, a chord every six bars; 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-2026-12-07)",
+      "tags": [
+        "music",
+        "composed",
+        "pad",
+        "drone",
+        "120-bpm",
+        "d-dorian"
+      ],
+      "licence": {
+        "type": "owned"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -6.17,
+        "noise_floor_dbfs": -24.9,
+        "integrated_lufs": -19.6
+      },
+      "quality": {
+        "issues": []
+      },
+      "composition": {
+        "project": "assets/composed/conveyor-garland",
+        "loop_seconds": 180.0,
+        "tool": "music-production 0.11.0",
+        "bars": 90,
+        "bpm": 120.0
+      }
+    },
+    {
+      "id": "conveyor-garland-plucks",
+      "path": "composed/conveyor-garland-plucks.wav",
+      "sha256": "023cebc6b14fbc5c44fd6b3e905531985880f9aef6afdacd73117f790059de72",
+      "origin": "composed",
+      "description": "Conveyor Garland (plucks layer): soft gliding plucks on a seven-note belt over eighths; 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-2026-12-07)",
+      "tags": [
+        "music",
+        "composed",
+        "pluck",
+        "arpeggio",
+        "120-bpm",
+        "d-dorian"
+      ],
+      "licence": {
+        "type": "owned"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -7.88,
+        "noise_floor_dbfs": -29.6,
+        "integrated_lufs": -21.3
+      },
+      "quality": {
+        "issues": []
+      },
+      "composition": {
+        "project": "assets/composed/conveyor-garland",
+        "loop_seconds": 180.0,
+        "tool": "music-production 0.11.0",
+        "bars": 90,
+        "bpm": 120.0
+      }
+    },
+    {
+      "id": "conveyor-garland-ticks",
+      "path": "composed/conveyor-garland-ticks.wav",
+      "sha256": "03b50d0a603a79d1643da681d0e9168968d043637e7c787dd1511871ee3c0b96",
+      "origin": "composed",
+      "description": "Conveyor Garland (ticks layer): soft dark closed-hat ticks, sparse then every eighth then thinning; 120 BPM, 180 s seamless loop plus its first 10 s (soundalike layer for conveyor-garland-endless; reference endel-2026-12-07)",
+      "tags": [
+        "music",
+        "composed",
+        "percussion",
+        "ticks",
+        "120-bpm"
+      ],
+      "licence": {
+        "type": "owned"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -22.7,
+        "noise_floor_dbfs": -200.0,
+        "integrated_lufs": -41.3
+      },
+      "quality": {
+        "issues": []
+      },
+      "composition": {
+        "project": "assets/composed/conveyor-garland",
+        "loop_seconds": 180.0,
+        "tool": "music-production 0.11.0",
+        "bars": 90,
+        "bpm": 120.0
       }
     }
   ]
