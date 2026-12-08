@@ -19,7 +19,14 @@
       "a": {
         "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 20 s",
         "file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
-        "start_s": 20
+        "start_s": 20,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ]
       },
       "b": {
         "label": "AURA birds, synthesised (ADR 0021), seed 1, 20 s",
@@ -39,7 +46,14 @@
       "a": {
         "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 100 s",
         "file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
-        "start_s": 100
+        "start_s": 100,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ]
       },
       "b": {
         "label": "AURA birds, synthesised (ADR 0021), seed 1, 100 s",
@@ -59,7 +73,14 @@
       "a": {
         "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 30 s",
         "file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
-        "start_s": 30
+        "start_s": 30,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ]
       },
       "b": {
         "label": "AURA birds, synthesised (ADR 0021), seed 2, 30 s",
@@ -79,7 +100,14 @@
       "a": {
         "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 110 s",
         "file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
-        "start_s": 110
+        "start_s": 110,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ]
       },
       "b": {
         "label": "AURA birds, synthesised (ADR 0021), seed 2, 110 s",

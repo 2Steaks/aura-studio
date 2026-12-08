@@ -10,6 +10,13 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
         "start_s": 20,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ],
         "lufs": -23.0,
         "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 20 s"
       },
@@ -31,6 +38,13 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
         "start_s": 100,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ],
         "lufs": -23.0,
         "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 100 s"
       },
@@ -52,6 +66,13 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
         "start_s": 30,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ],
         "lufs": -23.0,
         "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 30 s"
       },
@@ -73,6 +94,13 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
         "start_s": 110,
+        "assets": [
+          "fs-341635",
+          "fs-771263",
+          "fs-250863",
+          "fs-350594",
+          "wren-first215"
+        ],
         "lufs": -23.0,
         "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 110 s"
       },

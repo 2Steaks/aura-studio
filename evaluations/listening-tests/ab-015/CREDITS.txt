@@ -1,2 +1,5 @@
 Recordings used in this test, as references or inside renders (Freesound, CC-BY/CC0):
-
+YleArkisto (Freesound) — https://freesound.org/s/250863/
+YleArkisto (Freesound) — https://freesound.org/s/350594/
+dobroide (Freesound) — https://freesound.org/s/341635/
+inchadney (Freesound) — https://freesound.org/s/57059/

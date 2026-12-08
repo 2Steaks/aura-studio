@@ -101,7 +101,8 @@ def render_clip(side: dict, seconds: float, lufs: float, root: Path) -> tuple[np
         info = sf.info(str(path))
         x, sr = sf.read(str(path), start=int(start * info.samplerate),
                         stop=int((start + seconds) * info.samplerate), always_2d=True)
-        return _finish(x, sr, lufs), sr, {"kind": "file", "source_file": side["file"], "start_s": start}
+        return _finish(x, sr, lufs), sr, {"kind": "file", "source_file": side["file"], "start_s": start,
+                                          **({"assets": side["assets"]} if side.get("assets") else {})}
     m = json.loads((root / side["manifest"]).read_text())
     if side.get("overrides"):
         m = apply_overrides(m, side["overrides"])

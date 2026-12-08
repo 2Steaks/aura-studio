@@ -10,6 +10,11 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-1.wav",
         "start_s": 20,
+        "assets": [
+          "fs-213804",
+          "fs-299272",
+          "fs-809834"
+        ],
         "lufs": -23.0,
         "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 1, 20 s"
       },
@@ -31,6 +36,11 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-1.wav",
         "start_s": 100,
+        "assets": [
+          "fs-213804",
+          "fs-299272",
+          "fs-809834"
+        ],
         "lufs": -23.0,
         "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 1, 100 s"
       },
@@ -52,6 +62,11 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-2.wav",
         "start_s": 30,
+        "assets": [
+          "fs-213804",
+          "fs-299272",
+          "fs-809834"
+        ],
         "lufs": -23.0,
         "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 2, 30 s"
       },
@@ -73,6 +88,11 @@
         "kind": "file",
         "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-2.wav",
         "start_s": 110,
+        "assets": [
+          "fs-213804",
+          "fs-299272",
+          "fs-809834"
+        ],
         "lufs": -23.03,
         "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 2, 110 s"
       },
