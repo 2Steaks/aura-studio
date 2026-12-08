@@ -88,3 +88,12 @@ def test_export_packs_what_aura_imports(tmp_path):
         assert set(pkg["reference"]["files"]) == {"whole", "bed-pad", "texture-pings", "texture-beat"}
         cat = json.loads(z.read("catalogue.json"))
         assert all(a["frames"] == 9_120_000 for a in cat["assets"])
+
+
+def test_a_nature_source_carries_only_its_source():
+    m = json.loads((ROOT / "examples" / "nature-rain" / "manifest.json").read_text())
+    assert m["aura"] == {"kind": "nature-source", "source": "rain"} and aura_warnings(m) == []
+    m["aura"]["source"] = "brook"
+    assert any("must be nature-brook" in w for w in aura_warnings(m))
+    m["aura"] = {"kind": "nature-source", "source": "rain", "title": "Rain"}
+    assert validate(m).errors   # no words for a grid source

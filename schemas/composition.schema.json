@@ -37,8 +37,13 @@
     "quality": { "$ref": "#/$defs/quality" },
     "aura": {
       "description": "How the AURA app shows this piece, chosen with its owner at sign-off (aura-studio, ADR-032). The export packs it; AURA's import reads it.",
-      "type": "object", "additionalProperties": false, "required": ["category", "title", "description", "icon"],
+      "type": "object", "additionalProperties": false,
+      "if": { "properties": { "kind": { "const": "nature-source" } }, "required": ["kind"] },
+      "then": { "required": ["kind", "source"], "not": { "anyOf": [{ "required": ["category"] }, { "required": ["title"] }, { "required": ["description"] }, { "required": ["icon"] }, { "required": ["labels"] }] } },
+      "else": { "required": ["category", "title", "description", "icon"] },
       "properties": {
+        "kind": { "enum": ["soundscape", "nature-source"], "description": "soundscape (default): a Soundscape with its own tile. nature-source: one of the Nature grid's sources (AURA ADR 0029), played by name, with no tile, words or sliders." },
+        "source": { "enum": ["birds", "brook", "crickets", "leaves", "wind", "thunder", "bonfire", "rain", "waves"], "description": "nature-source: the grid source it plays; the manifest's id must be nature-<source>." },
         "category": { "enum": ["focus", "adhd", "relax", "sleep"], "description": "AURA's home-screen category." },
         "soundscape": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "AURA's id for the Soundscape (default: the manifest's id)." },
         "title": { "type": "string", "minLength": 1, "maxLength": 32 },

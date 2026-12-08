@@ -365,6 +365,10 @@
       }
     ]
   },
+  "aura": {
+    "kind": "nature-source",
+    "source": "wind"
+  },
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-07T22:00:00Z",

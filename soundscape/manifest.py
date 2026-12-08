@@ -380,6 +380,10 @@ def _check_aura_block(m: dict, r: Report) -> None:
         r.warn("$.aura", "aura: no aura block (category, title, description, icon, slider labels): "
                "aura-studio asks the owner for them at sign-off (ADR-032)")
         return
+    if a.get("kind") == "nature-source":
+        if m.get("id") != f"nature-{a['source']}":
+            r.warn("$.aura.source", f"aura: a nature source's manifest id must be nature-{a['source']} (AURA finds it by name)")
+        return
     for key in ("title", "description", "icon_brief"):
         if key in a and (w := aura_claim(a[key])):
             r.warn(f"$.aura.{key}", f"aura: says '{w}': describe the sound, never what it does")

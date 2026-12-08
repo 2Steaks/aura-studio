@@ -192,6 +192,8 @@ def export(manifest_path: Path, out: Path | None = None, draft: bool = False,
         z.writestr("package.json", json.dumps(package, indent=2, ensure_ascii=False), compress_type=zipfile.ZIP_DEFLATED)
         for name, data in files.items():
             z.writestr(name, data, compress_type=zipfile.ZIP_STORED if name.endswith(".flac") else zipfile.ZIP_DEFLATED)
-    log(f"wrote {out} ({out.stat().st_size / 1e6:.1f} MB): {aura['title']} ({aura['category']}), "
+    what = (f"the Nature grid's {aura['source']}" if aura.get("kind") == "nature-source"
+            else f"{aura['title']} ({aura['category']})")
+    log(f"wrote {out} ({out.stat().st_size / 1e6:.1f} MB): {what}, "
         f"{len(recordings)} recordings{', DRAFT (never ships)' if draft else ''}")
     return out

@@ -245,6 +245,10 @@
       }
     ]
   },
+  "aura": {
+    "kind": "nature-source",
+    "source": "leaves"
+  },
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-08T09:00:00Z",

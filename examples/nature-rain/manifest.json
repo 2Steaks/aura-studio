@@ -368,6 +368,10 @@
       }
     ]
   },
+  "aura": {
+    "kind": "nature-source",
+    "source": "rain"
+  },
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-07T16:30:00Z",
