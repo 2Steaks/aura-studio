@@ -88,7 +88,7 @@ def main():
             kits.append(entry['kit'])
     merged = {**previous.get('sets', {}), **sets}
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-    MANIFEST.write_text(json.dumps({'source': 'soundscape-skills tools/aura/beat-samples (AURA ADR 0022)', 'kits': kits, 'sets': merged},
+    MANIFEST.write_text(json.dumps({'source': 'aura-studio tools/aura/beat-samples (AURA ADR 0022)', 'kits': kits, 'sets': merged},
                                    indent=2) + '\n')
     total = sum(p.stat().st_size for p in PUBLIC.glob('*.mp3'))
     print(f'{sum(len(s["samples"]) for s in sets.values())} hits, {total / 1024:.0f} KB in {PUBLIC}')

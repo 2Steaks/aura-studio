@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/2Steaks/soundscape-skills/schemas/composition.schema.json",
+  "$id": "https://github.com/2Steaks/aura-studio/schemas/composition.schema.json",
   "title": "Soundscape composition manifest",
   "description": "Contract between the AI creative skills and the audio rendering engine. Version 0.1.0. Distributions follow Scaper semantics (const, choose, uniform, normal, truncnorm).",
   "type": "object",

@@ -1,4 +1,4 @@
-# soundscape-skills
+# aura-studio
 
 AI sound-design system: portable agent skills that turn a natural-language request into a renderable **composition manifest**, plus the tooling that validates it.
 

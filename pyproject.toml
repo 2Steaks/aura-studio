@@ -1,5 +1,5 @@
 [project]
-name = "soundscape-skills"
+name = "aura-studio"
 version = "0.1.0"
 description = "AI soundscape design system: agent skills + composition manifest contract"
 requires-python = ">=3.11"

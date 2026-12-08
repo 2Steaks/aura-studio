@@ -54,7 +54,7 @@ def licence_of(url: str) -> str | None:
 
 
 def _get(url: str, key: str | None = None, oauth: str | None = None) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "soundscape-skills/0.1"})
+    req = urllib.request.Request(url, headers={"User-Agent": "aura-studio/0.1"})
     if oauth:
         req.add_header("Authorization", f"Bearer {oauth}")
     elif key:
@@ -301,7 +301,7 @@ def exchange_code(client_id: str, code: str, verifier: str, redirect_uri: str = 
                                    "code_verifier": verifier, "redirect_uri": redirect_uri}).encode()
     if post is None:
         def post(url, data):
-            req = urllib.request.Request(url, data=data, headers={"User-Agent": "soundscape-skills/0.1"})
+            req = urllib.request.Request(url, data=data, headers={"User-Agent": "aura-studio/0.1"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
     return json.loads(post(f"{API}/oauth2/access_token/", body))

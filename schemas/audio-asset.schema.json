@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/2Steaks/soundscape-skills/schemas/audio-asset.schema.json",
+  "$id": "https://github.com/2Steaks/aura-studio/schemas/audio-asset.schema.json",
   "title": "Audio asset catalogue",
   "description": "Catalogue of audio material (field recordings, generated clips, baked procedural audio) with provenance, licence and technical metadata. Version 0.1.0. Owned by field-recording-curator (recordings) and generative-audio-designer (generated).",
   "type": "object",

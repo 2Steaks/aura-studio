@@ -1,4 +1,4 @@
-# Integrating soundscape-skills into an app (start here)
+# Integrating aura-studio into an app (start here)
 
 For a Claude Code session opened in the app's repository (e.g. Aura). Read this, then read the app's code, then propose a plan before changing anything.
 

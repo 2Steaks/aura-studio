@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "skill_name": "soundscape-skills",
+    "skill_name": "aura-studio",
     "skill_path": "<path/to/skill>",
     "executor_model": "<model-name>",
     "analyzer_model": "<model-name>",

@@ -1,4 +1,4 @@
-# Skill Benchmark: soundscape-skills
+# Skill Benchmark: aura-studio
 
 **Model**: <model-name>
 **Date**: 2026-12-03T17:19:49Z

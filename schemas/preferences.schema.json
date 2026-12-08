@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://soundscape-skills/schemas/preferences.schema.json",
+  "$id": "https://aura-studio/schemas/preferences.schema.json",
   "title": "Listener preferences",
   "description": "One listener's learned soundscape tastes. Every preference quotes the listener's own words and the listening-test evidence behind it. Rules use a small vocabulary that `soundscape prefs apply` can turn into manifest changes; anything else is a note the director reads.",
   "type": "object",
