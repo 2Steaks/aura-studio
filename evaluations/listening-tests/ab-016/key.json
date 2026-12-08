@@ -1,0 +1,89 @@
+{
+  "test": "ab-016",
+  "trials": {
+    "bonfire-1-1": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/fca1bba0c4.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 1, 20 s"
+      },
+      "b": {
+        "file": "clips/369e69c03c.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-synthesised-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA bonfire, synthesised (ADR 0021), seed 1, 20 s"
+      }
+    },
+    "bonfire-1-2": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/1be4625376.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 1, 100 s"
+      },
+      "b": {
+        "file": "clips/2e00df7186.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-synthesised-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA bonfire, synthesised (ADR 0021), seed 1, 100 s"
+      }
+    },
+    "bonfire-2-1": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/5d97e748d6.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 2, 30 s"
+      },
+      "b": {
+        "file": "clips/5f8ea455fd.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-synthesised-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA bonfire, synthesised (ADR 0021), seed 2, 30 s"
+      }
+    },
+    "bonfire-2-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/068b91cde9.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-recorded-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.03,
+        "label": "AURA bonfire, recorded (nature-bonfire rev 1), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/9362109c8c.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-bonfire-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.03,
+        "label": "AURA bonfire, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}

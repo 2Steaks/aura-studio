@@ -1,0 +1,89 @@
+{
+  "test": "ab-015",
+  "trials": {
+    "birds-1-1": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/3e6cca44f9.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 20 s"
+      },
+      "b": {
+        "file": "clips/7bc1154f0a.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-synthesised-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA birds, synthesised (ADR 0021), seed 1, 20 s"
+      }
+    },
+    "birds-1-2": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/6cf2a7c5ab.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 100 s"
+      },
+      "b": {
+        "file": "clips/eb9286148b.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-synthesised-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA birds, synthesised (ADR 0021), seed 1, 100 s"
+      }
+    },
+    "birds-2-1": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/d5a7004038.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 30 s"
+      },
+      "b": {
+        "file": "clips/6543c098f2.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-synthesised-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA birds, synthesised (ADR 0021), seed 2, 30 s"
+      }
+    },
+    "birds-2-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/b51af2bb73.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/b9706fc2bc.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-birds-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA birds, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}

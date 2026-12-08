@@ -20,3 +20,7 @@ evaluations/listening-tests/*/clips/
 
 # AURA packages are built outputs: `python -m soundscape aura export`
 dist/
+
+# local renders and reports, and the short-lived Freesound OAuth token (login writes token.sh)
+out/
+token.sh

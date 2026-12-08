@@ -375,138 +375,6 @@
       ]
     },
     {
-      "id": "fs-350594",
-      "path": "field-recording/fs-350594.ogg",
-      "sha256": "ea4d80245fab156f90b62d0506d26b0a6c68e7470e98d211be86acb8e2041f51",
-      "origin": "field-recording",
-      "description": "Punarinta, laulu / Robin, redbreast, clear song, singing in a quiet environment, parabolic mic (Erithacus rubecula)",
-      "tags": [
-        "birdsong",
-        "erithacus-rubecula",
-        "freesound",
-        "freesound-preview",
-        "robin"
-      ],
-      "licence": {
-        "type": "CC-BY",
-        "attribution": "YleArkisto (Freesound)",
-        "source_url": "https://freesound.org/s/350594/"
-      },
-      "technical": {
-        "duration_s": 169.568,
-        "sample_rate": 48000,
-        "channels": 2,
-        "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -1.36,
-        "noise_floor_dbfs": -63.5,
-        "integrated_lufs": -13.4
-      },
-      "quality": {
-        "issues": [
-          "lossy-preview"
-        ]
-      },
-      "segments": [
-        {
-          "start_s": 0.5,
-          "end_s": 2.45
-        },
-        {
-          "start_s": 7.35,
-          "end_s": 10.8
-        },
-        {
-          "start_s": 15.65,
-          "end_s": 18.8
-        },
-        {
-          "start_s": 24.15,
-          "end_s": 27.55
-        },
-        {
-          "start_s": 31.15,
-          "end_s": 35.0
-        },
-        {
-          "start_s": 40.3,
-          "end_s": 43.9
-        },
-        {
-          "start_s": 47.95,
-          "end_s": 52.1
-        },
-        {
-          "start_s": 56.0,
-          "end_s": 58.9
-        },
-        {
-          "start_s": 63.5,
-          "end_s": 66.2
-        },
-        {
-          "start_s": 69.7,
-          "end_s": 72.5
-        },
-        {
-          "start_s": 76.55,
-          "end_s": 80.45
-        },
-        {
-          "start_s": 84.85,
-          "end_s": 86.9
-        },
-        {
-          "start_s": 89.4,
-          "end_s": 91.1
-        },
-        {
-          "start_s": 94.7,
-          "end_s": 97.9
-        },
-        {
-          "start_s": 101.7,
-          "end_s": 104.45
-        },
-        {
-          "start_s": 109.15,
-          "end_s": 112.45
-        },
-        {
-          "start_s": 118.6,
-          "end_s": 121.3
-        },
-        {
-          "start_s": 124.8,
-          "end_s": 127.6
-        },
-        {
-          "start_s": 131.8,
-          "end_s": 135.55
-        },
-        {
-          "start_s": 139.95,
-          "end_s": 142.0
-        },
-        {
-          "start_s": 144.5,
-          "end_s": 146.2
-        },
-        {
-          "start_s": 150.45,
-          "end_s": 153.65
-        },
-        {
-          "start_s": 157.45,
-          "end_s": 160.2
-        },
-        {
-          "start_s": 164.9,
-          "end_s": 168.2
-        }
-      ]
-    },
-    {
       "id": "fs-116791",
       "path": "field-recording/fs-116791.ogg",
       "sha256": "8eed9fb602ea6bdaebb35fbc396d3c30ce40735060cd9454fe24945ab6b5779e",
@@ -4093,6 +3961,3618 @@
       "quality": {
         "issues": []
       }
+    },
+    {
+      "id": "fs-667010",
+      "path": "field-recording/fs-667010.wav",
+      "sha256": "a9b4c0b2abbd6d6c7eae9160fcdcafd8b58ec900bd6ac0224429c19889b327f2",
+      "origin": "field-recording",
+      "description": "Baltic Sea II - Zingst/Germany",
+      "tags": [
+        "freesound",
+        "waves",
+        "shore",
+        "baltic"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/667010/"
+      },
+      "technical": {
+        "duration_s": 842.667,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.0,
+        "noise_floor_dbfs": -26.8,
+        "integrated_lufs": -17.6
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-832221",
+      "path": "field-recording/fs-832221.wav",
+      "sha256": "23dcd9c60b52c24af92f5720a6697890c8f64eefb8aafcc189b8ce0abf424bdc",
+      "origin": "field-recording",
+      "description": "AMBIANCE nocturne chouette hulotte + insectes (niveau bas) - night atmosphere with tawny owl, very low record",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "owl",
+        "insects"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/832221/"
+      },
+      "technical": {
+        "duration_s": 244.763,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -11.77,
+        "noise_floor_dbfs": -51.9,
+        "integrated_lufs": -49.4
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      }
+    },
+    {
+      "id": "fs-203598",
+      "path": "field-recording/fs-203598.wav",
+      "sha256": "1b4d2d3037111dd03a91af6a2b9bbf2dc7a4c9cb99df7719948128e6011a2af9",
+      "origin": "field-recording",
+      "description": "CricketsandTawnyOwl.wav",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "crickets",
+        "owl"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/203598/"
+      },
+      "technical": {
+        "duration_s": 140.346,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -31.3,
+        "noise_floor_dbfs": -55.4,
+        "integrated_lufs": -42.7
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-243806",
+      "path": "field-recording/fs-243806.wav",
+      "sha256": "09fdbdaec2ee2b3b2834ae7f57a8c1c6c3e8eb411f58f9fc2d08f661f6209d72",
+      "origin": "field-recording",
+      "description": "Lehtop\u00f6ll\u00f6 huhuilee, p\u00f6ll\u00f6 / Tawny owl hooting in the spring",
+      "tags": [
+        "freesound",
+        "owl",
+        "call"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/243806/"
+      },
+      "technical": {
+        "duration_s": 259.497,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -4.24,
+        "noise_floor_dbfs": -50.0,
+        "integrated_lufs": -11.2
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 0.35,
+          "end_s": 1.7
+        },
+        {
+          "start_s": 5.25,
+          "end_s": 6.95
+        },
+        {
+          "start_s": 18.3,
+          "end_s": 19.65
+        },
+        {
+          "start_s": 21.15,
+          "end_s": 22.8
+        },
+        {
+          "start_s": 35.95,
+          "end_s": 37.3
+        },
+        {
+          "start_s": 41.1,
+          "end_s": 42.75
+        },
+        {
+          "start_s": 56.35,
+          "end_s": 57.7
+        },
+        {
+          "start_s": 62.15,
+          "end_s": 63.75
+        },
+        {
+          "start_s": 80.75,
+          "end_s": 82.1
+        },
+        {
+          "start_s": 85.7,
+          "end_s": 87.4
+        },
+        {
+          "start_s": 101.5,
+          "end_s": 102.85
+        },
+        {
+          "start_s": 106.6,
+          "end_s": 108.25
+        },
+        {
+          "start_s": 123.2,
+          "end_s": 124.55
+        },
+        {
+          "start_s": 128.7,
+          "end_s": 130.35
+        },
+        {
+          "start_s": 157.4,
+          "end_s": 158.7
+        },
+        {
+          "start_s": 163.15,
+          "end_s": 164.85
+        },
+        {
+          "start_s": 180.2,
+          "end_s": 181.55
+        },
+        {
+          "start_s": 185.4,
+          "end_s": 187.05
+        },
+        {
+          "start_s": 203.4,
+          "end_s": 204.75
+        },
+        {
+          "start_s": 208.55,
+          "end_s": 210.2
+        },
+        {
+          "start_s": 227.35,
+          "end_s": 228.7
+        },
+        {
+          "start_s": 232.7,
+          "end_s": 234.4
+        },
+        {
+          "start_s": 250.5,
+          "end_s": 251.85
+        },
+        {
+          "start_s": 255.55,
+          "end_s": 257.2
+        }
+      ]
+    },
+    {
+      "id": "fs-80318",
+      "path": "field-recording/fs-80318.wav",
+      "sha256": "a52fd3c98b9231269bcafefce4fb9a6b17c7c48b6e4b1092ce27f0002c17c369",
+      "origin": "field-recording",
+      "description": "Tawny Owls 5.wav",
+      "tags": [
+        "freesound",
+        "owl",
+        "call"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Benboncan (Freesound)",
+        "source_url": "https://freesound.org/s/80318/"
+      },
+      "technical": {
+        "duration_s": 774.937,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -2.99,
+        "noise_floor_dbfs": -79.0,
+        "integrated_lufs": -28.7
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 25.95,
+          "end_s": 27.4
+        },
+        {
+          "start_s": 29.3,
+          "end_s": 30.45
+        },
+        {
+          "start_s": 31.5,
+          "end_s": 32.8
+        },
+        {
+          "start_s": 33.5,
+          "end_s": 34.7
+        },
+        {
+          "start_s": 35.7,
+          "end_s": 39.35
+        },
+        {
+          "start_s": 41.1,
+          "end_s": 42.25
+        },
+        {
+          "start_s": 43.3,
+          "end_s": 44.5
+        },
+        {
+          "start_s": 44.65,
+          "end_s": 49.4
+        },
+        {
+          "start_s": 51.85,
+          "end_s": 52.7
+        },
+        {
+          "start_s": 54.8,
+          "end_s": 55.65
+        },
+        {
+          "start_s": 59.4,
+          "end_s": 60.2
+        },
+        {
+          "start_s": 65.3,
+          "end_s": 66.0
+        },
+        {
+          "start_s": 70.5,
+          "end_s": 71.35
+        },
+        {
+          "start_s": 74.5,
+          "end_s": 75.15
+        },
+        {
+          "start_s": 80.1,
+          "end_s": 80.75
+        },
+        {
+          "start_s": 88.25,
+          "end_s": 89.55
+        },
+        {
+          "start_s": 92.15,
+          "end_s": 92.95
+        },
+        {
+          "start_s": 98.05,
+          "end_s": 98.8
+        },
+        {
+          "start_s": 101.05,
+          "end_s": 101.8
+        },
+        {
+          "start_s": 106.2,
+          "end_s": 106.95
+        },
+        {
+          "start_s": 109.6,
+          "end_s": 110.35
+        },
+        {
+          "start_s": 112.9,
+          "end_s": 113.6
+        },
+        {
+          "start_s": 116.8,
+          "end_s": 117.6
+        },
+        {
+          "start_s": 120.5,
+          "end_s": 121.25
+        },
+        {
+          "start_s": 130.15,
+          "end_s": 130.9
+        },
+        {
+          "start_s": 133.6,
+          "end_s": 134.35
+        },
+        {
+          "start_s": 143.35,
+          "end_s": 144.1
+        },
+        {
+          "start_s": 147.2,
+          "end_s": 147.9
+        },
+        {
+          "start_s": 174.9,
+          "end_s": 175.5
+        },
+        {
+          "start_s": 179.55,
+          "end_s": 180.2
+        },
+        {
+          "start_s": 182.75,
+          "end_s": 183.4
+        },
+        {
+          "start_s": 185.2,
+          "end_s": 186.0
+        },
+        {
+          "start_s": 188.15,
+          "end_s": 188.9
+        },
+        {
+          "start_s": 192.1,
+          "end_s": 192.85
+        },
+        {
+          "start_s": 195.8,
+          "end_s": 196.5
+        },
+        {
+          "start_s": 198.9,
+          "end_s": 199.6
+        },
+        {
+          "start_s": 202.1,
+          "end_s": 202.85
+        },
+        {
+          "start_s": 207.4,
+          "end_s": 208.15
+        },
+        {
+          "start_s": 210.8,
+          "end_s": 211.55
+        },
+        {
+          "start_s": 216.1,
+          "end_s": 216.85
+        },
+        {
+          "start_s": 219.6,
+          "end_s": 220.4
+        },
+        {
+          "start_s": 222.95,
+          "end_s": 223.7
+        },
+        {
+          "start_s": 227.6,
+          "end_s": 228.35
+        },
+        {
+          "start_s": 232.0,
+          "end_s": 232.8
+        },
+        {
+          "start_s": 238.45,
+          "end_s": 239.2
+        },
+        {
+          "start_s": 259.05,
+          "end_s": 259.75
+        },
+        {
+          "start_s": 265.6,
+          "end_s": 266.3
+        },
+        {
+          "start_s": 269.05,
+          "end_s": 269.8
+        },
+        {
+          "start_s": 273.5,
+          "end_s": 274.2
+        },
+        {
+          "start_s": 277.3,
+          "end_s": 278.05
+        },
+        {
+          "start_s": 304.95,
+          "end_s": 305.8
+        },
+        {
+          "start_s": 309.0,
+          "end_s": 309.8
+        },
+        {
+          "start_s": 312.6,
+          "end_s": 313.4
+        },
+        {
+          "start_s": 317.2,
+          "end_s": 317.95
+        },
+        {
+          "start_s": 322.3,
+          "end_s": 323.1
+        },
+        {
+          "start_s": 332.85,
+          "end_s": 333.6
+        },
+        {
+          "start_s": 336.6,
+          "end_s": 337.35
+        },
+        {
+          "start_s": 347.1,
+          "end_s": 347.75
+        },
+        {
+          "start_s": 350.95,
+          "end_s": 351.65
+        },
+        {
+          "start_s": 353.75,
+          "end_s": 354.55
+        },
+        {
+          "start_s": 357.0,
+          "end_s": 357.65
+        },
+        {
+          "start_s": 364.15,
+          "end_s": 364.75
+        },
+        {
+          "start_s": 370.75,
+          "end_s": 371.35
+        },
+        {
+          "start_s": 373.2,
+          "end_s": 373.95
+        },
+        {
+          "start_s": 376.4,
+          "end_s": 377.15
+        },
+        {
+          "start_s": 380.15,
+          "end_s": 380.9
+        },
+        {
+          "start_s": 384.35,
+          "end_s": 385.1
+        },
+        {
+          "start_s": 388.8,
+          "end_s": 389.55
+        },
+        {
+          "start_s": 413.8,
+          "end_s": 414.55
+        },
+        {
+          "start_s": 415.95,
+          "end_s": 416.75
+        },
+        {
+          "start_s": 419.5,
+          "end_s": 420.25
+        },
+        {
+          "start_s": 424.4,
+          "end_s": 425.1
+        },
+        {
+          "start_s": 435.45,
+          "end_s": 436.15
+        },
+        {
+          "start_s": 440.6,
+          "end_s": 441.3
+        },
+        {
+          "start_s": 450.15,
+          "end_s": 450.75
+        },
+        {
+          "start_s": 475.15,
+          "end_s": 475.8
+        },
+        {
+          "start_s": 479.65,
+          "end_s": 480.45
+        },
+        {
+          "start_s": 483.2,
+          "end_s": 483.95
+        },
+        {
+          "start_s": 517.8,
+          "end_s": 518.55
+        },
+        {
+          "start_s": 524.15,
+          "end_s": 524.9
+        },
+        {
+          "start_s": 529.15,
+          "end_s": 529.85
+        },
+        {
+          "start_s": 534.65,
+          "end_s": 535.3
+        },
+        {
+          "start_s": 539.25,
+          "end_s": 539.95
+        },
+        {
+          "start_s": 543.55,
+          "end_s": 544.25
+        },
+        {
+          "start_s": 546.9,
+          "end_s": 547.65
+        },
+        {
+          "start_s": 549.7,
+          "end_s": 550.45
+        },
+        {
+          "start_s": 553.5,
+          "end_s": 554.1
+        },
+        {
+          "start_s": 561.65,
+          "end_s": 562.35
+        },
+        {
+          "start_s": 564.4,
+          "end_s": 565.2
+        },
+        {
+          "start_s": 569.25,
+          "end_s": 570.0
+        },
+        {
+          "start_s": 586.35,
+          "end_s": 587.1
+        },
+        {
+          "start_s": 588.7,
+          "end_s": 589.55
+        },
+        {
+          "start_s": 591.9,
+          "end_s": 592.7
+        },
+        {
+          "start_s": 596.95,
+          "end_s": 597.7
+        },
+        {
+          "start_s": 619.6,
+          "end_s": 620.35
+        },
+        {
+          "start_s": 623.25,
+          "end_s": 624.0
+        },
+        {
+          "start_s": 626.85,
+          "end_s": 627.55
+        },
+        {
+          "start_s": 630.45,
+          "end_s": 631.15
+        },
+        {
+          "start_s": 636.0,
+          "end_s": 636.7
+        },
+        {
+          "start_s": 641.3,
+          "end_s": 642.0
+        },
+        {
+          "start_s": 645.85,
+          "end_s": 646.6
+        },
+        {
+          "start_s": 653.25,
+          "end_s": 654.0
+        },
+        {
+          "start_s": 655.75,
+          "end_s": 656.6
+        },
+        {
+          "start_s": 656.95,
+          "end_s": 661.45
+        },
+        {
+          "start_s": 663.15,
+          "end_s": 664.8
+        },
+        {
+          "start_s": 666.05,
+          "end_s": 668.4
+        },
+        {
+          "start_s": 668.85,
+          "end_s": 672.9
+        },
+        {
+          "start_s": 673.15,
+          "end_s": 676.1
+        },
+        {
+          "start_s": 683.25,
+          "end_s": 683.95
+        },
+        {
+          "start_s": 684.55,
+          "end_s": 686.05
+        },
+        {
+          "start_s": 687.55,
+          "end_s": 690.15
+        },
+        {
+          "start_s": 706.7,
+          "end_s": 707.35
+        },
+        {
+          "start_s": 719.1,
+          "end_s": 719.8
+        },
+        {
+          "start_s": 727.65,
+          "end_s": 728.35
+        },
+        {
+          "start_s": 731.65,
+          "end_s": 732.45
+        },
+        {
+          "start_s": 735.45,
+          "end_s": 736.2
+        },
+        {
+          "start_s": 740.1,
+          "end_s": 740.85
+        },
+        {
+          "start_s": 743.65,
+          "end_s": 744.35
+        },
+        {
+          "start_s": 746.9,
+          "end_s": 747.55
+        },
+        {
+          "start_s": 751.5,
+          "end_s": 752.15
+        },
+        {
+          "start_s": 755.85,
+          "end_s": 756.45
+        }
+      ]
+    },
+    {
+      "id": "fs-72060",
+      "path": "field-recording/fs-72060.wav",
+      "sha256": "fda74103582dbee2681ec44d4564b821f0c08f9990a09f56583e032e24ff6cb6",
+      "origin": "field-recording",
+      "description": "Tawny Owls 3.wav",
+      "tags": [
+        "freesound",
+        "owl",
+        "call"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Benboncan (Freesound)",
+        "source_url": "https://freesound.org/s/72060/"
+      },
+      "technical": {
+        "duration_s": 312.188,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -2.98,
+        "noise_floor_dbfs": -81.5,
+        "integrated_lufs": -15.6
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 2.6,
+          "end_s": 4.5
+        },
+        {
+          "start_s": 6.3,
+          "end_s": 9.0
+        },
+        {
+          "start_s": 12.1,
+          "end_s": 15.75
+        },
+        {
+          "start_s": 16.3,
+          "end_s": 18.9
+        },
+        {
+          "start_s": 28.5,
+          "end_s": 30.15
+        },
+        {
+          "start_s": 31.0,
+          "end_s": 32.8
+        },
+        {
+          "start_s": 33.15,
+          "end_s": 38.05
+        },
+        {
+          "start_s": 53.45,
+          "end_s": 55.25
+        },
+        {
+          "start_s": 57.1,
+          "end_s": 59.15
+        },
+        {
+          "start_s": 60.75,
+          "end_s": 64.55
+        },
+        {
+          "start_s": 65.05,
+          "end_s": 67.6
+        },
+        {
+          "start_s": 77.5,
+          "end_s": 79.1
+        },
+        {
+          "start_s": 81.4,
+          "end_s": 84.35
+        },
+        {
+          "start_s": 99.25,
+          "end_s": 102.55
+        },
+        {
+          "start_s": 104.3,
+          "end_s": 107.65
+        },
+        {
+          "start_s": 115.0,
+          "end_s": 116.85
+        },
+        {
+          "start_s": 127.75,
+          "end_s": 129.6
+        },
+        {
+          "start_s": 132.4,
+          "end_s": 135.1
+        },
+        {
+          "start_s": 137.15,
+          "end_s": 138.9
+        },
+        {
+          "start_s": 141.85,
+          "end_s": 144.35
+        },
+        {
+          "start_s": 152.75,
+          "end_s": 156.2
+        },
+        {
+          "start_s": 157.4,
+          "end_s": 161.85
+        },
+        {
+          "start_s": 166.05,
+          "end_s": 166.85
+        },
+        {
+          "start_s": 169.85,
+          "end_s": 170.5
+        },
+        {
+          "start_s": 172.0,
+          "end_s": 173.9
+        },
+        {
+          "start_s": 184.35,
+          "end_s": 186.0
+        },
+        {
+          "start_s": 186.8,
+          "end_s": 188.65
+        },
+        {
+          "start_s": 188.8,
+          "end_s": 193.9
+        },
+        {
+          "start_s": 216.7,
+          "end_s": 218.55
+        },
+        {
+          "start_s": 221.4,
+          "end_s": 225.8
+        },
+        {
+          "start_s": 228.35,
+          "end_s": 230.9
+        },
+        {
+          "start_s": 242.5,
+          "end_s": 244.3
+        },
+        {
+          "start_s": 245.5,
+          "end_s": 247.35
+        },
+        {
+          "start_s": 257.65,
+          "end_s": 259.45
+        },
+        {
+          "start_s": 260.0,
+          "end_s": 261.9
+        },
+        {
+          "start_s": 262.45,
+          "end_s": 266.95
+        },
+        {
+          "start_s": 281.25,
+          "end_s": 283.05
+        },
+        {
+          "start_s": 286.25,
+          "end_s": 288.9
+        },
+        {
+          "start_s": 298.1,
+          "end_s": 300.5
+        },
+        {
+          "start_s": 303.3,
+          "end_s": 306.0
+        }
+      ]
+    },
+    {
+      "id": "fs-64544",
+      "path": "field-recording/fs-64544.wav",
+      "sha256": "74480e59c6f946add4a5d1c5569db0115dbce1c4c8e43584eb7e5dc3470d393c",
+      "origin": "field-recording",
+      "description": "Tawny Owls 2.wav",
+      "tags": [
+        "freesound",
+        "owl",
+        "call"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Benboncan (Freesound)",
+        "source_url": "https://freesound.org/s/64544/"
+      },
+      "technical": {
+        "duration_s": 267.761,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -1.84,
+        "noise_floor_dbfs": -94.5,
+        "integrated_lufs": -13.6
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 1.1,
+          "end_s": 3.4
+        },
+        {
+          "start_s": 5.8,
+          "end_s": 9.05
+        },
+        {
+          "start_s": 10.5,
+          "end_s": 12.7
+        },
+        {
+          "start_s": 15.55,
+          "end_s": 18.6
+        },
+        {
+          "start_s": 31.9,
+          "end_s": 34.05
+        },
+        {
+          "start_s": 37.4,
+          "end_s": 39.8
+        },
+        {
+          "start_s": 41.8,
+          "end_s": 45.35
+        },
+        {
+          "start_s": 54.8,
+          "end_s": 56.75
+        },
+        {
+          "start_s": 65.75,
+          "end_s": 70.05
+        },
+        {
+          "start_s": 70.55,
+          "end_s": 76.85
+        },
+        {
+          "start_s": 77.6,
+          "end_s": 78.7
+        },
+        {
+          "start_s": 79.0,
+          "end_s": 80.4
+        },
+        {
+          "start_s": 81.95,
+          "end_s": 83.8
+        },
+        {
+          "start_s": 84.95,
+          "end_s": 86.15
+        },
+        {
+          "start_s": 86.45,
+          "end_s": 87.65
+        },
+        {
+          "start_s": 91.0,
+          "end_s": 93.1
+        },
+        {
+          "start_s": 101.95,
+          "end_s": 104.05
+        },
+        {
+          "start_s": 106.0,
+          "end_s": 108.35
+        },
+        {
+          "start_s": 110.8,
+          "end_s": 113.95
+        },
+        {
+          "start_s": 116.1,
+          "end_s": 118.3
+        },
+        {
+          "start_s": 121.2,
+          "end_s": 124.3
+        },
+        {
+          "start_s": 139.55,
+          "end_s": 141.65
+        },
+        {
+          "start_s": 141.8,
+          "end_s": 144.15
+        },
+        {
+          "start_s": 146.6,
+          "end_s": 149.7
+        },
+        {
+          "start_s": 150.3,
+          "end_s": 157.85
+        },
+        {
+          "start_s": 158.05,
+          "end_s": 158.85
+        },
+        {
+          "start_s": 160.4,
+          "end_s": 171.25
+        },
+        {
+          "start_s": 172.8,
+          "end_s": 175.65
+        },
+        {
+          "start_s": 177.65,
+          "end_s": 178.5
+        },
+        {
+          "start_s": 189.55,
+          "end_s": 191.8
+        },
+        {
+          "start_s": 194.25,
+          "end_s": 196.5
+        },
+        {
+          "start_s": 197.45,
+          "end_s": 199.75
+        },
+        {
+          "start_s": 201.8,
+          "end_s": 205.0
+        },
+        {
+          "start_s": 209.6,
+          "end_s": 211.75
+        },
+        {
+          "start_s": 214.65,
+          "end_s": 217.5
+        },
+        {
+          "start_s": 227.85,
+          "end_s": 230.25
+        },
+        {
+          "start_s": 232.8,
+          "end_s": 236.05
+        },
+        {
+          "start_s": 238.85,
+          "end_s": 241.85
+        },
+        {
+          "start_s": 251.6,
+          "end_s": 253.15
+        },
+        {
+          "start_s": 253.25,
+          "end_s": 266.05
+        }
+      ]
+    },
+    {
+      "id": "fs-116663",
+      "path": "field-recording/fs-116663.wav",
+      "sha256": "62b9ab2e5512bf131565b2fd7d50cc60814c1dc52c1310ea76a02eef44a9eed0",
+      "origin": "field-recording",
+      "description": "A Parliament Of Tawny Owls.wav",
+      "tags": [
+        "freesound",
+        "owl",
+        "call"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Benboncan (Freesound)",
+        "source_url": "https://freesound.org/s/116663/"
+      },
+      "technical": {
+        "duration_s": 183.532,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -2.99,
+        "noise_floor_dbfs": -74.2,
+        "integrated_lufs": -19.4
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 1.05,
+          "end_s": 1.7
+        },
+        {
+          "start_s": 3.9,
+          "end_s": 4.5
+        },
+        {
+          "start_s": 11.0,
+          "end_s": 11.6
+        },
+        {
+          "start_s": 13.15,
+          "end_s": 13.75
+        },
+        {
+          "start_s": 15.95,
+          "end_s": 16.6
+        },
+        {
+          "start_s": 17.6,
+          "end_s": 19.35
+        },
+        {
+          "start_s": 19.6,
+          "end_s": 22.25
+        },
+        {
+          "start_s": 33.4,
+          "end_s": 34.1
+        },
+        {
+          "start_s": 37.2,
+          "end_s": 39.5
+        },
+        {
+          "start_s": 39.75,
+          "end_s": 42.35
+        },
+        {
+          "start_s": 47.6,
+          "end_s": 48.2
+        },
+        {
+          "start_s": 53.65,
+          "end_s": 54.5
+        },
+        {
+          "start_s": 55.6,
+          "end_s": 56.75
+        },
+        {
+          "start_s": 57.15,
+          "end_s": 57.95
+        },
+        {
+          "start_s": 91.85,
+          "end_s": 93.5
+        },
+        {
+          "start_s": 98.05,
+          "end_s": 99.5
+        },
+        {
+          "start_s": 105.75,
+          "end_s": 107.85
+        },
+        {
+          "start_s": 110.1,
+          "end_s": 110.75
+        },
+        {
+          "start_s": 114.05,
+          "end_s": 115.4
+        },
+        {
+          "start_s": 116.55,
+          "end_s": 118.65
+        },
+        {
+          "start_s": 123.25,
+          "end_s": 124.35
+        },
+        {
+          "start_s": 129.45,
+          "end_s": 130.2
+        },
+        {
+          "start_s": 131.15,
+          "end_s": 131.85
+        },
+        {
+          "start_s": 137.55,
+          "end_s": 138.45
+        },
+        {
+          "start_s": 138.6,
+          "end_s": 139.45
+        },
+        {
+          "start_s": 140.55,
+          "end_s": 141.4
+        },
+        {
+          "start_s": 141.5,
+          "end_s": 143.5
+        },
+        {
+          "start_s": 145.05,
+          "end_s": 145.9
+        },
+        {
+          "start_s": 147.25,
+          "end_s": 148.8
+        },
+        {
+          "start_s": 149.4,
+          "end_s": 150.25
+        },
+        {
+          "start_s": 151.6,
+          "end_s": 152.45
+        },
+        {
+          "start_s": 153.35,
+          "end_s": 154.3
+        },
+        {
+          "start_s": 155.35,
+          "end_s": 156.15
+        },
+        {
+          "start_s": 156.95,
+          "end_s": 158.15
+        },
+        {
+          "start_s": 161.1,
+          "end_s": 162.2
+        },
+        {
+          "start_s": 164.0,
+          "end_s": 164.7
+        },
+        {
+          "start_s": 166.85,
+          "end_s": 167.5
+        },
+        {
+          "start_s": 172.7,
+          "end_s": 174.15
+        }
+      ]
+    },
+    {
+      "id": "fs-688869",
+      "path": "field-recording/fs-688869.wav",
+      "sha256": "c4ceb2241a5a0a41db69902afa0a791f2eec318ff5acfb6237b1df941896b8a7",
+      "origin": "field-recording",
+      "description": "Tawny owl.wav",
+      "tags": [
+        "freesound",
+        "owl",
+        "call"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/688869/"
+      },
+      "technical": {
+        "duration_s": 22.617,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -21.0,
+        "noise_floor_dbfs": -58.3,
+        "integrated_lufs": -30.4
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 2.3,
+          "end_s": 3.6
+        },
+        {
+          "start_s": 7.35,
+          "end_s": 8.9
+        },
+        {
+          "start_s": 9.85,
+          "end_s": 10.45
+        },
+        {
+          "start_s": 14.45,
+          "end_s": 15.75
+        },
+        {
+          "start_s": 19.8,
+          "end_s": 21.25
+        }
+      ]
+    },
+    {
+      "id": "fs-867131",
+      "path": "field-recording/fs-867131.wav",
+      "sha256": "b02f87abb40b556181cd8b6f29064f26ef6e2cff4098b9e8d603286466d00547",
+      "origin": "field-recording",
+      "description": "Tawny Owl Calling at Night \u2013 02:30, Estonia",
+      "tags": [
+        "freesound",
+        "owl",
+        "call"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/867131/"
+      },
+      "technical": {
+        "duration_s": 24.627,
+        "sample_rate": 48000,
+        "channels": 1,
+        "channel_layout": "mono",
+        "bit_depth": 24,
+        "true_peak_dbtp": -24.44,
+        "noise_floor_dbfs": -62.4,
+        "integrated_lufs": -39.2
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 2.85,
+          "end_s": 3.7
+        },
+        {
+          "start_s": 6.05,
+          "end_s": 6.95
+        },
+        {
+          "start_s": 8.55,
+          "end_s": 9.45
+        },
+        {
+          "start_s": 11.6,
+          "end_s": 12.3
+        },
+        {
+          "start_s": 14.55,
+          "end_s": 15.4
+        },
+        {
+          "start_s": 17.65,
+          "end_s": 18.35
+        },
+        {
+          "start_s": 21.05,
+          "end_s": 21.9
+        }
+      ]
+    },
+    {
+      "id": "fs-573080",
+      "path": "field-recording/fs-573080.wav",
+      "sha256": "0e9babfbb018fb4d7e60fe54a48cb9d4ec926f245f0c4e111d2cee288629600d",
+      "origin": "field-recording",
+      "description": "Dawn Chorus Birdsong",
+      "tags": [
+        "freesound",
+        "birds",
+        "dawn-chorus",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/573080/"
+      },
+      "technical": {
+        "duration_s": 531.308,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -5.91,
+        "noise_floor_dbfs": -48.6,
+        "integrated_lufs": -23.1
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-341635",
+      "path": "field-recording/fs-341635.wav",
+      "sha256": "7a2eec6af56a11a145f50e9367ba7a86b3bafcad6a5c29589639adf04ef10aa8",
+      "origin": "field-recording",
+      "description": "20160325_01.bird.chorus.day.BP4025.wav",
+      "tags": [
+        "freesound",
+        "birds",
+        "chorus",
+        "country",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "dobroide (Freesound)",
+        "source_url": "https://freesound.org/s/341635/"
+      },
+      "technical": {
+        "duration_s": 484.989,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -5.69,
+        "noise_floor_dbfs": -38.8,
+        "integrated_lufs": -24.7
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-571473",
+      "path": "field-recording/fs-571473.flac",
+      "sha256": "ef677aba30c2b60203f4f66af6608d2ddcb0e93e5d1d760506070d39b4f48438",
+      "origin": "field-recording",
+      "description": "Woodland dawn chorus Stereo .flac",
+      "tags": [
+        "freesound",
+        "birds",
+        "dawn-chorus",
+        "woodland",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/571473/"
+      },
+      "technical": {
+        "duration_s": 440.15,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -0.99,
+        "noise_floor_dbfs": -39.0,
+        "integrated_lufs": -18.4
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      }
+    },
+    {
+      "id": "fs-70892",
+      "path": "field-recording/fs-70892.wav",
+      "sha256": "afb5304b41da19971e5b84df73a450e055245ed0d59b37c6fba2e27727494c9b",
+      "origin": "field-recording",
+      "description": "Blackbird.WAV",
+      "tags": [
+        "freesound",
+        "blackbird",
+        "turdus-merula",
+        "birdsong"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "inchadney (Freesound)",
+        "source_url": "https://freesound.org/s/70892/"
+      },
+      "technical": {
+        "duration_s": 1002.927,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -1.17,
+        "noise_floor_dbfs": -42.9,
+        "integrated_lufs": -16.8
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 5.75,
+          "end_s": 7.8
+        },
+        {
+          "start_s": 13.4,
+          "end_s": 14.7
+        },
+        {
+          "start_s": 19.6,
+          "end_s": 21.8
+        },
+        {
+          "start_s": 28.15,
+          "end_s": 28.9
+        },
+        {
+          "start_s": 29.1,
+          "end_s": 30.25
+        },
+        {
+          "start_s": 30.7,
+          "end_s": 32.2
+        },
+        {
+          "start_s": 36.4,
+          "end_s": 39.15
+        },
+        {
+          "start_s": 44.95,
+          "end_s": 46.0
+        },
+        {
+          "start_s": 46.3,
+          "end_s": 47.45
+        },
+        {
+          "start_s": 51.25,
+          "end_s": 52.7
+        },
+        {
+          "start_s": 57.45,
+          "end_s": 58.85
+        },
+        {
+          "start_s": 65.2,
+          "end_s": 66.25
+        },
+        {
+          "start_s": 66.6,
+          "end_s": 67.7
+        },
+        {
+          "start_s": 71.6,
+          "end_s": 72.95
+        },
+        {
+          "start_s": 73.15,
+          "end_s": 73.8
+        },
+        {
+          "start_s": 74.5,
+          "end_s": 75.6
+        },
+        {
+          "start_s": 80.6,
+          "end_s": 81.9
+        },
+        {
+          "start_s": 86.85,
+          "end_s": 89.0
+        },
+        {
+          "start_s": 94.9,
+          "end_s": 97.3
+        },
+        {
+          "start_s": 103.35,
+          "end_s": 105.6
+        },
+        {
+          "start_s": 109.75,
+          "end_s": 111.85
+        },
+        {
+          "start_s": 119.5,
+          "end_s": 120.95
+        },
+        {
+          "start_s": 129.15,
+          "end_s": 131.1
+        },
+        {
+          "start_s": 131.25,
+          "end_s": 132.75
+        },
+        {
+          "start_s": 140.1,
+          "end_s": 142.35
+        },
+        {
+          "start_s": 157.65,
+          "end_s": 159.6
+        },
+        {
+          "start_s": 163.1,
+          "end_s": 164.55
+        },
+        {
+          "start_s": 170.1,
+          "end_s": 171.8
+        },
+        {
+          "start_s": 178.7,
+          "end_s": 180.15
+        },
+        {
+          "start_s": 183.7,
+          "end_s": 185.2
+        },
+        {
+          "start_s": 200.1,
+          "end_s": 202.1
+        },
+        {
+          "start_s": 212.35,
+          "end_s": 213.75
+        },
+        {
+          "start_s": 214.05,
+          "end_s": 215.05
+        },
+        {
+          "start_s": 219.6,
+          "end_s": 220.95
+        },
+        {
+          "start_s": 224.8,
+          "end_s": 225.7
+        },
+        {
+          "start_s": 229.55,
+          "end_s": 230.7
+        },
+        {
+          "start_s": 237.9,
+          "end_s": 240.5
+        },
+        {
+          "start_s": 246.35,
+          "end_s": 247.15
+        },
+        {
+          "start_s": 247.45,
+          "end_s": 248.6
+        },
+        {
+          "start_s": 250.95,
+          "end_s": 252.15
+        },
+        {
+          "start_s": 266.6,
+          "end_s": 267.75
+        },
+        {
+          "start_s": 272.65,
+          "end_s": 274.45
+        },
+        {
+          "start_s": 278.1,
+          "end_s": 280.05
+        },
+        {
+          "start_s": 283.85,
+          "end_s": 285.25
+        },
+        {
+          "start_s": 289.5,
+          "end_s": 291.4
+        },
+        {
+          "start_s": 300.15,
+          "end_s": 302.4
+        },
+        {
+          "start_s": 307.35,
+          "end_s": 309.5
+        },
+        {
+          "start_s": 317.55,
+          "end_s": 319.0
+        },
+        {
+          "start_s": 325.9,
+          "end_s": 326.7
+        },
+        {
+          "start_s": 326.9,
+          "end_s": 327.85
+        },
+        {
+          "start_s": 353.05,
+          "end_s": 354.5
+        },
+        {
+          "start_s": 359.15,
+          "end_s": 361.0
+        },
+        {
+          "start_s": 380.9,
+          "end_s": 381.8
+        },
+        {
+          "start_s": 389.2,
+          "end_s": 391.55
+        },
+        {
+          "start_s": 398.75,
+          "end_s": 400.05
+        },
+        {
+          "start_s": 406.7,
+          "end_s": 407.65
+        },
+        {
+          "start_s": 416.2,
+          "end_s": 416.8
+        },
+        {
+          "start_s": 417.2,
+          "end_s": 417.85
+        },
+        {
+          "start_s": 420.5,
+          "end_s": 422.5
+        },
+        {
+          "start_s": 433.0,
+          "end_s": 434.05
+        },
+        {
+          "start_s": 435.55,
+          "end_s": 438.2
+        },
+        {
+          "start_s": 444.7,
+          "end_s": 446.85
+        },
+        {
+          "start_s": 450.8,
+          "end_s": 452.8
+        },
+        {
+          "start_s": 457.35,
+          "end_s": 458.85
+        },
+        {
+          "start_s": 463.7,
+          "end_s": 465.1
+        },
+        {
+          "start_s": 469.1,
+          "end_s": 471.8
+        },
+        {
+          "start_s": 474.8,
+          "end_s": 475.7
+        },
+        {
+          "start_s": 475.8,
+          "end_s": 476.95
+        },
+        {
+          "start_s": 480.45,
+          "end_s": 482.2
+        },
+        {
+          "start_s": 485.9,
+          "end_s": 487.75
+        },
+        {
+          "start_s": 491.3,
+          "end_s": 493.45
+        },
+        {
+          "start_s": 498.7,
+          "end_s": 500.2
+        },
+        {
+          "start_s": 504.1,
+          "end_s": 505.5
+        },
+        {
+          "start_s": 511.4,
+          "end_s": 513.4
+        },
+        {
+          "start_s": 516.7,
+          "end_s": 518.45
+        },
+        {
+          "start_s": 523.55,
+          "end_s": 524.7
+        },
+        {
+          "start_s": 530.3,
+          "end_s": 531.6
+        },
+        {
+          "start_s": 542.0,
+          "end_s": 543.35
+        },
+        {
+          "start_s": 543.8,
+          "end_s": 544.8
+        },
+        {
+          "start_s": 548.5,
+          "end_s": 549.85
+        },
+        {
+          "start_s": 556.65,
+          "end_s": 557.9
+        },
+        {
+          "start_s": 563.25,
+          "end_s": 565.15
+        },
+        {
+          "start_s": 569.95,
+          "end_s": 571.15
+        },
+        {
+          "start_s": 576.25,
+          "end_s": 578.05
+        },
+        {
+          "start_s": 583.55,
+          "end_s": 585.9
+        },
+        {
+          "start_s": 590.75,
+          "end_s": 592.25
+        },
+        {
+          "start_s": 596.85,
+          "end_s": 597.95
+        },
+        {
+          "start_s": 604.0,
+          "end_s": 607.2
+        },
+        {
+          "start_s": 611.3,
+          "end_s": 612.65
+        },
+        {
+          "start_s": 615.9,
+          "end_s": 617.8
+        },
+        {
+          "start_s": 622.7,
+          "end_s": 623.85
+        },
+        {
+          "start_s": 628.2,
+          "end_s": 630.45
+        },
+        {
+          "start_s": 636.35,
+          "end_s": 637.85
+        },
+        {
+          "start_s": 640.8,
+          "end_s": 642.2
+        },
+        {
+          "start_s": 646.8,
+          "end_s": 649.9
+        },
+        {
+          "start_s": 653.5,
+          "end_s": 655.0
+        },
+        {
+          "start_s": 657.9,
+          "end_s": 661.65
+        },
+        {
+          "start_s": 665.4,
+          "end_s": 667.65
+        },
+        {
+          "start_s": 671.7,
+          "end_s": 673.95
+        },
+        {
+          "start_s": 678.6,
+          "end_s": 681.2
+        },
+        {
+          "start_s": 684.65,
+          "end_s": 686.95
+        },
+        {
+          "start_s": 690.75,
+          "end_s": 692.75
+        },
+        {
+          "start_s": 694.2,
+          "end_s": 695.4
+        },
+        {
+          "start_s": 697.3,
+          "end_s": 698.7
+        },
+        {
+          "start_s": 702.35,
+          "end_s": 704.25
+        },
+        {
+          "start_s": 712.15,
+          "end_s": 714.45
+        },
+        {
+          "start_s": 717.2,
+          "end_s": 718.7
+        },
+        {
+          "start_s": 721.6,
+          "end_s": 723.4
+        },
+        {
+          "start_s": 726.7,
+          "end_s": 728.7
+        },
+        {
+          "start_s": 732.55,
+          "end_s": 734.5
+        },
+        {
+          "start_s": 739.2,
+          "end_s": 741.4
+        },
+        {
+          "start_s": 745.1,
+          "end_s": 746.25
+        },
+        {
+          "start_s": 747.8,
+          "end_s": 750.15
+        },
+        {
+          "start_s": 753.25,
+          "end_s": 755.6
+        },
+        {
+          "start_s": 761.5,
+          "end_s": 762.6
+        },
+        {
+          "start_s": 763.65,
+          "end_s": 765.1
+        },
+        {
+          "start_s": 769.9,
+          "end_s": 772.5
+        },
+        {
+          "start_s": 775.45,
+          "end_s": 777.2
+        },
+        {
+          "start_s": 780.45,
+          "end_s": 782.3
+        },
+        {
+          "start_s": 787.35,
+          "end_s": 789.65
+        },
+        {
+          "start_s": 792.8,
+          "end_s": 794.3
+        },
+        {
+          "start_s": 797.7,
+          "end_s": 800.4
+        },
+        {
+          "start_s": 804.65,
+          "end_s": 806.4
+        },
+        {
+          "start_s": 811.25,
+          "end_s": 813.3
+        },
+        {
+          "start_s": 815.4,
+          "end_s": 817.2
+        },
+        {
+          "start_s": 821.2,
+          "end_s": 823.1
+        },
+        {
+          "start_s": 826.6,
+          "end_s": 828.05
+        },
+        {
+          "start_s": 832.25,
+          "end_s": 833.8
+        },
+        {
+          "start_s": 836.85,
+          "end_s": 839.25
+        },
+        {
+          "start_s": 842.75,
+          "end_s": 844.85
+        },
+        {
+          "start_s": 849.15,
+          "end_s": 851.8
+        },
+        {
+          "start_s": 855.0,
+          "end_s": 856.15
+        },
+        {
+          "start_s": 859.25,
+          "end_s": 861.7
+        },
+        {
+          "start_s": 863.8,
+          "end_s": 866.2
+        },
+        {
+          "start_s": 870.75,
+          "end_s": 872.4
+        },
+        {
+          "start_s": 874.2,
+          "end_s": 876.3
+        },
+        {
+          "start_s": 879.65,
+          "end_s": 881.35
+        },
+        {
+          "start_s": 884.5,
+          "end_s": 885.7
+        },
+        {
+          "start_s": 887.0,
+          "end_s": 888.7
+        },
+        {
+          "start_s": 890.3,
+          "end_s": 891.75
+        },
+        {
+          "start_s": 894.5,
+          "end_s": 896.05
+        },
+        {
+          "start_s": 899.15,
+          "end_s": 900.7
+        },
+        {
+          "start_s": 905.45,
+          "end_s": 906.65
+        },
+        {
+          "start_s": 909.55,
+          "end_s": 911.7
+        },
+        {
+          "start_s": 915.3,
+          "end_s": 916.95
+        },
+        {
+          "start_s": 919.45,
+          "end_s": 921.0
+        },
+        {
+          "start_s": 923.85,
+          "end_s": 925.65
+        },
+        {
+          "start_s": 930.75,
+          "end_s": 933.2
+        },
+        {
+          "start_s": 937.1,
+          "end_s": 938.7
+        },
+        {
+          "start_s": 941.65,
+          "end_s": 944.1
+        },
+        {
+          "start_s": 948.1,
+          "end_s": 949.55
+        },
+        {
+          "start_s": 952.55,
+          "end_s": 954.95
+        },
+        {
+          "start_s": 957.8,
+          "end_s": 960.5
+        },
+        {
+          "start_s": 964.85,
+          "end_s": 966.65
+        },
+        {
+          "start_s": 969.25,
+          "end_s": 970.8
+        },
+        {
+          "start_s": 973.0,
+          "end_s": 975.05
+        },
+        {
+          "start_s": 978.75,
+          "end_s": 980.3
+        },
+        {
+          "start_s": 983.65,
+          "end_s": 984.6
+        },
+        {
+          "start_s": 988.45,
+          "end_s": 991.65
+        }
+      ]
+    },
+    {
+      "id": "fs-250863",
+      "path": "field-recording/fs-250863.wav",
+      "sha256": "89d6329ebad418504d3fa7f8561c74475392986ad48d781f028ac3407300f834",
+      "origin": "field-recording",
+      "description": "Laulurastas, laulu, kev\u00e4t / Song thrush singing early in the morning in the spring",
+      "tags": [
+        "freesound",
+        "song-thrush",
+        "turdus-philomelos",
+        "birdsong"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/250863/"
+      },
+      "technical": {
+        "duration_s": 70.118,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -2.3,
+        "noise_floor_dbfs": -58.4,
+        "integrated_lufs": -13.8
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 0.4,
+          "end_s": 1.75
+        },
+        {
+          "start_s": 2.05,
+          "end_s": 3.2
+        },
+        {
+          "start_s": 4.95,
+          "end_s": 7.0
+        },
+        {
+          "start_s": 8.1,
+          "end_s": 9.1
+        },
+        {
+          "start_s": 9.6,
+          "end_s": 10.55
+        },
+        {
+          "start_s": 11.05,
+          "end_s": 12.35
+        },
+        {
+          "start_s": 15.95,
+          "end_s": 17.2
+        },
+        {
+          "start_s": 17.45,
+          "end_s": 18.45
+        },
+        {
+          "start_s": 19.05,
+          "end_s": 20.15
+        },
+        {
+          "start_s": 22.5,
+          "end_s": 23.65
+        },
+        {
+          "start_s": 24.05,
+          "end_s": 26.2
+        },
+        {
+          "start_s": 26.6,
+          "end_s": 27.35
+        },
+        {
+          "start_s": 27.55,
+          "end_s": 28.5
+        },
+        {
+          "start_s": 30.35,
+          "end_s": 31.4
+        },
+        {
+          "start_s": 31.75,
+          "end_s": 32.85
+        },
+        {
+          "start_s": 34.25,
+          "end_s": 36.55
+        },
+        {
+          "start_s": 37.05,
+          "end_s": 39.05
+        },
+        {
+          "start_s": 39.75,
+          "end_s": 41.25
+        },
+        {
+          "start_s": 42.2,
+          "end_s": 43.2
+        },
+        {
+          "start_s": 44.55,
+          "end_s": 45.85
+        },
+        {
+          "start_s": 47.75,
+          "end_s": 49.25
+        },
+        {
+          "start_s": 50.35,
+          "end_s": 51.4
+        },
+        {
+          "start_s": 53.6,
+          "end_s": 54.25
+        },
+        {
+          "start_s": 54.55,
+          "end_s": 57.7
+        },
+        {
+          "start_s": 58.1,
+          "end_s": 59.1
+        },
+        {
+          "start_s": 60.35,
+          "end_s": 61.3
+        },
+        {
+          "start_s": 61.7,
+          "end_s": 62.7
+        },
+        {
+          "start_s": 65.0,
+          "end_s": 65.95
+        },
+        {
+          "start_s": 66.05,
+          "end_s": 68.75
+        }
+      ]
+    },
+    {
+      "id": "fs-57059",
+      "path": "field-recording/fs-57059.wav",
+      "sha256": "f10b832f0cc51a2539ab5a8c8a5ae2cae378c5f0d0999df7033b1b8d8640caf9",
+      "origin": "field-recording",
+      "description": "Wren in the evening.wav",
+      "tags": [
+        "freesound",
+        "wren",
+        "troglodytes-troglodytes",
+        "birdsong"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "inchadney (Freesound)",
+        "source_url": "https://freesound.org/s/57059/"
+      },
+      "technical": {
+        "duration_s": 559.556,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -9.32,
+        "noise_floor_dbfs": -55.1,
+        "integrated_lufs": -30.4
+      },
+      "quality": {
+        "issues": [],
+        "notes": "Segments pruned to the first 240 s (32 of 97) to keep the shipped region inside the Nature budget; the wren sings throughout."
+      },
+      "segments": [
+        {
+          "start_s": 4.3,
+          "end_s": 5.5
+        },
+        {
+          "start_s": 9.2,
+          "end_s": 14.8
+        },
+        {
+          "start_s": 25.65,
+          "end_s": 26.45
+        },
+        {
+          "start_s": 29.6,
+          "end_s": 33.7
+        },
+        {
+          "start_s": 36.45,
+          "end_s": 37.1
+        },
+        {
+          "start_s": 43.9,
+          "end_s": 44.65
+        },
+        {
+          "start_s": 44.75,
+          "end_s": 45.5
+        },
+        {
+          "start_s": 46.95,
+          "end_s": 47.7
+        },
+        {
+          "start_s": 52.95,
+          "end_s": 54.6
+        },
+        {
+          "start_s": 54.8,
+          "end_s": 55.7
+        },
+        {
+          "start_s": 80.4,
+          "end_s": 81.7
+        },
+        {
+          "start_s": 88.45,
+          "end_s": 89.75
+        },
+        {
+          "start_s": 92.85,
+          "end_s": 93.95
+        },
+        {
+          "start_s": 104.35,
+          "end_s": 104.95
+        },
+        {
+          "start_s": 105.4,
+          "end_s": 106.15
+        },
+        {
+          "start_s": 115.75,
+          "end_s": 116.55
+        },
+        {
+          "start_s": 116.8,
+          "end_s": 117.6
+        },
+        {
+          "start_s": 118.6,
+          "end_s": 119.65
+        },
+        {
+          "start_s": 120.25,
+          "end_s": 123.05
+        },
+        {
+          "start_s": 125.75,
+          "end_s": 126.4
+        },
+        {
+          "start_s": 134.05,
+          "end_s": 136.05
+        },
+        {
+          "start_s": 141.75,
+          "end_s": 143.25
+        },
+        {
+          "start_s": 144.0,
+          "end_s": 144.6
+        },
+        {
+          "start_s": 145.65,
+          "end_s": 146.3
+        },
+        {
+          "start_s": 147.05,
+          "end_s": 148.45
+        },
+        {
+          "start_s": 175.2,
+          "end_s": 175.95
+        },
+        {
+          "start_s": 179.25,
+          "end_s": 179.85
+        },
+        {
+          "start_s": 180.15,
+          "end_s": 180.95
+        },
+        {
+          "start_s": 181.1,
+          "end_s": 181.8
+        },
+        {
+          "start_s": 182.15,
+          "end_s": 182.8
+        },
+        {
+          "start_s": 183.05,
+          "end_s": 184.05
+        },
+        {
+          "start_s": 214.55,
+          "end_s": 215.2
+        }
+      ]
+    },
+    {
+      "id": "fs-243807",
+      "path": "field-recording/fs-243807.wav",
+      "sha256": "961ff2cb7e45446f578cc6dc1cd45f3e99ea5738fbbda67f47c763186c8eced5",
+      "origin": "field-recording",
+      "description": "Satakieli laulaa / Nightingale, song, thrush nightingale singing in the morning",
+      "tags": [
+        "freesound",
+        "nightingale",
+        "luscinia-luscinia",
+        "birdsong"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/243807/"
+      },
+      "technical": {
+        "duration_s": 163.65,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.37,
+        "noise_floor_dbfs": -52.3,
+        "integrated_lufs": -11.2
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 0.6,
+          "end_s": 5.75
+        },
+        {
+          "start_s": 7.4,
+          "end_s": 13.95
+        },
+        {
+          "start_s": 15.95,
+          "end_s": 31.0
+        },
+        {
+          "start_s": 32.7,
+          "end_s": 48.65
+        },
+        {
+          "start_s": 52.65,
+          "end_s": 76.55
+        },
+        {
+          "start_s": 79.55,
+          "end_s": 85.95
+        },
+        {
+          "start_s": 89.45,
+          "end_s": 95.25
+        },
+        {
+          "start_s": 96.35,
+          "end_s": 102.15
+        },
+        {
+          "start_s": 104.8,
+          "end_s": 111.5
+        },
+        {
+          "start_s": 113.0,
+          "end_s": 120.05
+        },
+        {
+          "start_s": 122.5,
+          "end_s": 134.1
+        },
+        {
+          "start_s": 139.1,
+          "end_s": 145.05
+        },
+        {
+          "start_s": 147.2,
+          "end_s": 162.6
+        }
+      ]
+    },
+    {
+      "id": "fs-40699",
+      "path": "field-recording/fs-40699.wav",
+      "sha256": "f7bf5459606c5d9225df4c705d38417d9c9a18447a1c72479abf71885b936254",
+      "origin": "field-recording",
+      "description": "campfire.wav",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/40699/"
+      },
+      "technical": {
+        "duration_s": 236.203,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.46,
+        "noise_floor_dbfs": -35.9,
+        "integrated_lufs": -33.2
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      }
+    },
+    {
+      "id": "fs-213803",
+      "path": "field-recording/fs-213803.aiff",
+      "sha256": "efe63740cc082da3791f3745d70caf21f92c89b0a2e9ce4c5786e55e4c76bf51",
+      "origin": "field-recording",
+      "description": "campfire in the woods front",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/213803/"
+      },
+      "technical": {
+        "duration_s": 419.501,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 1.0,
+        "noise_floor_dbfs": -57.5,
+        "integrated_lufs": -48.2
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      }
+    },
+    {
+      "id": "fs-809834",
+      "path": "field-recording/fs-809834.wav",
+      "sha256": "1b05752f53f5c0a0fd04d8eba9290bcffba12539d059f57930fab7e7d25a22c9",
+      "origin": "field-recording",
+      "description": "Camp fire #2",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "crackle"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/809834/"
+      },
+      "technical": {
+        "duration_s": 295.237,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 32,
+        "true_peak_dbtp": 1.02,
+        "noise_floor_dbfs": -63.3,
+        "integrated_lufs": -49.6
+      },
+      "quality": {
+        "issues": [
+          "wind-noise"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 10.9,
+          "end_s": 11.65
+        },
+        {
+          "start_s": 27.8,
+          "end_s": 28.65
+        },
+        {
+          "start_s": 42.95,
+          "end_s": 43.6
+        },
+        {
+          "start_s": 101.8,
+          "end_s": 102.55
+        },
+        {
+          "start_s": 292.55,
+          "end_s": 295.237
+        }
+      ]
+    },
+    {
+      "id": "fs-213804",
+      "path": "field-recording/fs-213804.aiff",
+      "sha256": "8f3ce71024529ee5844594e71dee35c76927954b70285dad50bdcf990fab11dd",
+      "origin": "field-recording",
+      "description": "campfire in the woods rear",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "crackle"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "CRAFTCREST.com (Freesound)",
+        "source_url": "https://freesound.org/s/213804/"
+      },
+      "technical": {
+        "duration_s": 419.501,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 5.29,
+        "noise_floor_dbfs": -53.0,
+        "integrated_lufs": -41.6
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 21.0,
+          "end_s": 23.95
+        },
+        {
+          "start_s": 25.1,
+          "end_s": 25.75
+        },
+        {
+          "start_s": 26.3,
+          "end_s": 27.8
+        },
+        {
+          "start_s": 28.7,
+          "end_s": 29.4
+        },
+        {
+          "start_s": 34.5,
+          "end_s": 35.8
+        },
+        {
+          "start_s": 98.45,
+          "end_s": 99.6
+        },
+        {
+          "start_s": 253.35,
+          "end_s": 254.1
+        },
+        {
+          "start_s": 259.1,
+          "end_s": 260.75
+        },
+        {
+          "start_s": 267.35,
+          "end_s": 267.95
+        },
+        {
+          "start_s": 285.4,
+          "end_s": 286.55
+        },
+        {
+          "start_s": 370.5,
+          "end_s": 371.75
+        }
+      ]
+    },
+    {
+      "id": "fs-299272",
+      "path": "field-recording/fs-299272.wav",
+      "sha256": "49abc89f6c68d63bd198d3ee94c53f0760e5ecffa9bea5d301926f31418d1acb",
+      "origin": "field-recording",
+      "description": "Nuotio lumilinnassa / Campfire in a snow castle, kindle with a match, burning, extinguish with snow",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "crackle"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/299272/"
+      },
+      "technical": {
+        "duration_s": 292.328,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.69,
+        "noise_floor_dbfs": -53.6,
+        "integrated_lufs": -32.6
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 1.1,
+          "end_s": 3.4
+        },
+        {
+          "start_s": 3.5,
+          "end_s": 7.05
+        },
+        {
+          "start_s": 7.15,
+          "end_s": 9.5
+        },
+        {
+          "start_s": 10.05,
+          "end_s": 11.05
+        },
+        {
+          "start_s": 14.7,
+          "end_s": 15.55
+        },
+        {
+          "start_s": 18.9,
+          "end_s": 19.9
+        },
+        {
+          "start_s": 21.3,
+          "end_s": 22.25
+        },
+        {
+          "start_s": 27.15,
+          "end_s": 28.9
+        },
+        {
+          "start_s": 29.0,
+          "end_s": 32.75
+        },
+        {
+          "start_s": 33.3,
+          "end_s": 49.4
+        },
+        {
+          "start_s": 49.5,
+          "end_s": 50.5
+        },
+        {
+          "start_s": 51.1,
+          "end_s": 51.8
+        },
+        {
+          "start_s": 51.95,
+          "end_s": 53.5
+        },
+        {
+          "start_s": 53.8,
+          "end_s": 55.6
+        },
+        {
+          "start_s": 55.9,
+          "end_s": 58.4
+        },
+        {
+          "start_s": 58.5,
+          "end_s": 123.3
+        },
+        {
+          "start_s": 123.45,
+          "end_s": 137.25
+        },
+        {
+          "start_s": 137.45,
+          "end_s": 142.6
+        },
+        {
+          "start_s": 143.35,
+          "end_s": 161.5
+        },
+        {
+          "start_s": 161.75,
+          "end_s": 163.95
+        },
+        {
+          "start_s": 164.05,
+          "end_s": 225.05
+        },
+        {
+          "start_s": 225.2,
+          "end_s": 226.3
+        },
+        {
+          "start_s": 226.4,
+          "end_s": 229.7
+        },
+        {
+          "start_s": 230.0,
+          "end_s": 230.7
+        },
+        {
+          "start_s": 233.4,
+          "end_s": 234.75
+        },
+        {
+          "start_s": 235.45,
+          "end_s": 249.1
+        },
+        {
+          "start_s": 249.3,
+          "end_s": 251.1
+        },
+        {
+          "start_s": 251.3,
+          "end_s": 254.8
+        },
+        {
+          "start_s": 255.1,
+          "end_s": 256.25
+        },
+        {
+          "start_s": 260.75,
+          "end_s": 261.55
+        },
+        {
+          "start_s": 270.05,
+          "end_s": 270.75
+        },
+        {
+          "start_s": 271.05,
+          "end_s": 271.65
+        },
+        {
+          "start_s": 273.65,
+          "end_s": 274.55
+        },
+        {
+          "start_s": 283.7,
+          "end_s": 284.85
+        }
+      ]
+    },
+    {
+      "id": "fs-637524",
+      "path": "field-recording/fs-637524.flac",
+      "sha256": "56c6325a24fef6a0ae1766f49ed6e8b1580fddaee52c8a583d7914da739fd466",
+      "origin": "field-recording",
+      "description": "fire small campfire thin roasting sizzle under pot +deep air tone OR lowcut for sparkler.flac",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "crackle"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/637524/"
+      },
+      "technical": {
+        "duration_s": 233.854,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -10.09,
+        "noise_floor_dbfs": -50.9,
+        "integrated_lufs": -41.5
+      },
+      "quality": {
+        "issues": [
+          "wind-noise"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 78.25,
+          "end_s": 79.75
+        }
+      ]
+    },
+    {
+      "id": "fs-350594",
+      "path": "field-recording/fs-350594.wav",
+      "sha256": "11a94f55d02bf286644e462e73d72ccee6c9b7f9797e5f102e7eb76b26821d20",
+      "origin": "field-recording",
+      "description": "Punarinta, laulu / Robin, redbreast, clear song, singing in a quiet environment, parabolic mic (Erithacus rubecula)",
+      "tags": [
+        "freesound",
+        "robin",
+        "erithacus-rubecula",
+        "birdsong"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/350594/"
+      },
+      "technical": {
+        "duration_s": 169.568,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.35,
+        "noise_floor_dbfs": -63.0,
+        "integrated_lufs": -13.3
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 0.5,
+          "end_s": 2.45
+        },
+        {
+          "start_s": 7.35,
+          "end_s": 10.8
+        },
+        {
+          "start_s": 15.65,
+          "end_s": 18.8
+        },
+        {
+          "start_s": 24.15,
+          "end_s": 27.55
+        },
+        {
+          "start_s": 31.15,
+          "end_s": 35.0
+        },
+        {
+          "start_s": 40.3,
+          "end_s": 43.9
+        },
+        {
+          "start_s": 47.95,
+          "end_s": 52.1
+        },
+        {
+          "start_s": 56.0,
+          "end_s": 58.9
+        },
+        {
+          "start_s": 63.5,
+          "end_s": 66.2
+        },
+        {
+          "start_s": 69.7,
+          "end_s": 72.5
+        },
+        {
+          "start_s": 76.55,
+          "end_s": 80.45
+        },
+        {
+          "start_s": 84.85,
+          "end_s": 86.9
+        },
+        {
+          "start_s": 89.4,
+          "end_s": 91.1
+        },
+        {
+          "start_s": 94.7,
+          "end_s": 97.9
+        },
+        {
+          "start_s": 101.7,
+          "end_s": 104.45
+        },
+        {
+          "start_s": 109.15,
+          "end_s": 112.45
+        },
+        {
+          "start_s": 118.6,
+          "end_s": 121.3
+        },
+        {
+          "start_s": 124.8,
+          "end_s": 127.6
+        },
+        {
+          "start_s": 131.8,
+          "end_s": 135.55
+        },
+        {
+          "start_s": 139.95,
+          "end_s": 142.0
+        },
+        {
+          "start_s": 144.5,
+          "end_s": 146.2
+        },
+        {
+          "start_s": 150.45,
+          "end_s": 153.65
+        },
+        {
+          "start_s": 157.45,
+          "end_s": 160.2
+        },
+        {
+          "start_s": 164.9,
+          "end_s": 168.2
+        }
+      ]
+    },
+    {
+      "id": "fs-771263",
+      "path": "field-recording/fs-771263.wav",
+      "sha256": "06299354638ac07ea0563f4238c34b8353ab7002533d66bb267478e74ca07e9c",
+      "origin": "field-recording",
+      "description": "MidsummerBlackbirdHiRateBitDepth",
+      "tags": [
+        "freesound",
+        "blackbird",
+        "turdus-merula",
+        "birdsong"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/771263/"
+      },
+      "technical": {
+        "duration_s": 104.148,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.62,
+        "noise_floor_dbfs": -80.7,
+        "integrated_lufs": -14.0
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 0.55,
+          "end_s": 3.9
+        },
+        {
+          "start_s": 7.4,
+          "end_s": 10.25
+        },
+        {
+          "start_s": 13.0,
+          "end_s": 15.5
+        },
+        {
+          "start_s": 19.75,
+          "end_s": 22.55
+        },
+        {
+          "start_s": 28.3,
+          "end_s": 30.9
+        },
+        {
+          "start_s": 35.1,
+          "end_s": 38.05
+        },
+        {
+          "start_s": 42.25,
+          "end_s": 45.35
+        },
+        {
+          "start_s": 49.55,
+          "end_s": 54.75
+        },
+        {
+          "start_s": 59.0,
+          "end_s": 61.55
+        },
+        {
+          "start_s": 64.45,
+          "end_s": 68.4
+        },
+        {
+          "start_s": 70.3,
+          "end_s": 72.95
+        },
+        {
+          "start_s": 79.1,
+          "end_s": 82.5
+        },
+        {
+          "start_s": 89.05,
+          "end_s": 92.2
+        },
+        {
+          "start_s": 97.45,
+          "end_s": 100.55
+        }
+      ]
+    },
+    {
+      "id": "fs-26975",
+      "path": "field-recording/fs-26975.wav",
+      "sha256": "874b4edbe61f8da2f52203674beff27a4d0542f4f3bae534866b51ee5374c256",
+      "origin": "field-recording",
+      "description": "Blackbird.WAV",
+      "tags": [
+        "freesound",
+        "blackbird",
+        "turdus-merula",
+        "birdsong"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "inchadney (Freesound)",
+        "source_url": "https://freesound.org/s/26975/"
+      },
+      "technical": {
+        "duration_s": 619.52,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -10.11,
+        "noise_floor_dbfs": -45.3,
+        "integrated_lufs": -35.8
+      },
+      "quality": {
+        "issues": [
+          "wind-noise"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 439.8,
+          "end_s": 440.5
+        },
+        {
+          "start_s": 550.1,
+          "end_s": 551.45
+        },
+        {
+          "start_s": 552.15,
+          "end_s": 553.05
+        },
+        {
+          "start_s": 561.05,
+          "end_s": 561.75
+        },
+        {
+          "start_s": 565.55,
+          "end_s": 566.4
+        },
+        {
+          "start_s": 572.3,
+          "end_s": 573.05
+        },
+        {
+          "start_s": 574.8,
+          "end_s": 576.05
+        },
+        {
+          "start_s": 578.2,
+          "end_s": 579.2
+        },
+        {
+          "start_s": 580.15,
+          "end_s": 581.2
+        },
+        {
+          "start_s": 582.9,
+          "end_s": 584.7
+        },
+        {
+          "start_s": 585.45,
+          "end_s": 586.1
+        },
+        {
+          "start_s": 586.4,
+          "end_s": 587.8
+        },
+        {
+          "start_s": 588.35,
+          "end_s": 590.4
+        },
+        {
+          "start_s": 590.8,
+          "end_s": 592.15
+        },
+        {
+          "start_s": 592.45,
+          "end_s": 594.35
+        },
+        {
+          "start_s": 594.95,
+          "end_s": 595.75
+        },
+        {
+          "start_s": 596.4,
+          "end_s": 597.55
+        },
+        {
+          "start_s": 597.95,
+          "end_s": 599.25
+        },
+        {
+          "start_s": 600.45,
+          "end_s": 601.75
+        },
+        {
+          "start_s": 602.65,
+          "end_s": 604.2
+        },
+        {
+          "start_s": 605.3,
+          "end_s": 606.3
+        },
+        {
+          "start_s": 609.4,
+          "end_s": 610.2
+        }
+      ]
+    },
+    {
+      "id": "fs-299266",
+      "path": "field-recording/fs-299266.wav",
+      "sha256": "1faeadcf0a8f1ec6ca94f9ae6414e0052056dbc8ea84957a7ec54c711d975348",
+      "origin": "field-recording",
+      "description": "Nuotio, sytytys, palaa / Campfire, kindle with a match, burning, flames humming, some cracking, close sound",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/299266/"
+      },
+      "technical": {
+        "duration_s": 206.245,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": 0.47,
+        "noise_floor_dbfs": -40.6,
+        "integrated_lufs": -32.4
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      }
+    },
+    {
+      "id": "fs-620007",
+      "path": "field-recording/fs-620007.wav",
+      "sha256": "78e67844d7fcf8762847609308ea37c192969049993359963895340a529d0449",
+      "origin": "field-recording",
+      "description": "Wood_Firestove.wav",
+      "tags": [
+        "freesound",
+        "woodstove",
+        "fire",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/620007/"
+      },
+      "technical": {
+        "duration_s": 307.233,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 32,
+        "true_peak_dbtp": 1.11,
+        "noise_floor_dbfs": -60.0,
+        "integrated_lufs": -31.8
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-347706",
+      "path": "field-recording/fs-347706.wav",
+      "sha256": "eedc1842ec4de244c75123aeb8779d76f481f41d8ddfecf4100bfc29cde146a0",
+      "origin": "field-recording",
+      "description": "Fire.wav",
+      "tags": [
+        "freesound",
+        "campfire",
+        "fire",
+        "bed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "TheBoatman (Freesound)",
+        "source_url": "https://freesound.org/s/347706/"
+      },
+      "technical": {
+        "duration_s": 180.993,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -2.29,
+        "noise_floor_dbfs": -45.6,
+        "integrated_lufs": -37.0
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      }
+    },
+    {
+      "id": "wren-first215",
+      "path": "field-recording/wren-first215.wav",
+      "sha256": "ce6bb3867ef4b5abd30d8a4cd34efe95b97f931bf4b653944d270661a2bddc5b",
+      "origin": "field-recording",
+      "description": "Wren in the evening, first 215.2 s: a trim of fs-57059 for AURA's Nature download budget",
+      "tags": [
+        "wren",
+        "troglodytes-troglodytes",
+        "birdsong",
+        "trimmed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "inchadney (Freesound)",
+        "source_url": "https://freesound.org/s/57059/"
+      },
+      "technical": {
+        "duration_s": 215.2,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -9.32,
+        "noise_floor_dbfs": -55.6,
+        "integrated_lufs": -27.5
+      },
+      "quality": {
+        "issues": []
+      },
+      "species": "Troglodytes troglodytes",
+      "segments": [
+        {
+          "start_s": 3.9,
+          "end_s": 5.65
+        },
+        {
+          "start_s": 9.2,
+          "end_s": 14.8
+        },
+        {
+          "start_s": 25.65,
+          "end_s": 26.45
+        },
+        {
+          "start_s": 29.6,
+          "end_s": 33.7
+        },
+        {
+          "start_s": 36.45,
+          "end_s": 37.1
+        },
+        {
+          "start_s": 43.35,
+          "end_s": 44.65
+        },
+        {
+          "start_s": 44.75,
+          "end_s": 45.5
+        },
+        {
+          "start_s": 46.95,
+          "end_s": 47.7
+        },
+        {
+          "start_s": 50.05,
+          "end_s": 50.75
+        },
+        {
+          "start_s": 52.95,
+          "end_s": 54.65
+        },
+        {
+          "start_s": 54.8,
+          "end_s": 55.7
+        },
+        {
+          "start_s": 72.55,
+          "end_s": 73.2
+        },
+        {
+          "start_s": 80.4,
+          "end_s": 81.7
+        },
+        {
+          "start_s": 88.45,
+          "end_s": 89.75
+        },
+        {
+          "start_s": 92.85,
+          "end_s": 93.95
+        },
+        {
+          "start_s": 104.35,
+          "end_s": 104.95
+        },
+        {
+          "start_s": 105.4,
+          "end_s": 106.15
+        },
+        {
+          "start_s": 115.75,
+          "end_s": 116.6
+        },
+        {
+          "start_s": 116.8,
+          "end_s": 117.65
+        },
+        {
+          "start_s": 118.6,
+          "end_s": 119.65
+        },
+        {
+          "start_s": 120.25,
+          "end_s": 123.05
+        },
+        {
+          "start_s": 125.75,
+          "end_s": 126.4
+        },
+        {
+          "start_s": 134.05,
+          "end_s": 136.05
+        },
+        {
+          "start_s": 141.75,
+          "end_s": 143.25
+        },
+        {
+          "start_s": 144.0,
+          "end_s": 144.6
+        },
+        {
+          "start_s": 145.65,
+          "end_s": 146.4
+        },
+        {
+          "start_s": 147.05,
+          "end_s": 148.55
+        },
+        {
+          "start_s": 173.5,
+          "end_s": 174.1
+        },
+        {
+          "start_s": 175.2,
+          "end_s": 175.95
+        },
+        {
+          "start_s": 176.2,
+          "end_s": 176.85
+        },
+        {
+          "start_s": 179.25,
+          "end_s": 179.9
+        },
+        {
+          "start_s": 180.15,
+          "end_s": 180.95
+        },
+        {
+          "start_s": 181.1,
+          "end_s": 181.8
+        },
+        {
+          "start_s": 182.15,
+          "end_s": 182.8
+        },
+        {
+          "start_s": 183.05,
+          "end_s": 184.05
+        },
+        {
+          "start_s": 186.0,
+          "end_s": 186.6
+        },
+        {
+          "start_s": 213.95,
+          "end_s": 215.2
+        }
+      ]
     }
   ]
 }

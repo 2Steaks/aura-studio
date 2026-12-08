@@ -1,0 +1,91 @@
+{
+  "id": "ab-015",
+  "title": "Soundscape listening test #15",
+  "intro": "AURA's 'birds' cell played two ways through AURA itself, in Relax: as it is now (synthesised birds), and as a dawn chorus from real recordings. About 30 seconds per clip, level-matched, in random order, lossless. Headphones if you can.",
+  "clip_seconds": 30,
+  "clip_format": "flac",
+  "loudness_lufs": -23,
+  "seed": 15,
+  "trials": [
+    {
+      "id": "birds-1-1",
+      "kind": "prefer",
+      "question": "Which sounds more like real birds at dawn?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 20 s",
+        "file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
+        "start_s": 20
+      },
+      "b": {
+        "label": "AURA birds, synthesised (ADR 0021), seed 1, 20 s",
+        "file": "../aura/renders/nature-ab-birds-synthesised-seed-1.wav",
+        "start_s": 20
+      }
+    },
+    {
+      "id": "birds-1-2",
+      "kind": "prefer",
+      "question": "Which sounds more like real birds at dawn?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-birds-recorded-seed-1.wav",
+        "start_s": 100
+      },
+      "b": {
+        "label": "AURA birds, synthesised (ADR 0021), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-birds-synthesised-seed-1.wav",
+        "start_s": 100
+      }
+    },
+    {
+      "id": "birds-2-1",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 30 s",
+        "file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
+        "start_s": 30
+      },
+      "b": {
+        "label": "AURA birds, synthesised (ADR 0021), seed 2, 30 s",
+        "file": "../aura/renders/nature-ab-birds-synthesised-seed-2.wav",
+        "start_s": 30
+      }
+    },
+    {
+      "id": "birds-2-2",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA birds, recorded (nature-birds rev 1), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-birds-recorded-seed-2.wav",
+        "start_s": 110
+      },
+      "b": {
+        "label": "AURA birds, synthesised (ADR 0021), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-birds-synthesised-seed-2.wav",
+        "start_s": 110
+      }
+    }
+  ]
+}
