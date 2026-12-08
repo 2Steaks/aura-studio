@@ -1331,7 +1331,7 @@
       "path": "field-recording/fs-326444.ogg",
       "sha256": "11ae68a260f110063f989d2991bf544962d1a2fb2128c33601f69e2ab50c9de7",
       "origin": "field-recording",
-      "description": "Metsä, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
+      "description": "Mets\u00e4, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
       "tags": [
         "after-rain",
         "ambience",
@@ -3135,6 +3135,963 @@
       "quality": {
         "issues": [],
         "notes": "Freesound original, downloaded 2026-12-07 for nature-wind. Whole take (strong wind in deciduous woodland, NT4 in a blimp, 96 kHz): gusts swing 10 s levels -32 to -20 dB, PLR up to 17 dB, <150 Hz 9-19%."
+      }
+    },
+    {
+      "id": "fs-796529",
+      "path": "field-recording/fs-796529.wav",
+      "sha256": "8e854e90f5d4d37bca0494d0d4c0f096e5f66424cf10d368b0435ed5b12f4d8a",
+      "origin": "field-recording",
+      "description": "Dry storm thunders",
+      "tags": [
+        "freesound",
+        "thunder",
+        "rolls",
+        "dry",
+        "storm"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/796529/"
+      },
+      "technical": {
+        "duration_s": 228.854,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -3.04,
+        "noise_floor_dbfs": -46.3,
+        "integrated_lufs": -31.0
+      },
+      "quality": {
+        "issues": [
+          "hum"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 8.15,
+          "end_s": 8.95
+        },
+        {
+          "start_s": 13.25,
+          "end_s": 23.35
+        },
+        {
+          "start_s": 26.65,
+          "end_s": 27.5
+        },
+        {
+          "start_s": 34.3,
+          "end_s": 38.85
+        },
+        {
+          "start_s": 39.95,
+          "end_s": 40.65
+        },
+        {
+          "start_s": 41.25,
+          "end_s": 42.35
+        },
+        {
+          "start_s": 42.65,
+          "end_s": 43.65
+        },
+        {
+          "start_s": 48.05,
+          "end_s": 52.25
+        },
+        {
+          "start_s": 53.55,
+          "end_s": 59.75
+        },
+        {
+          "start_s": 59.95,
+          "end_s": 60.9
+        },
+        {
+          "start_s": 71.65,
+          "end_s": 73.3
+        },
+        {
+          "start_s": 113.15,
+          "end_s": 115.45
+        },
+        {
+          "start_s": 117.5,
+          "end_s": 129.2
+        },
+        {
+          "start_s": 146.5,
+          "end_s": 147.7
+        },
+        {
+          "start_s": 162.7,
+          "end_s": 164.15
+        },
+        {
+          "start_s": 164.9,
+          "end_s": 165.55
+        },
+        {
+          "start_s": 165.7,
+          "end_s": 166.35
+        },
+        {
+          "start_s": 168.1,
+          "end_s": 173.25
+        },
+        {
+          "start_s": 179.65,
+          "end_s": 181.4
+        },
+        {
+          "start_s": 184.05,
+          "end_s": 185.0
+        },
+        {
+          "start_s": 189.2,
+          "end_s": 190.0
+        },
+        {
+          "start_s": 195.0,
+          "end_s": 195.9
+        },
+        {
+          "start_s": 196.0,
+          "end_s": 197.3
+        },
+        {
+          "start_s": 199.05,
+          "end_s": 200.0
+        },
+        {
+          "start_s": 202.95,
+          "end_s": 207.8
+        },
+        {
+          "start_s": 217.05,
+          "end_s": 217.9
+        },
+        {
+          "start_s": 223.2,
+          "end_s": 224.0
+        }
+      ]
+    },
+    {
+      "id": "fs-858322",
+      "path": "field-recording/fs-858322.wav",
+      "sha256": "cb827ebfa54fbd8dbf0ed60eaa9a68072120577d9495d55e457b3f613452599a",
+      "origin": "field-recording",
+      "description": "Distant Thunder Ambiance",
+      "tags": [
+        "freesound",
+        "thunder",
+        "rolls",
+        "distant"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Robo9418 (Freesound)",
+        "source_url": "https://freesound.org/s/858322/"
+      },
+      "technical": {
+        "duration_s": 312.0,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.09,
+        "noise_floor_dbfs": -47.9,
+        "integrated_lufs": -25.9
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 6.75,
+          "end_s": 11.85
+        },
+        {
+          "start_s": 12.3,
+          "end_s": 27.8
+        },
+        {
+          "start_s": 29.15,
+          "end_s": 31.65
+        },
+        {
+          "start_s": 35.35,
+          "end_s": 35.95
+        },
+        {
+          "start_s": 37.9,
+          "end_s": 41.9
+        },
+        {
+          "start_s": 42.7,
+          "end_s": 43.55
+        },
+        {
+          "start_s": 45.0,
+          "end_s": 45.85
+        },
+        {
+          "start_s": 46.8,
+          "end_s": 61.4
+        },
+        {
+          "start_s": 61.5,
+          "end_s": 64.5
+        },
+        {
+          "start_s": 65.15,
+          "end_s": 66.15
+        },
+        {
+          "start_s": 66.3,
+          "end_s": 67.05
+        },
+        {
+          "start_s": 67.35,
+          "end_s": 74.5
+        },
+        {
+          "start_s": 78.0,
+          "end_s": 79.95
+        },
+        {
+          "start_s": 83.85,
+          "end_s": 90.1
+        },
+        {
+          "start_s": 90.2,
+          "end_s": 92.95
+        },
+        {
+          "start_s": 93.8,
+          "end_s": 95.7
+        },
+        {
+          "start_s": 96.0,
+          "end_s": 99.05
+        },
+        {
+          "start_s": 104.0,
+          "end_s": 105.25
+        },
+        {
+          "start_s": 111.4,
+          "end_s": 112.2
+        },
+        {
+          "start_s": 113.2,
+          "end_s": 125.0
+        },
+        {
+          "start_s": 143.0,
+          "end_s": 144.0
+        },
+        {
+          "start_s": 151.05,
+          "end_s": 152.45
+        },
+        {
+          "start_s": 158.95,
+          "end_s": 163.7
+        },
+        {
+          "start_s": 163.8,
+          "end_s": 170.15
+        },
+        {
+          "start_s": 187.3,
+          "end_s": 196.85
+        },
+        {
+          "start_s": 197.75,
+          "end_s": 198.35
+        },
+        {
+          "start_s": 198.75,
+          "end_s": 199.45
+        },
+        {
+          "start_s": 200.7,
+          "end_s": 204.0
+        },
+        {
+          "start_s": 204.75,
+          "end_s": 205.8
+        },
+        {
+          "start_s": 211.05,
+          "end_s": 211.75
+        },
+        {
+          "start_s": 212.1,
+          "end_s": 213.75
+        },
+        {
+          "start_s": 214.45,
+          "end_s": 215.3
+        },
+        {
+          "start_s": 228.8,
+          "end_s": 237.1
+        },
+        {
+          "start_s": 238.95,
+          "end_s": 240.35
+        },
+        {
+          "start_s": 243.6,
+          "end_s": 248.7
+        },
+        {
+          "start_s": 249.6,
+          "end_s": 250.55
+        },
+        {
+          "start_s": 254.6,
+          "end_s": 255.45
+        },
+        {
+          "start_s": 256.7,
+          "end_s": 259.75
+        },
+        {
+          "start_s": 264.3,
+          "end_s": 265.25
+        },
+        {
+          "start_s": 271.8,
+          "end_s": 280.15
+        },
+        {
+          "start_s": 280.95,
+          "end_s": 288.4
+        },
+        {
+          "start_s": 288.55,
+          "end_s": 289.2
+        },
+        {
+          "start_s": 289.95,
+          "end_s": 291.65
+        },
+        {
+          "start_s": 291.75,
+          "end_s": 293.45
+        },
+        {
+          "start_s": 294.25,
+          "end_s": 295.75
+        },
+        {
+          "start_s": 296.15,
+          "end_s": 297.25
+        },
+        {
+          "start_s": 305.7,
+          "end_s": 306.75
+        }
+      ]
+    },
+    {
+      "id": "fs-361401",
+      "path": "field-recording/fs-361401.wav",
+      "sha256": "e2e1e870fa5302924154722bac31c79dfaab905ba08f6176851412498ea95f97",
+      "origin": "field-recording",
+      "description": "Distant Thunder",
+      "tags": [
+        "freesound",
+        "thunder",
+        "rolls",
+        "distant"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/361401/"
+      },
+      "technical": {
+        "duration_s": 427.342,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -11.99,
+        "noise_floor_dbfs": -62.8,
+        "integrated_lufs": -41.4
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      },
+      "segments": [
+        {
+          "start_s": 4.05,
+          "end_s": 8.55
+        },
+        {
+          "start_s": 9.0,
+          "end_s": 12.45
+        },
+        {
+          "start_s": 12.6,
+          "end_s": 13.7
+        },
+        {
+          "start_s": 14.0,
+          "end_s": 16.1
+        },
+        {
+          "start_s": 16.35,
+          "end_s": 24.95
+        },
+        {
+          "start_s": 25.15,
+          "end_s": 27.85
+        },
+        {
+          "start_s": 48.65,
+          "end_s": 49.45
+        },
+        {
+          "start_s": 52.45,
+          "end_s": 54.05
+        },
+        {
+          "start_s": 62.25,
+          "end_s": 64.9
+        },
+        {
+          "start_s": 65.0,
+          "end_s": 68.25
+        },
+        {
+          "start_s": 91.85,
+          "end_s": 112.35
+        },
+        {
+          "start_s": 113.2,
+          "end_s": 117.1
+        },
+        {
+          "start_s": 117.25,
+          "end_s": 136.15
+        },
+        {
+          "start_s": 136.5,
+          "end_s": 143.15
+        },
+        {
+          "start_s": 143.75,
+          "end_s": 146.7
+        },
+        {
+          "start_s": 148.4,
+          "end_s": 156.45
+        },
+        {
+          "start_s": 157.45,
+          "end_s": 158.65
+        },
+        {
+          "start_s": 159.45,
+          "end_s": 161.4
+        },
+        {
+          "start_s": 161.5,
+          "end_s": 166.85
+        },
+        {
+          "start_s": 169.85,
+          "end_s": 170.65
+        },
+        {
+          "start_s": 170.95,
+          "end_s": 171.9
+        },
+        {
+          "start_s": 176.75,
+          "end_s": 178.9
+        },
+        {
+          "start_s": 179.45,
+          "end_s": 188.05
+        },
+        {
+          "start_s": 188.9,
+          "end_s": 198.95
+        },
+        {
+          "start_s": 224.95,
+          "end_s": 226.4
+        },
+        {
+          "start_s": 231.25,
+          "end_s": 300.0
+        },
+        {
+          "start_s": 304.9,
+          "end_s": 306.35
+        },
+        {
+          "start_s": 317.9,
+          "end_s": 378.4
+        },
+        {
+          "start_s": 379.05,
+          "end_s": 380.1
+        },
+        {
+          "start_s": 380.45,
+          "end_s": 381.75
+        },
+        {
+          "start_s": 382.1,
+          "end_s": 391.8
+        },
+        {
+          "start_s": 392.55,
+          "end_s": 395.8
+        },
+        {
+          "start_s": 395.95,
+          "end_s": 399.55
+        },
+        {
+          "start_s": 402.3,
+          "end_s": 405.7
+        },
+        {
+          "start_s": 406.05,
+          "end_s": 407.15
+        },
+        {
+          "start_s": 407.55,
+          "end_s": 408.25
+        },
+        {
+          "start_s": 409.2,
+          "end_s": 418.35
+        }
+      ]
+    },
+    {
+      "id": "fs-573669",
+      "path": "field-recording/fs-573669.wav",
+      "sha256": "a5b057772ec9c3f17e5cc669c570cc87158acbd8b08569427bfd9ff79b414516",
+      "origin": "field-recording",
+      "description": "Thunder, distant rolling, med, noisy, 01.wav",
+      "tags": [
+        "freesound",
+        "thunder",
+        "rolls",
+        "distant",
+        "dry"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/573669/"
+      },
+      "technical": {
+        "duration_s": 267.264,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -0.12,
+        "noise_floor_dbfs": -45.3,
+        "integrated_lufs": -26.1
+      },
+      "quality": {
+        "issues": []
+      },
+      "segments": [
+        {
+          "start_s": 1.15,
+          "end_s": 5.1
+        },
+        {
+          "start_s": 5.35,
+          "end_s": 6.75
+        },
+        {
+          "start_s": 9.75,
+          "end_s": 16.05
+        },
+        {
+          "start_s": 19.95,
+          "end_s": 22.35
+        },
+        {
+          "start_s": 30.2,
+          "end_s": 34.9
+        },
+        {
+          "start_s": 35.2,
+          "end_s": 39.0
+        },
+        {
+          "start_s": 39.4,
+          "end_s": 40.65
+        },
+        {
+          "start_s": 47.45,
+          "end_s": 49.75
+        },
+        {
+          "start_s": 57.0,
+          "end_s": 58.5
+        },
+        {
+          "start_s": 67.3,
+          "end_s": 70.25
+        },
+        {
+          "start_s": 70.8,
+          "end_s": 71.7
+        },
+        {
+          "start_s": 74.25,
+          "end_s": 76.4
+        },
+        {
+          "start_s": 76.5,
+          "end_s": 77.15
+        },
+        {
+          "start_s": 77.85,
+          "end_s": 78.55
+        },
+        {
+          "start_s": 78.75,
+          "end_s": 80.1
+        },
+        {
+          "start_s": 91.4,
+          "end_s": 94.85
+        },
+        {
+          "start_s": 95.1,
+          "end_s": 97.05
+        },
+        {
+          "start_s": 107.9,
+          "end_s": 112.1
+        },
+        {
+          "start_s": 112.3,
+          "end_s": 113.9
+        },
+        {
+          "start_s": 115.0,
+          "end_s": 115.9
+        },
+        {
+          "start_s": 129.1,
+          "end_s": 131.85
+        },
+        {
+          "start_s": 145.6,
+          "end_s": 147.25
+        },
+        {
+          "start_s": 156.75,
+          "end_s": 158.55
+        },
+        {
+          "start_s": 159.55,
+          "end_s": 163.65
+        },
+        {
+          "start_s": 163.9,
+          "end_s": 166.5
+        },
+        {
+          "start_s": 166.65,
+          "end_s": 168.65
+        },
+        {
+          "start_s": 168.85,
+          "end_s": 169.55
+        },
+        {
+          "start_s": 170.3,
+          "end_s": 171.05
+        },
+        {
+          "start_s": 173.15,
+          "end_s": 176.15
+        },
+        {
+          "start_s": 176.55,
+          "end_s": 177.5
+        },
+        {
+          "start_s": 178.0,
+          "end_s": 182.25
+        },
+        {
+          "start_s": 184.9,
+          "end_s": 190.45
+        },
+        {
+          "start_s": 190.75,
+          "end_s": 191.6
+        },
+        {
+          "start_s": 191.75,
+          "end_s": 192.45
+        },
+        {
+          "start_s": 192.65,
+          "end_s": 194.6
+        },
+        {
+          "start_s": 194.7,
+          "end_s": 195.45
+        },
+        {
+          "start_s": 201.35,
+          "end_s": 206.45
+        },
+        {
+          "start_s": 208.95,
+          "end_s": 210.35
+        },
+        {
+          "start_s": 210.6,
+          "end_s": 211.9
+        },
+        {
+          "start_s": 212.15,
+          "end_s": 213.4
+        },
+        {
+          "start_s": 218.85,
+          "end_s": 230.45
+        },
+        {
+          "start_s": 231.0,
+          "end_s": 233.75
+        },
+        {
+          "start_s": 240.2,
+          "end_s": 246.75
+        },
+        {
+          "start_s": 248.05,
+          "end_s": 261.0
+        },
+        {
+          "start_s": 261.75,
+          "end_s": 262.45
+        }
+      ]
+    },
+    {
+      "id": "fs-238534",
+      "path": "field-recording/fs-238534.flac",
+      "sha256": "08163f3c63a53e056973ae5f83218d098b5830c38a981f9568d90849884ff34d",
+      "origin": "field-recording",
+      "description": "Rain and Thunder at night",
+      "tags": [
+        "freesound",
+        "thunder",
+        "bed",
+        "night"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/238534/"
+      },
+      "technical": {
+        "duration_s": 1182.192,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": 0.01,
+        "noise_floor_dbfs": -47.5,
+        "integrated_lufs": -34.9
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      }
+    },
+    {
+      "id": "quiet-orbit-voice-real-v3",
+      "path": "library/quiet-orbit-voice-real-v3.wav",
+      "sha256": "f9664889391b05ba3329a3dc5bc033a00c34fdf2718ee287c59fb9c627fd61b5",
+      "origin": "library",
+      "description": "Quiet Orbit voice rev 3: real chant + 3-voice ohm, 6 s stereo swing width 0.9, 240 s",
+      "tags": [
+        "voice",
+        "vocal",
+        "chant",
+        "ohm",
+        "real",
+        "spatial"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "chant.mp3 by christislord (https://freesound.org/s/482679/) and 01 Ohm 3 voices.wav by ellenmentor (https://freesound.org/s/395402/), CC BY 4.0",
+        "source_url": "https://freesound.org/s/482679/"
+      },
+      "technical": {
+        "duration_s": 240.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.61,
+        "noise_floor_dbfs": -23.3,
+        "integrated_lufs": -17.6
+      },
+      "quality": {
+        "issues": [
+          "looped-upload"
+        ],
+        "notes": "machine-tone is the sung ohm drone; looped-upload is the intended 240 s loop. Both sources are Freesound previews (lossy); fetch the originals before shipping."
+      }
+    },
+    {
+      "id": "fs-462339",
+      "path": "field-recording/fs-462339.wav",
+      "sha256": "c4d3fdf62cdac7f6d62d0f75f752d93dbfa9c7c54980882ac8df5d2d946a277a",
+      "origin": "field-recording",
+      "description": "Rain and thunder during the night, in Brazil",
+      "tags": [
+        "freesound",
+        "thunder",
+        "bed",
+        "night"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/462339/"
+      },
+      "technical": {
+        "duration_s": 1655.246,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.49,
+        "noise_floor_dbfs": -37.8,
+        "integrated_lufs": -17.3
+      },
+      "quality": {
+        "issues": [
+          "wind-noise",
+          "hum"
+        ]
+      }
+    },
+    {
+      "id": "fs-174763",
+      "path": "field-recording/fs-174763.flac",
+      "sha256": "f10d270d15d2bbf5b9198daa47dfa734ee5a544bd90c3fba65cc04502ac59e1a",
+      "origin": "field-recording",
+      "description": "Pacific Ocean.flac",
+      "tags": [
+        "freesound",
+        "waves",
+        "shore",
+        "pacific"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "tim.kahn (Freesound)",
+        "source_url": "https://freesound.org/s/174763/"
+      },
+      "technical": {
+        "duration_s": 511.547,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.1,
+        "noise_floor_dbfs": -33.7,
+        "integrated_lufs": -26.5
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-511009",
+      "path": "field-recording/fs-511009.wav",
+      "sha256": "4b9b33d597ddbafa9ef1c374a2f959033b35ea3529f5a5fe6e9d5419d3a55e3c",
+      "origin": "field-recording",
+      "description": "Waves in the sea in the Gulf of Mexico",
+      "tags": [
+        "freesound",
+        "waves",
+        "shore",
+        "gulf"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/511009/"
+      },
+      "technical": {
+        "duration_s": 601.374,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -3.71,
+        "noise_floor_dbfs": -28.6,
+        "integrated_lufs": -20.0
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-352058",
+      "path": "field-recording/fs-352058.wav",
+      "sha256": "315fed8537ee4ac56578737c6f25182972f6f3be21f8b9a030289493451cc4a2",
+      "origin": "field-recording",
+      "description": "North Sea at Night at Farnoe/Denmark",
+      "tags": [
+        "freesound",
+        "waves",
+        "shore",
+        "night"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "pulswelle (Freesound)",
+        "source_url": "https://freesound.org/s/352058/"
+      },
+      "technical": {
+        "duration_s": 637.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -0.35,
+        "noise_floor_dbfs": -28.4,
+        "integrated_lufs": -23.3
+      },
+      "quality": {
+        "issues": []
       }
     }
   ]
