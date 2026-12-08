@@ -1,0 +1,91 @@
+{
+  "id": "ab-014",
+  "title": "Soundscape listening test #14",
+  "intro": "AURA's 'leaves' cell played two ways through AURA itself, in Relax: as it is now (synthesised leaves), and as a windy forest from real recordings. About 30 seconds per clip, level-matched, in random order, lossless. Headphones if you can.",
+  "clip_seconds": 30,
+  "clip_format": "flac",
+  "loudness_lufs": -23,
+  "seed": 14,
+  "trials": [
+    {
+      "id": "forest-1",
+      "kind": "prefer",
+      "question": "Which sounds more like a real windy forest?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 1, 20 s",
+        "file": "../aura/renders/nature-ab-leaves-recorded-seed-1.wav",
+        "start_s": 20
+      },
+      "b": {
+        "label": "AURA leaves, synthesised (ADR 0021), seed 1, 20 s",
+        "file": "../aura/renders/nature-ab-leaves-synthesised-seed-1.wav",
+        "start_s": 20
+      }
+    },
+    {
+      "id": "forest-2",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-leaves-recorded-seed-1.wav",
+        "start_s": 100
+      },
+      "b": {
+        "label": "AURA leaves, synthesised (ADR 0021), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-leaves-synthesised-seed-1.wav",
+        "start_s": 100
+      }
+    },
+    {
+      "id": "forest-3",
+      "kind": "prefer",
+      "question": "Which sounds more like a real windy forest?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 2, 30 s",
+        "file": "../aura/renders/nature-ab-leaves-recorded-seed-2.wav",
+        "start_s": 30
+      },
+      "b": {
+        "label": "AURA leaves, synthesised (ADR 0021), seed 2, 30 s",
+        "file": "../aura/renders/nature-ab-leaves-synthesised-seed-2.wav",
+        "start_s": 30
+      }
+    },
+    {
+      "id": "forest-4",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-leaves-recorded-seed-2.wav",
+        "start_s": 110
+      },
+      "b": {
+        "label": "AURA leaves, synthesised (ADR 0021), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-leaves-synthesised-seed-2.wav",
+        "start_s": 110
+      }
+    }
+  ]
+}

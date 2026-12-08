@@ -1,0 +1,407 @@
+{
+  "$schema": "../../schemas/composition.schema.json",
+  "manifest_version": "0.1.0",
+  "id": "nature-wind",
+  "title": "Wind, for AURA's Nature grid",
+  "status": "review",
+  "brief": {
+    "request": "AURA's Nature grid: replace the synthesised wind with real, high-quality recordings that keep changing as they play (owner, 2026-12-07).",
+    "interpretation": "Wind outdoors, from a light breeze over open ground to gusts through trees. Mostly calm and airy, rising into windier spells now and then and settling again. It sits at the centre of the grid and blends with every neighbour, so it carries nothing of its own: no birds, no rain, no water.",
+    "use_context": "relaxation",
+    "must_include": [
+      "wind",
+      "gusts that rise and fall"
+    ],
+    "must_avoid": [
+      "wind noise on the microphone",
+      "birds",
+      "rain",
+      "an audible loop"
+    ],
+    "assumptions": [
+      "One cell of a 3x3 blender: AURA plays this soloed or summed with up to three neighbours, and sets its level.",
+      "Endless; a 30-minute cycle, and AURA starts each session at a random point on it.",
+      "Takes chosen for peaks no more than about 18 dB over their loudness (AURA ADR 0029), regions trimmed where the mic caught the wind.",
+      "Rev 2: faster, deeper drift (3 dB, 15-45 s): AURA's minute in a calm stretch moved 2.2 dB, under the 3 dB a gusting wind should.",
+      "Rev 3: drift 6 dB over 12-35 s: at 3 dB a calm minute still moved only 2.7 dB in AURA.",
+      "Rev 4: windier spells 3 and 2 dB softer (-21, -23): minute-to-minute loudness spanned 5.6 dB, too wide for a grid source that must stay in balance with its neighbours.",
+      "Rev 5: gust drift on 6-15 s, not 12-35 s: slow drift moved whole minutes (spread 5.2 dB); quick gusts average out across a minute and still move within it.",
+      "Rev 6: gust drift 4.5 dB on 5-12 s: 6 dB left whole minutes 4.8 dB apart."
+    ]
+  },
+  "environment": {
+    "name": "Wind in open country and trees",
+    "biome": "temperate-broadleaf-forest",
+    "description": "Open ground at the edge of a wood: dunes, a field, trees.",
+    "acoustic_space": {
+      "type": "open-field",
+      "reverb": {
+        "rt60_s": 0.3,
+        "pre_delay_ms": 5,
+        "early_reflections": "sparse",
+        "diffuseness": 0.9
+      },
+      "absorption": "low",
+      "ground": "grass and sand",
+      "notes": "The recordings carry their own space."
+    },
+    "listener": {
+      "position": "outdoors, standing",
+      "height_m": 1.6,
+      "orientation": "any"
+    },
+    "sound_sources": [
+      {
+        "id": "wind",
+        "name": "Wind (field recordings)",
+        "category": "geophony",
+        "zone": "far",
+        "behaviour": "continuous",
+        "plausibility": "Recordings of wind in Danish dunes, the Arctic, trees and a deciduous wood.",
+        "activity": "Constant, with gusts; windier spells come and go.",
+        "frequency_range_hz": [
+          60,
+          12000
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "sound": "birds",
+        "reason": "Their own cell."
+      },
+      {
+        "sound": "wind on the microphone",
+        "reason": "Rumble, not wind; regions trimmed."
+      }
+    ]
+  },
+  "time_and_weather": {
+    "time_of_day": "afternoon",
+    "season": "autumn",
+    "region": "northern Europe",
+    "weather": {
+      "condition": "clear",
+      "precipitation_intensity": 0,
+      "ground_wetness": 0.2,
+      "wind": {
+        "mean_speed_ms": 7,
+        "gustiness": 0.6
+      },
+      "temperature_c": 9
+    }
+  },
+  "mood": {
+    "descriptors": [
+      "airy",
+      "open",
+      "restless but calm"
+    ],
+    "energy": 0.35,
+    "tension": 0.1,
+    "brightness": 0.35,
+    "notes": "Wind as air moving, never a roar."
+  },
+  "duration": {
+    "mode": "endless",
+    "cycle_seconds": 1800
+  },
+  "seed": 2031,
+  "layers": [
+    {
+      "id": "bed-wind",
+      "name": "Breeze (recorded)",
+      "role": "bed",
+      "behaviour": "continuous",
+      "source_ref": "wind",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "wind",
+          "tags": [
+            "wind",
+            "nature-wind"
+          ]
+        },
+        "asset_ids": [
+          "fs-104485",
+          "fs-450142",
+          "fs-456411"
+        ],
+        "requirements": {
+          "min_sample_rate": 44100,
+          "channels": "any",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 60
+        }
+      },
+      "spatial": {
+        "zone": "far",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -14
+      },
+      "continuity": {
+        "min_unique_material_s": 600,
+        "crossfade_s": 8,
+        "gain_drift_db": 4.5,
+        "drift_period_s": {
+          "dist": "uniform",
+          "min": 5,
+          "max": 12
+        }
+      },
+      "processing": {
+        "highpass_hz": 60,
+        "reverb_send": 0
+      },
+      "rationale": "Wind in three places (the Arctic, trees, a deciduous wood), re-cut and re-ordered every cycle: about 12 minutes of distinct air, swelling and easing over 5-12 s like gusts. Rev 2: the Danish dunes take (fs-393567, L/R about 0) dropped: the bed lost 2.35 dB folded to mono; the woodland take joins the bed."
+    },
+    {
+      "id": "wind-strong",
+      "name": "Windier spells (recorded)",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "wind",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "strong wind woodland",
+          "tags": [
+            "wind",
+            "nature-wind"
+          ]
+        },
+        "asset_ids": [
+          "fs-104485"
+        ],
+        "requirements": {
+          "min_sample_rate": 44100,
+          "channels": "any",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 120
+        }
+      },
+      "spatial": {
+        "zone": "mid",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -28
+      },
+      "continuity": {
+        "min_unique_material_s": 400,
+        "crossfade_s": 8,
+        "gain_drift_db": 1.5,
+        "drift_period_s": {
+          "dist": "uniform",
+          "min": 60,
+          "max": 180
+        }
+      },
+      "processing": {
+        "highpass_hz": 70,
+        "reverb_send": 0
+      },
+      "rationale": "Strong gusting wind in a wood: faint most of the time, swelling into windier spells twice a cycle."
+    }
+  ],
+  "evolution": {
+    "phases": [
+      {
+        "id": "calm",
+        "start_s": 0,
+        "end_s": 360,
+        "description": "A breeze."
+      },
+      {
+        "id": "windier",
+        "start_s": 360,
+        "end_s": 720,
+        "description": "The wind gets up.",
+        "modulations": [
+          {
+            "layer": "wind-strong",
+            "parameter": "gain_db",
+            "to": -21,
+            "ramp_s": 150,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "settling",
+        "start_s": 720,
+        "end_s": 1200,
+        "description": "It drops.",
+        "modulations": [
+          {
+            "layer": "wind-strong",
+            "parameter": "gain_db",
+            "to": -28,
+            "ramp_s": 240,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "gusty",
+        "start_s": 1200,
+        "end_s": 1500,
+        "description": "A shorter, gustier spell.",
+        "modulations": [
+          {
+            "layer": "wind-strong",
+            "parameter": "gain_db",
+            "to": -23,
+            "ramp_s": 100,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "calm-again",
+        "start_s": 1500,
+        "end_s": 1800,
+        "description": "Calm before the cycle turns.",
+        "modulations": [
+          {
+            "layer": "wind-strong",
+            "parameter": "gain_db",
+            "to": -28,
+            "ramp_s": 180,
+            "curve": "s-curve"
+          }
+        ]
+      }
+    ]
+  },
+  "mix": {
+    "target_integrated_lufs": -26,
+    "lufs_tolerance_db": 1,
+    "max_true_peak_dbtp": -2,
+    "max_loudness_range_lu": 10,
+    "output": {
+      "channels": "stereo",
+      "sample_rate": 48000,
+      "bit_depth": 24
+    },
+    "master": {
+      "highpass_hz": 35,
+      "spectral_tilt_db_per_octave": -1.0
+    },
+    "frequency_plan": [
+      {
+        "band_hz": [
+          60,
+          14000
+        ],
+        "owners": [
+          "bed-wind",
+          "wind-strong"
+        ],
+        "notes": "Two strengths of wind."
+      }
+    ]
+  },
+  "quality": {
+    "dimension_targets": {
+      "fidelity": 4.5,
+      "coherence": 4,
+      "spatial_realism": 4,
+      "temporal_realism": 4.5,
+      "listening_comfort": 4.5
+    },
+    "avoid": [
+      "mic wind rumble",
+      "birds",
+      "an audible seam at a segment join"
+    ],
+    "checks": [
+      {
+        "id": "integrated-loudness",
+        "description": "Quiet, sleep-level loudness",
+        "metric": "integrated_lufs_abs_error",
+        "threshold": 1,
+        "comparison": "<="
+      },
+      {
+        "id": "true-peak",
+        "description": "Generous headroom",
+        "metric": "true_peak_dbtp",
+        "threshold": -2,
+        "comparison": "<="
+      },
+      {
+        "id": "transient-ceiling",
+        "description": "No startling transients",
+        "metric": "max_momentary_minus_short_term_lu",
+        "threshold": 6,
+        "comparison": "<="
+      },
+      {
+        "id": "cycle-seam",
+        "description": "Cycle boundary no louder/quieter jump than ordinary moments: seam delta minus the 95th percentile of other 3 s boundary deltas (streams only)",
+        "metric": "cycle_seam_excess_lu",
+        "threshold": 0.5,
+        "comparison": "<="
+      }
+    ]
+  },
+  "provenance": {
+    "created_by": "soundscape-director",
+    "created_at": "2026-12-07T22:00:00Z",
+    "revision": 6,
+    "contributors": [
+      {
+        "skill": "soundscape-director",
+        "sections": [
+          "brief",
+          "mood",
+          "duration",
+          "seed",
+          "quality"
+        ]
+      },
+      {
+        "skill": "environment-designer",
+        "sections": [
+          "environment",
+          "time_and_weather"
+        ]
+      },
+      {
+        "skill": "field-recording-curator",
+        "sections": [
+          "layers.source"
+        ]
+      },
+      {
+        "skill": "composition-arranger",
+        "sections": [
+          "layers",
+          "evolution",
+          "mix"
+        ]
+      }
+    ],
+    "reviews": []
+  }
+}

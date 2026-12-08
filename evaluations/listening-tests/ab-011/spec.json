@@ -1,0 +1,91 @@
+{
+  "id": "ab-011",
+  "title": "Soundscape listening test #11",
+  "intro": "Rain from AURA's Nature grid, played two ways through AURA itself, in Relax: as it is now, and from real recordings. About 30 seconds per clip, level-matched (so louder never wins), in random order, lossless. Headphones if you can, then once on a phone speaker.",
+  "clip_seconds": 30,
+  "clip_format": "flac",
+  "loudness_lufs": -23,
+  "seed": 11,
+  "trials": [
+    {
+      "id": "rain-1",
+      "kind": "prefer",
+      "question": "Which sounds more like real rain?",
+      "context": "Rain on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 1, 20 s",
+        "file": "../aura/renders/nature-ab-rain-recorded-seed-1.wav",
+        "start_s": 20
+      },
+      "b": {
+        "label": "AURA rain, synthesised (ADR 0021), seed 1, 20 s",
+        "file": "../aura/renders/nature-ab-rain-synthesised-seed-1.wav",
+        "start_s": 20
+      }
+    },
+    {
+      "id": "rain-2",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "Rain on its own, a little later.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-rain-recorded-seed-1.wav",
+        "start_s": 100
+      },
+      "b": {
+        "label": "AURA rain, synthesised (ADR 0021), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-rain-synthesised-seed-1.wav",
+        "start_s": 100
+      }
+    },
+    {
+      "id": "rain-3",
+      "kind": "prefer",
+      "question": "Which sounds more like real rain?",
+      "context": "Rain on its own, another stretch.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 2, 30 s",
+        "file": "../aura/renders/nature-ab-rain-recorded-seed-2.wav",
+        "start_s": 30
+      },
+      "b": {
+        "label": "AURA rain, synthesised (ADR 0021), seed 2, 30 s",
+        "file": "../aura/renders/nature-ab-rain-synthesised-seed-2.wav",
+        "start_s": 30
+      }
+    },
+    {
+      "id": "rain-4",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "Rain on its own, another stretch, later.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-rain-recorded-seed-2.wav",
+        "start_s": 110
+      },
+      "b": {
+        "label": "AURA rain, synthesised (ADR 0021), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-rain-synthesised-seed-2.wav",
+        "start_s": 110
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "test": "ab-014",
+  "trials": {
+    "forest-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/2c4fd22444.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-recorded-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 1, 20 s"
+      },
+      "b": {
+        "file": "clips/56fa8a4e5e.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-synthesised-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA leaves, synthesised (ADR 0021), seed 1, 20 s"
+      }
+    },
+    "forest-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/78210651fe.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-recorded-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 1, 100 s"
+      },
+      "b": {
+        "file": "clips/45621c6855.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-synthesised-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA leaves, synthesised (ADR 0021), seed 1, 100 s"
+      }
+    },
+    "forest-3": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/0121e3849f.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-recorded-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 2, 30 s"
+      },
+      "b": {
+        "file": "clips/abf5d01603.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-synthesised-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA leaves, synthesised (ADR 0021), seed 2, 30 s"
+      }
+    },
+    "forest-4": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/beece1d56a.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-recorded-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA windy forest, recorded (nature-leaves rev 3), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/0687b20195.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-leaves-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA leaves, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}

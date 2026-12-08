@@ -1,0 +1,89 @@
+{
+  "test": "ab-011",
+  "trials": {
+    "rain-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/2b3b098ff4.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-recorded-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 1, 20 s"
+      },
+      "b": {
+        "file": "clips/4ea028538a.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-synthesised-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA rain, synthesised (ADR 0021), seed 1, 20 s"
+      }
+    },
+    "rain-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/c6465144ea.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-recorded-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 1, 100 s"
+      },
+      "b": {
+        "file": "clips/a9a725a055.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-synthesised-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA rain, synthesised (ADR 0021), seed 1, 100 s"
+      }
+    },
+    "rain-3": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/ebec58a2d9.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-recorded-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 2, 30 s"
+      },
+      "b": {
+        "file": "clips/74f41c1392.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-synthesised-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA rain, synthesised (ADR 0021), seed 2, 30 s"
+      }
+    },
+    "rain-4": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/b02ca3289b.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-recorded-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA rain, recorded (nature-rain rev 8), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/57663bfef2.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-rain-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA rain, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}

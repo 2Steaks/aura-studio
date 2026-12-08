@@ -1,0 +1,89 @@
+{
+  "test": "ab-013",
+  "trials": {
+    "wind-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/3196e90789.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-recorded-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA wind, recorded (nature-wind rev 6), seed 1, 20 s"
+      },
+      "b": {
+        "file": "clips/41fc9290b7.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-synthesised-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA wind, synthesised (ADR 0021), seed 1, 20 s"
+      }
+    },
+    "wind-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/f8f408a888.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-recorded-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA wind, recorded (nature-wind rev 6), seed 1, 100 s"
+      },
+      "b": {
+        "file": "clips/ef3646b398.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-synthesised-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA wind, synthesised (ADR 0021), seed 1, 100 s"
+      }
+    },
+    "wind-3": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/a1f4984993.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-recorded-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA wind, recorded (nature-wind rev 6), seed 2, 30 s"
+      },
+      "b": {
+        "file": "clips/3cdbaf1e36.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-synthesised-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA wind, synthesised (ADR 0021), seed 2, 30 s"
+      }
+    },
+    "wind-4": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/2c0e126b2b.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-recorded-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA wind, recorded (nature-wind rev 6), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/d69055c7bd.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-wind-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA wind, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}

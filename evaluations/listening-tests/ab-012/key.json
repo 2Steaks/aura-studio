@@ -1,0 +1,89 @@
+{
+  "test": "ab-012",
+  "trials": {
+    "brook-1": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/0c708070bf.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-recorded-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA brook, recorded (nature-brook rev 1), seed 1, 20 s"
+      },
+      "b": {
+        "file": "clips/a21894ec45.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-synthesised-seed-1.wav",
+        "start_s": 20,
+        "lufs": -23.0,
+        "label": "AURA brook, synthesised (ADR 0021), seed 1, 20 s"
+      }
+    },
+    "brook-2": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/6b35fbd0aa.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-recorded-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA brook, recorded (nature-brook rev 1), seed 1, 100 s"
+      },
+      "b": {
+        "file": "clips/6add1af437.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-synthesised-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA brook, synthesised (ADR 0021), seed 1, 100 s"
+      }
+    },
+    "brook-3": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/fe69e3f8a5.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-recorded-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA brook, recorded (nature-brook rev 1), seed 2, 30 s"
+      },
+      "b": {
+        "file": "clips/9f7de54d1e.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-synthesised-seed-2.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA brook, synthesised (ADR 0021), seed 2, 30 s"
+      }
+    },
+    "brook-4": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/117082c34e.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-recorded-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA brook, recorded (nature-brook rev 1), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/8256efcdb8.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-brook-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA brook, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}
