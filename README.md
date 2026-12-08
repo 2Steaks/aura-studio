@@ -2,7 +2,7 @@
 
 AI sound-design system: portable agent skills that turn a natural-language request into a renderable **composition manifest**, plus the tooling that validates it.
 
-**Status:** Phases 1–5 built: manifests and creative skills, asset catalogue of vetted field recordings (recordings first, ADR-023), deterministic renderer, stereo/binaural mixing, endless playback, quality assurance (reference library, blind A/B listening tests, regression benchmarks) and listener preference learning (`prefs`, ADR-025). All 11 skills (soundtrack-analyst replicates a supplied soundtrack without copying it, ADR-029). Woodland, endless woodland and rain are signed off by a listener. Audio credits: `CREDITS.md`.
+**Status:** Phases 1–5 built: manifests and creative skills, asset catalogue of vetted field recordings (recordings first, ADR-023), deterministic renderer, stereo/binaural mixing, endless playback, quality assurance (reference library, blind A/B listening tests, regression benchmarks) and listener preference learning (`prefs`, ADR-025). All 15 skills (soundtrack-analyst replicates a supplied soundtrack without copying it, ADR-029; four research skills ground the use-context defaults in graded evidence, ADR-030). Woodland, endless woodland and rain are signed off by a listener. Audio credits: `CREDITS.md`.
 
 ## What's here
 
@@ -22,6 +22,7 @@ AI sound-design system: portable agent skills that turn a natural-language reque
 | `skills/audio-quality-engineer` | Checks, reference comparison, regression benchmarks, blind A/B tests |
 | `evaluations/` | Reference library, benchmark baselines, listening tests |
 | `skills/audio-mixing-mastering` | Balance, tone, depth, loudness via the render-and-measure loop |
+| `skills/focus-research`, `sleep-research`, `relaxation-research`, `meditation-research` | What research says about sound for each use context, graded A-D, as design notes for the director; never claims (ADR-030) |
 | `skills/soundscape-preference-learner` | Listener tastes from test results and feedback, stored in `~/.soundscape/preferences`, applied to manifests |
 | `schemas/preferences.schema.json` | Listener preferences: statement, rule, evidence for/against, status |
 | `examples/` | Woodland after rain (reference), rain on a tent (endless/sleep), shingle beach (focus) |

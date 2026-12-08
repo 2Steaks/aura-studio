@@ -27,7 +27,7 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 
 ## Required knowledge
 
-**Use context drives everything.** Read [references/use-contexts.md](references/use-contexts.md) for the defaults per context (sleep, relaxation, focus, meditation, background, immersion): loudness, transient tolerance, event density, bird/animal tolerance, evolution speed.
+**Use context drives everything.** Read [references/use-contexts.md](references/use-contexts.md) for the defaults per context (sleep, relaxation, focus, meditation, background, immersion): loudness, transient tolerance, event density, bird/animal tolerance, evolution speed. Those numbers are craft starting points; what research says about each context lives in its research skill (focus-research, sleep-research, relaxation-research, meditation-research), graded by strength of evidence (ADR-030). Use it for the design choices, never for claims.
 
 **Interpretation, not transcription.** A good brief fills the gaps a sound designer would fill: where exactly is the listener, what time and season (it decides which animals are plausible), what has just happened (after rain, before a storm), what is deliberately absent. Every gap you fill goes into `brief.assumptions` so the user can correct it.
 
@@ -62,6 +62,7 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 ## Workflow
 
 0. **A soundtrack to replicate?** Hand it to soundtrack-analyst first: its profile gives the kinds of sound per section, loudness and, for a close soundalike, the section map. Record `brief.reference` (id, sha256, closeness) and put its copy report in your sign-off review. Close in character, far in material: never the soundtrack's audio, melody or chord sequence (ADR-029).
+0. **What does the research say?** For a focus (or ADHD), sleep, relaxation or meditation brief, consult that context's research skill and carry its graded notes into `brief.assumptions` and `quality.avoid` as "per <skill> (grade): …". Craft stays labelled craft; a listener's own taste outranks the averages, with any conflict noted once.
 0. **Known listener?** Run `python -m soundscape prefs show --listener <id>`; after the arranger delivers, `prefs apply` and fold the APPLIED changes and SUGGESTIONS into Gate 2. Record what came from preferences in `brief.assumptions` so the listener can correct it.
 1. **Read the request.** If it is missing something that changes the scene (indoors vs outdoors, sleep vs focus) and you can't infer it, ask **at most 3** questions, multiple choice where possible. Otherwise decide and record the assumption.
 2. **Write the brief** and mood (check with `python -m soundscape validate <file> --partial`). Pick duration: `fixed` for first renders and tests; `endless` with `cycle_seconds` for playback.
@@ -146,6 +147,7 @@ Judge this skill by:
 | Rendered-audio QA (Phase 4) | audio-quality-engineer | `quality.checks` |
 | Learned user taste (Phase 5) | soundscape-preference-learner | user id → preferences |
 | A soundtrack the person wants replicated, and its copy check | soundtrack-analyst | the file, its owner, the closeness asked for |
+| What research says about a use context (focus and ADHD, sleep, relaxation, meditation) | focus-research, sleep-research, relaxation-research, meditation-research | the brief, the listener and the task; get back graded design notes |
 | A melodic layer the brief asks for (beat, motif, drone) | music-production skill (`/music-skill`), through composition-arranger's music-layer recipe | tempo, bars, mood, the band to leave free, what each evolution phase needs |
 
 Do **not** delegate the brief. Do not take the final approval either: it belongs to a person.

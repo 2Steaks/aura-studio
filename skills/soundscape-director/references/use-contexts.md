@@ -3,6 +3,8 @@
 Starting points for the brief and quality sections. Override per scene; write down why.
 Loudness values are **provisional** until benchmarked against reference recordings and competitor output in S09/S10.
 
+These are craft defaults. The evidence behind (or against) each context's choices is in its research skill, graded A-D: focus-research (focus and ADHD), sleep-research, relaxation-research, meditation-research (ADR-030). Background and immersion have no research skill: they are about listening pleasure, judged by listening tests.
+
 | | sleep | relaxation | meditation | focus | background | immersion |
 |---|---|---|---|---|---|---|
 | Target integrated LUFS | -26 | -24 | -25 | -22 | -24 | -20 |
@@ -19,8 +21,8 @@ Loudness values are **provisional** until benchmarked against reference recordin
 
 ## Why these differ
 
-- **Sleep:** the brain keeps monitoring for change. Sudden transients and recognisable "signals" (a call, a crack) cause micro-arousals. Keep everything continuous-ish, quiet and dark; accents almost absent.
-- **Focus:** predictable pace, unpredictable detail. Regular enough not to draw attention; never metronomic (the brain locks onto periodicity, then notices breaks).
+- **Sleep:** the brain keeps monitoring for change. Sudden transients and recognisable "signals" (a call, a crack) cause micro-arousals (sleep-research, A). Keep everything continuous-ish, quiet and dark; accents almost absent. A loud broadband noise bed is not a safe default: continuous pink noise cut REM sleep in a 2026 lab study (sleep-research, D/harm signal); prefer quiet, and a fade or timer.
+- **Focus:** predictable pace, unpredictable detail. Regular enough not to draw attention; never metronomic (the brain locks onto periodicity, then notices breaks). Craft, partly at odds with the evidence: varied, distinct detail is a changing-state sound, which costs reading and memory work (focus-research, A); keep such detail optional, on its own layer.
 - **Immersion:** the listener is paying attention. Realism and detail matter most; events can be frequent and spatially active.
 
 ## Turning adjectives into checks
