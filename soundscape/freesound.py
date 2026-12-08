@@ -198,14 +198,14 @@ def fetch_reference(ids: list[int], scene_tags: list[str], key: str, catalogue_p
     return added
 
 
-def _mark_preview(catalogue_path, asset_id):
+def _mark_preview(catalogue_path, asset_id, issue="lossy-preview"):
     p = Path(catalogue_path)
     data = json.loads(p.read_text())
     for a in data["assets"]:
         if a["id"] == asset_id:
             a.setdefault("quality", {}).setdefault("issues", [])
-            if "lossy-preview" not in a["quality"]["issues"]:
-                a["quality"]["issues"].append("lossy-preview")
+            if issue not in a["quality"]["issues"]:
+                a["quality"]["issues"].append(issue)
     p.write_text(json.dumps(data, indent=2) + "\n")
 
 
@@ -233,9 +233,24 @@ def fetch_audio(catalogue_path, key: str | None = None, oauth: str | None = None
             continue
         sid = freesound_id(a)
         preview = "lossy-preview" in a.get("quality", {}).get("issues", [])
+        if sid is None and a["id"].startswith("inat-"):
+            from . import inaturalist
+            try:
+                data = inaturalist.refetch(a)
+            except (urllib.error.URLError, OSError, StopIteration, IndexError, KeyError) as e:
+                out["failed"].append((a["id"], f"iNaturalist download: {e}"))
+                continue
+            if hashlib.sha256(data).hexdigest() != a["sha256"]:
+                out["failed"].append((a["id"], "iNaturalist file differs from the catalogued sha256 (changed upstream, or another FFmpeg decoded the .m4a)"))
+                continue
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(data)
+            out["fetched"].append(a["id"])
+            log(f"  + {a['id']} ({len(data) / 1e6:.1f} MB)")
+            continue
         why = (f"composed: render {a['composition']['project']} again, `music fit` it and catalogue the take (ADR-028)"
                if a.get("origin") == "composed" and sid is None else
-               "no Freesound source_url" if sid is None else
+               "no Freesound or iNaturalist source_url" if sid is None else
                "preview: set FREESOUND_API_KEY" if preview and not key else
                "original: set FREESOUND_OAUTH_TOKEN (python -m soundscape freesound login)" if not preview and not oauth else None)
         if why:

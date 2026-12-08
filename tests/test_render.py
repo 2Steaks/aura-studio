@@ -411,3 +411,47 @@ def test_catalogue_fetch_routes_and_verifies(tmp_path, monkeypatch):
     assert ("https://freesound.org/apiv2/sounds/2/download/", None, "t") in calls
     again = F.fetch_audio(tmp_path / "catalogue.json", key=None, oauth=None, ids={"fs-1"}, log=lambda *_: None)
     assert again["ok"] == ["fs-1"] and len(calls) == 3      # cached and verified: no download
+
+
+def test_inaturalist_licences_taxon_and_search(monkeypatch):
+    """Only cc0/cc-by sounds survive; the taxon comes from a genus-species tag."""
+    from soundscape import inaturalist as N
+    assert [N.licence_of(c) for c in ("cc0", "CC-BY", "cc-by-nc", "cc-by-sa", None)] == ["CC0", "CC-BY", None, None, None]
+    src = {"search": {"text": "robin song", "tags": ["robin", "erithacus-rubecula", "birdsong"]}}
+    assert N.taxon_of(src) == "Erithacus rubecula"
+    assert N.taxon_of({"search": {"text": "rain", "tags": ["dawn-chorus2", "rain"]}}) is None
+    seen = {}
+
+    def fake_api(path, **params):
+        if path == "taxa":                      # a renamed species resolves through matched_term
+            return {"results": [{"id": 12, "name": "Erithacus rubecula", "matched_term": "Erithacus rubecula"}]}
+        seen.update(params)
+        return {"results": [{"id": 8, "taxon": {"id": 99, "ancestor_ids": [1, 99]}, "sounds": [
+            {"id": 7, "license_code": "cc0", "file_url": "https://x/7.mp3"}]},     # another species: dropped
+            {"id": 9, "taxon": {"id": 12}, "sounds": [
+            {"id": 1, "license_code": "cc0", "file_url": "https://x/1.mp3"},
+            {"id": 2, "license_code": "cc-by-nc", "file_url": "https://x/2.mp3"},
+            {"id": 3, "license_code": "cc-by", "file_url": "https://x/3.wav", "hidden": True}]}]}
+    monkeypatch.setattr(N, "_api", fake_api)
+    assert [s["id"] for _, s in N.search(src)] == [1]
+    assert seen["taxon_id"] == 12 and seen["q"] is None and seen["sound_license"] == "cc0,cc-by"
+
+
+def test_catalogue_fetch_inaturalist(tmp_path, monkeypatch):
+    """iNaturalist assets re-download by observation and are kept only when the sha256 matches."""
+    from soundscape import freesound as F, inaturalist as N
+    data = b"wav-bytes"
+    assets = [
+        {"id": "inat-5", "path": "field-recording/inat-5.wav", "sha256": hashlib.sha256(data).hexdigest(),
+         "licence": {"source_url": "https://www.inaturalist.org/observations/77"}, "quality": {}},
+        {"id": "inat-6", "path": "field-recording/inat-6.wav", "sha256": "0" * 64,
+         "licence": {"source_url": "https://www.inaturalist.org/observations/78"}, "quality": {}},
+    ]
+    (tmp_path / "catalogue.json").write_text(json.dumps({"assets": assets}))
+    monkeypatch.setattr(N, "_api", lambda path, **_: {"results": [{"id": int(path.rsplit("/", 1)[1]), "sounds": [
+        {"id": 5, "file_url": "https://x/5.wav"}, {"id": 6, "file_url": "https://x/6.wav"}]}]})
+    monkeypatch.setattr(N, "_get", lambda url, *a, **k: data)
+    res = F.fetch_audio(tmp_path / "catalogue.json", log=lambda *_: None)
+    assert res["fetched"] == ["inat-5"] and (tmp_path / "field-recording/inat-5.wav").read_bytes() == data
+    assert "differs from the catalogued sha256" in dict(res["failed"])["inat-6"]
+    assert not (tmp_path / "field-recording/inat-6.wav").exists()

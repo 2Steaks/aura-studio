@@ -121,6 +121,9 @@
 - Clean rev 5 that passed its blind test (ab-103), 3 runs per version. New director 3/3: ready, no self-approval, asks the person to sign off. Old director: held back only for missing render reports and planned to approve itself afterwards (`evaluations/skill-evals/iteration-3-self-approval-benchmark.md`).
 - New review verdict `ready-for-sign-off` (never counts as approval).
 
+### S05.6 iNaturalist recordings ✅ (ADR-034)
+- `inaturalist fetch` (CC0/CC-BY, research grade, species by taxon id; AAC decoded with FFmpeg); `catalogue fetch` re-downloads iNaturalist assets.
+
 ### P5-2 Skill evals (skill-creator) ✅
 - 6 task cases in `skills/*/evals/` (director, curator, preference learner), run with the new skill vs the old skill / no skill. Round 1 leaked (the project held the answers). Round 2 on unseen material in a stripped project: new skills 28/28, baselines 25/28 (`evaluations/skill-evals/`).
 - Fixed from the runs: avoid rules now reach pinned recordings via catalogue flags; texture rule covers evolution phases; identify picks recorded as "judged real"; `prefs evidence --key/--results/--spec`; `abtest analyse` accepts `id` keys.
@@ -144,6 +147,7 @@
 
 | ID | Task | Acceptance (draft) |
 |---|---|---|
+| S05.5 | First iNaturalist recordings | One listened-to iNaturalist call catalogued and used in a piece; noise floor within the layer's requirements |
 | P4-6g | Gentler endless woodland | ab-007: raw fs-277466 preferred to the render 2/2 'for gentleness'. Try drips/wind lower or off; re-test vs raw |
 | P5-3 | Sharper skill evals | Bed candidates described by raw numbers only; repeat the routing test with 3 runs per request and more near-miss requests |
 | S10.2 | New woodland reference | Independent after-rain recording close to fs-277466's profile (rank candidates with compare_to_references); Freesound rate limit permitting |

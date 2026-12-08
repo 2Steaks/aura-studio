@@ -25,7 +25,7 @@ Real recordings carry the realism synthesis can't: birdsong, distant beds, water
 
 ## Required knowledge
 
-**Licences.** Accept `CC0`, `CC-BY` (attribution + source URL recorded), `owned`, `licensed`. Never accept NC (non-commercial) or ND variants; the catalogue tool refuses them. Freesound mixes CC0, CC-BY and CC-BY-NC per sound: check each one. xeno-canto is mostly CC-BY-NC-SA, so usually unusable for a commercial product.
+**Licences.** Accept `CC0`, `CC-BY` (attribution + source URL recorded), `owned`, `licensed`. Never accept NC (non-commercial) or ND variants; the catalogue tool refuses them. Freesound mixes CC0, CC-BY and CC-BY-NC per sound: check each one. xeno-canto is mostly CC-BY-NC-SA, so usually unusable for a commercial product. Other free sources, and what each licence allows: [references/sources.md](references/sources.md) (ADR-034).
 
 **What "good" means for ambience** (more in [references/quality-and-tagging.md](references/quality-and-tagging.md)):
 - Beds: long (≥ 4 min for 5-minute pieces), steady, noise floor ≤ -70 dBFS, no distinctive events that will be recognised on repeat (a dog bark baked into a bed ruins it).
@@ -55,7 +55,7 @@ Real recordings carry the realism synthesis can't: birdsong, distant beds, water
 ## Workflow
 
 1. **Read the gap.** From the render report (`missing_layers`, `skipped` reasons), list each layer's `search.text`, `tags`, `exclude_tags`, `requirements`.
-2. **Search.** For Freesound, `FREESOUND_API_KEY=... python -m soundscape freesound fetch <manifest> --dry-run` lists usable candidates per gap (CC0/CC-BY, sample rate, duration, by rating); automatic picks favour well-rated *soundscapes*, so for event layers listen first and catalogue chosen sounds with `--layer <id> --ids 123,456`. Drop `--dry-run` to download and catalogue automatic picks (previews unless `FREESOUND_OAUTH_TOKEN` is set; previews are tagged `freesound-preview` and flagged `lossy-preview`). Freesound refuses some cloud IPs and rate-limits busy keys (403 after many calls in a session); space requests out, prefer one long good recording over many downloads, and record rejected IDs so nobody fetches them twice. For people's own recordings, ask for provenance and licence.
+2. **Search.** For Freesound, `FREESOUND_API_KEY=... python -m soundscape freesound fetch <manifest> --dry-run` lists usable candidates per gap (CC0/CC-BY, sample rate, duration, by rating); automatic picks favour well-rated *soundscapes*, so for event layers listen first and catalogue chosen sounds with `--layer <id> --ids 123,456`. Drop `--dry-run` to download and catalogue automatic picks (previews unless `FREESOUND_OAUTH_TOKEN` is set; previews are tagged `freesound-preview` and flagged `lossy-preview`). Freesound refuses some cloud IPs and rate-limits busy keys (403 after many calls in a session); space requests out, prefer one long good recording over many downloads, and record rejected IDs so nobody fetches them twice. For animal calls, `python -m soundscape inaturalist fetch <manifest> --dry-run` (no key) searches research-grade iNaturalist observations of the species named by a `genus-species` tag, keeping CC0/CC-BY sounds; pick with `--layer <id> --ids <observation ids>`. Mostly phone recordings: expect to reject many. For people's own recordings, ask for provenance and licence.
 3. **Screen** each candidate by its metadata and preview: licence, length, sample rate, obvious contamination. Keep 3–5 per layer.
 4. **Ingest:**
    ```bash
@@ -72,7 +72,7 @@ Real recordings carry the realism synthesis can't: birdsong, distant beds, water
 
 - `python -m soundscape catalogue add|check` (this repo): copies, hashes, measures (loudness, true peak, noise floor, clipping, low-frequency wind, hum, machine tones), detects segments. `catalogue check --strict` fails when a bed in an example uses a recording flagged for hum, machine tone, wind, traffic or voices (hum is ignored when the layer high-passes at ≥ 150 Hz).
 - `python -m soundscape freesound fetch` (needs `FREESOUND_API_KEY` in the environment, never in files). Not required: the skill works with any supplied files.
-- Audio files are never committed: the catalogue pins each one by sha256 and `python -m soundscape catalogue fetch` re-downloads it. A recording with no Freesound source_url can't be fetched on another machine, so say so when cataloguing one.
+- Audio files are never committed: the catalogue pins each one by sha256 and `python -m soundscape catalogue fetch` re-downloads it. Freesound and iNaturalist assets re-download automatically; nothing else does, so don't catalogue recordings from other sites (people's own recordings excepted: say they can't be fetched).
 - `python -m soundscape render ... --report` to confirm a layer now resolves.
 
 ## Quality gates

@@ -5,6 +5,7 @@
   python -m soundscape render   <manifest.json> -o out.wav [--duration S] [--report r.json] [--catalogue c.json] [--binaural]
   python -m soundscape plan     <manifest.json> --from 0 --to 3600 [--seed N] [--sample-rate SR] -o plan.json   # every engine decision
   python -m soundscape stream   <manifest.json> -o out.wav --seconds 3600 [--then other.json --at 600 --transition 60] [--state s.json] [--resume s.json]
+  python -m soundscape inaturalist fetch <manifest> [--dry-run] [--layer ID --ids OBS,OBS]   # CC0/CC-BY animal calls, no key
   python -m soundscape freesound login                                    # prints `export FREESOUND_OAUTH_TOKEN=...`
   python -m soundscape soundtrack analyse <file> --id ID | compare <render> --id ID [--asset]   # replicate, not copy (ADR-029)
   python -m soundscape music fit <loop.wav> -o <take.wav>                    # a composed loop -> a music layer's take (ADR-028)
@@ -157,6 +158,19 @@ def _freesound(args) -> int:
     else:
         added = fetch(_load_valid(args.manifest), key_from_env(), per_layer=args.per_layer,
                       oauth=oauth, dry_run=args.dry_run, **kw)
+    print(f"added {len(added)} assets")
+    return 0
+
+
+def _inaturalist(args) -> int:
+    from .inaturalist import fetch, fetch_ids
+    kw = {"catalogue_path": args.catalogue} if args.catalogue else {}
+    if args.ids:
+        if not args.layer:
+            raise SystemExit("--ids needs --layer")
+        added = fetch_ids(_load_valid(args.manifest), args.layer, [int(i) for i in args.ids.split(",")], **kw)
+    else:
+        added = fetch(_load_valid(args.manifest), per_layer=args.per_layer, dry_run=args.dry_run, **kw)
     print(f"added {len(added)} assets")
     return 0
 
@@ -424,6 +438,16 @@ def main(argv: list[str] | None = None) -> int:
     fs.add_argument("--dry-run", action="store_true")
     fs.add_argument("--catalogue")
     fs.set_defaults(fn=_freesound)
+
+    na = sub.add_parser("inaturalist", help="fill animal-call gaps from iNaturalist (CC0/CC-BY, research grade; no key)")
+    na.add_argument("action", choices=["fetch"])
+    na.add_argument("manifest")
+    na.add_argument("--per-layer", type=int, default=3)
+    na.add_argument("--layer", help="with --ids: the layer these sounds are for")
+    na.add_argument("--ids", help="comma-separated iNaturalist observation ids chosen by a curator")
+    na.add_argument("--dry-run", action="store_true")
+    na.add_argument("--catalogue")
+    na.set_defaults(fn=_inaturalist)
 
     ab = sub.add_parser("abtest", help="blind A/B listening tests: build clips + page, analyse results")
     ab.add_argument("action", choices=["build", "analyse"])
