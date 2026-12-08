@@ -85,7 +85,7 @@
     },
 
     "brief": {
-      "description": "Owned by soundscape-director.",
+      "description": "Owned by aura-studio.",
       "type": "object", "additionalProperties": false,
       "required": ["request", "interpretation", "use_context", "must_include", "must_avoid"],
       "properties": {
@@ -204,7 +204,7 @@
     },
 
     "mood": {
-      "description": "Owned by soundscape-director.",
+      "description": "Owned by aura-studio.",
       "type": "object", "additionalProperties": false,
       "required": ["descriptors", "energy", "tension", "brightness"],
       "properties": {
@@ -539,7 +539,7 @@
     },
 
     "quality": {
-      "description": "Owned by soundscape-director. Targets for Phase 4 evaluation.",
+      "description": "Owned by aura-studio. Targets for Phase 4 evaluation.",
       "type": "object", "additionalProperties": false,
       "required": ["dimension_targets", "avoid", "checks"],
       "properties": {

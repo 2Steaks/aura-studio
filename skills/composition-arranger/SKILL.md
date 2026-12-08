@@ -147,6 +147,6 @@ Endless cycle that returns to start (from `examples/rainfall`): `gentle-surge` r
 ## Delegation guidance
 
 - A source seems implausible or missing → **environment-designer**.
-- Brief/use-context conflict (e.g. user wants "lots of birds" for sleep) → **soundscape-director**.
+- Brief/use-context conflict (e.g. user wants "lots of birds" for sleep) → **aura-studio**.
 - A composed music layer → the **music-production** skill (`/music-skill`): hand over tempo, bars (the loop's length), key or mode if the brief sets one, the bands to leave free for the soundmark, and the arrangement each evolution phase needs (e.g. drums out in a quiet phase). Its rendered `loop.wav` then goes through `music fit` and into the catalogue as composed.
 - Phase 2+: exact synthesis parameters → **procedural-audio-designer**; asset choice → **field-recording-curator**; prompt tuning → **generative-audio-designer**; final EQ/reverb/loudness → **audio-mixing-mastering**; scheduling semantics for endless playback → **generative-audio-engineer**. Those skills may refine your `source` and `processing` fields; they must not change roles, timing intent or evolution without your agreement.

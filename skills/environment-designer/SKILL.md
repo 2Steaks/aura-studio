@@ -38,7 +38,7 @@ Does **not** decide levels, timing distributions, layer roles or production meth
 
 ## Inputs and outputs
 
-**Input:** manifest with `brief` and `mood` filled by soundscape-director.
+**Input:** manifest with `brief` and `mood` filled by aura-studio.
 
 **Output:** the same manifest with:
 
@@ -115,7 +115,7 @@ Full example: `examples/woodland/manifest.json` (`environment`, `time_and_weathe
 
 ## Delegation guidance
 
-- Brief is contradictory or under-specified in a way that changes the place → back to **soundscape-director**.
+- Brief is contradictory or under-specified in a way that changes the place → back to **aura-studio**.
 - Levels, timing, layering, production method → **composition-arranger** (don't pre-empt it).
 - "Can we actually get a recording of X?" → **field-recording-curator** (Phase 2). Until then, note availability doubts in `plausibility`.
 - Reverb/IR selection detail → **audio-mixing-mastering** (Phase 2). You set intent (`rt60_s`, character); it implements.

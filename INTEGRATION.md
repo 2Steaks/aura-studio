@@ -4,7 +4,7 @@ For a Claude Code session opened in the app's repository (e.g. Aura). Read this,
 
 ## What this repo is
 
-- **11 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `soundscape-director`.
+- **11 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `aura-studio`.
 - **A Python engine** (`soundscape/`): manifests in, audio out. One-shot render, endless streaming player (stateless windows, resume, transitions), quality analysis, blind listening tests, listener preferences.
 - **Pieces signed off by a person after blind tests:** `examples/woodland`, `examples/woodland-endless`, `examples/rainfall`. `examples/ocean` is not reworked yet (still synthesised).
 - **Decisions and limits:** `documentation/architecture.md` (ADRs 001-027, known limitations). **Open work:** `documentation/tickets.md`.
@@ -33,7 +33,7 @@ Pick by reading the app: its platform, how it plays audio today, whether it has 
 
 1. **Audio quality and licences.** The three signed-off pieces use Freesound originals; the rest of the catalogue is still lossy previews (`quality.issues: lossy-preview`). Swap in the rest. Audio is never committed here: the app's import brings its own encoded copies. Every CC-BY asset needs credit in the app: see `CREDITS.md` and each asset's `licence.attribution`. NC licences are never used.
 2. **Preferences per user.** `soundscape/preferences.py` stores `~/.soundscape/preferences/<listener>.json` on one machine. An app needs per-user storage (server or device) behind the same schema (`schemas/preferences.schema.json`).
-3. **Content.** Three signed-off pieces. More need the same loop: curate recordings, arrange, blind test, sign-off by a person (see `soundscape-director`).
+3. **Content.** Three signed-off pieces. More need the same loop: curate recordings, arrange, blind test, sign-off by a person (see `aura-studio`).
 4. **Evidence.** Listening tests so far had one listener. Run `abtest` with several before launch.
 5. **Hygiene.** CI for the test suite; the Freesound API key must come from the environment (`FREESOUND_API_KEY`), never the repo.
 

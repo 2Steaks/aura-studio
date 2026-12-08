@@ -6,7 +6,7 @@
 user request
     │
     ▼
-soundscape-director ──► brief, mood, duration, quality
+aura-studio ──► brief, mood, duration, quality
     │
     ├─► environment-designer ──► environment, time_and_weather
     │
@@ -30,7 +30,7 @@ The manifest is shared; each section has exactly one owner. Others send notes to
 
 | Section | Owner | May refine later |
 |---|---|---|
-| brief, mood, duration, seed, quality, status, reviews | soundscape-director | preference-learner (inputs only) |
+| brief, mood, duration, seed, quality, status, reviews | aura-studio | preference-learner (inputs only) |
 | environment, time_and_weather | environment-designer | none |
 | layers (roles, timing, space, variation, triggers) | composition-arranger | generative-audio-engineer (scheduling semantics) |
 | layers[].source | composition-arranger (method + requirements) | curator / procedural / generative designers (assets, parameters) |
@@ -160,6 +160,10 @@ The manifest is shared; each section has exactly one owner. Others send notes to
 ### ADR-030 Use-context defaults name their evidence, graded
 **Decision:** each use context with a research base has a research skill (focus-research, which covers ADHD; sleep-research; relaxation-research; meditation-research). Each keeps its findings in `references/evidence.md` with the study, sample, effect, limits, a link and the date checked, graded A (consistent meta-analyses or randomised studies), B (agreement with caveats), C (small, unreplicated or interested-funder), D (inconsistent or null), or Craft (no research found). The director consults the skill for a brief and records its notes as "per <skill> (grade): …" so every evidence-based choice can be traced; craft stays labelled craft. A listener's taste outranks the averages, with any conflict noted once. Nothing in these skills supplies listener-facing claims: the research informs design only (AURA's `CLAIM_WORDS` agree). Background and immersion get none: they are about listening pleasure, judged by listening tests.
 **Why:** the use-context table was craft with one-line reasons and no sources (2026-12-08). Checking it found real support (no transients in sleep; no lyrics for focus; music and nature for relaxation), a conflict (focus's "unpredictable detail" is a changing-state sound that costs reading and memory), and a new harm signal (continuous pink noise cut REM sleep, Basner et al. 2026). **Limits:** citations checked against publisher or PubMed pages, not every full text; grades are this repo's judgement; the evidence moves, so each file carries its check date.
+
+### ADR-031 This repo is AURA's studio; the director is aura-studio
+**Decision:** everything the AURA app plays is designed, made, checked and signed off here; AURA only imports the result (its `npm run import-piece`, `compare-piece`, `upload-pieces`). The entry skill, formerly soundscape-director, is `aura-studio`: it asks the category first (ADR-030) and ends by handing the approved manifest to AURA's import. Records made before 2026-12-08 keep the name `soundscape-director` (reviews, contributors, listening tests): they say who did what then.
+**Why:** the owner (2026-12-08): "the whole point of this repo is to be paired with the Aura app. The Aura app is only meant to ingest what's produced." Two skills called aura-studio, one per repo, had been making pieces in both places.
 
 ## Known limitations
 

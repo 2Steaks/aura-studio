@@ -86,4 +86,4 @@ Make a soundscape that can play forever without the listener ever noticing machi
 - Densities, rates, phases or triggers feel wrong (not broken) → **composition-arranger**.
 - Levels, tone, space, loudness targets → **audio-mixing-mastering**.
 - A recording repeats because it is too short or too distinctive → **field-recording-curator** (more or longer material).
-- Thresholds (seam, repetition, loudness tolerance) need calibrating against listeners → **audio-quality-engineer** (Phase 4) and **soundscape-director**.
+- Thresholds (seam, repetition, loudness tolerance) need calibrating against listeners → **audio-quality-engineer** (Phase 4) and **aura-studio**.

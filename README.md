@@ -12,7 +12,7 @@ AI sound-design system: portable agent skills that turn a natural-language reque
 | `schemas/audio-asset.schema.json` | Catalogue format for recordings/generated clips: licence, provenance, technical metadata |
 | `soundscape/` | Validator: schema + semantic rules + craft warnings |
 | `soundscape/render/` | Timeline compiler, procedural models, mixing engine, quality analysis |
-| `skills/soundscape-director` | Brief, quality bar, delegation, review; prepares evidence for a person's sign-off |
+| `skills/aura-studio` | Brief, quality bar, delegation, review; prepares evidence for a person's sign-off |
 | `skills/environment-designer` | Acoustic space, plausible sources, exclusions |
 | `skills/composition-arranger` | Layers, timing, space, variation, evolution, mix intent |
 | `skills/field-recording-curator` | Find, vet, segment and catalogue recordings |
@@ -48,7 +48,7 @@ python -m soundscape catalogue add robin.wav --id robin-01 --tags robin,erithacu
 pytest
 ```
 
-In Claude Code the skills load by themselves when you work in this repo: `.claude/skills/` links to each one in `skills/`, so they stay in step with it. For another Agent-Skills-compatible agent, copy `skills/*` into its skills folder. Start with `soundscape-director`.
+In Claude Code the skills load by themselves when you work in this repo: `.claude/skills/` links to each one in `skills/`, so they stay in step with it. For another Agent-Skills-compatible agent, copy `skills/*` into its skills folder. Start with `aura-studio`.
 
 ## Design in one paragraph
 

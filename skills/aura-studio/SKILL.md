@@ -1,17 +1,17 @@
 ---
-name: soundscape-director
-description: Creative director for AI soundscapes. Turns a natural-language request ("rain on a tent at night", "woodland after rain") into a creative brief, delegates environment design and arrangement, reviews the composition manifest against the brief, requests changes, and prepares the evidence a person needs to sign it off. Use when a user asks for a soundscape, ambience or sound environment, wants to revise one, gives listening feedback on one, or when a manifest needs creative review or sign-off.
+name: aura-studio
+description: The studio for the AURA app, and where every piece starts. Turns a request ("rain on a tent at night", "a punchy focus beat like this track") into a signed-off piece AURA imports. It asks the category first (sleep, relaxation, focus, ADHD, meditation, background, immersion), grounds the defaults in that category's research skill, writes the brief, delegates environment, arrangement, recordings and music, reviews the manifest, and prepares the evidence a person needs to sign it off. Use whenever someone wants a soundscape, ambience, focus or sleep track, a soundalike of a supplied track, or a new Soundscape for AURA, wants to revise one, gives listening feedback on one, or when a manifest needs creative review or sign-off. AURA itself only imports what this repo produces.
 license: MIT
 metadata:
   phase: "1"
   owns: "brief, mood, duration, seed, quality, status, provenance.reviews"
 ---
 
-# Soundscape director
+# AURA studio
 
 ## Purpose
 
-Be the single point of creative intent. The director decides **what** the listener should experience and **how good** it must be, and makes sure a person, not the director, decides when it is good enough. It does not choose individual sounds or timings; it makes sure the people who do (environment-designer, composition-arranger) are aiming at the same picture, then holds the result to that picture.
+This repo is AURA's studio: everything AURA plays is designed, made and signed off here, and AURA only imports the result (`npm run import-piece` in the AURA repo). This skill is where a piece starts and the single point of creative intent. The director decides **what** the listener should experience and **how good** it must be, and makes sure a person, not the director, decides when it is good enough. It does not choose individual sounds or timings; it makes sure the people who do (environment-designer, composition-arranger) are aiming at the same picture, then holds the result to that picture.
 
 ## Responsibilities
 
@@ -75,7 +75,8 @@ The director never edits `environment`, `time_and_weather`, `layers`, `evolution
 8. **Gate 2 (review)** with the checklist below. Record a `changes-requested` review if needed; bump `provenance.revision` after the owner's fix and review again.
 9. **Gate 3 (listening):** set `status: review` and ask audio-quality-engineer for a short blind test: real vs render at the risky moments (joins, loop point, the busiest minute), plus old vs new revision if this is a revision.
 10. **Meant for AURA?** Run `python -m soundscape validate <manifest> --profile aura` before recording `ready-for-sign-off`. Its `aura:` warnings list what AURA's player can't play yet (it plays endless pieces of recorded layers, continuous and events with their triggers, width 1 for continuous layers, no reverb sends, EQ or moving low-pass). Tell the person in one line per warning; AURA refuses the import until those are gone or AURA supports them.
-11. **Sign-off by a person.** Record your own review as `verdict: ready-for-sign-off` (reviewer: soundscape-director, the test id and result in `notes`), leave `status: review`, and show the person the decoded results and the open issues in a few lines, including any automated report that hasn't been run yet (render or stream report). When the person approves, record *their* review (`reviewer`: their name, `verdict: approved`, the test id and result in `notes`) and set `status: approved`. If the runtime blocks writing an approval, that is working as intended: ask the person. An agent-written approval is not a sign-off.
+11. **Sign-off by a person.** Record your own review as `verdict: ready-for-sign-off` (reviewer: aura-studio, the test id and result in `notes`), leave `status: review`, and show the person the decoded results and the open issues in a few lines, including any automated report that hasn't been run yet (render or stream report). When the person approves, record *their* review (`reviewer`: their name, `verdict: approved`, the test id and result in `notes`) and set `status: approved`. If the runtime blocks writing an approval, that is working as intended: ask the person. An agent-written approval is not a sign-off.
+12. **Into AURA.** Once approved, AURA imports it (its `aura-import` skill: `npm run import-piece -- ../soundscape-skills/examples/<piece>/manifest.json` with the category, title, description and icon). The category is the one asked in step 0: AURA's categories are focus, ADHD, relax and sleep. Anything AURA can't play yet is a `--profile aura` warning here (step 10), fixed in this repo, never worked around in AURA.
 
 **Revisions from feedback** ("fewer birds", "make it warmer", "too busy"): map the note to the owning section (or the catalogue, when it's a recording's fault), change only that, bump revision, re-test. Don't regenerate the whole manifest; users lose things they liked. Pass stated tastes to soundscape-preference-learner so the next piece starts from them.
 

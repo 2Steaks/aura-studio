@@ -7,7 +7,7 @@ description: What published research says about sound while working, studying or
 
 ## Purpose
 
-Give the soundscape-director and the arranger an honest account of what is known about sound and concentration, so a focus piece's defaults rest on evidence where there is some and are labelled as craft where there isn't. The skill grades each finding, says what it implies for a piece, and keeps the line between "the studies suggest" and "this will help you" that no piece may cross.
+Give the aura-studio and the arranger an honest account of what is known about sound and concentration, so a focus piece's defaults rest on evidence where there is some and are labelled as craft where there isn't. The skill grades each finding, says what it implies for a piece, and keeps the line between "the studies suggest" and "this will help you" that no piece may cross.
 
 ## Responsibilities
 
@@ -92,7 +92,7 @@ Answer, short: nothing is "proven" for everyone. Best supported: no lyrics or sp
 
 | Need | Delegate to | Hand over |
 |---|---|---|
-| The brief and its defaults | soundscape-director | design notes with grades |
+| The brief and its defaults | aura-studio | design notes with grades |
 | Turning notes into layers, levels, timing | composition-arranger | prefer/avoid list, what goes on its own slider |
 | This listener's own taste | soundscape-preference-learner | the listener id; their preferences outrank averages |
 | Sleep, relaxation or meditation contexts | sleep-research, relaxation-research, meditation-research | the brief |

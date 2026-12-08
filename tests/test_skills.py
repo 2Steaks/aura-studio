@@ -24,7 +24,7 @@ def parse(path: Path):
 
 
 def test_phase1_skills_present():
-    assert {p.name for p in SKILLS} >= {"soundscape-director", "environment-designer", "composition-arranger"}
+    assert {p.name for p in SKILLS} >= {"aura-studio", "environment-designer", "composition-arranger"}
 
 
 @pytest.mark.parametrize("skill", SKILLS, ids=lambda p: p.name)

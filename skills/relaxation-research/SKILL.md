@@ -7,7 +7,7 @@ description: What published research says about sound for relaxing and recoverin
 
 ## Purpose
 
-Give the soundscape-director and the arranger an honest account of what is known about sound and relaxation, the context with the best evidence of all, so a relaxation piece's defaults rest on it and its craft choices are labelled as craft.
+Give the aura-studio and the arranger an honest account of what is known about sound and relaxation, the context with the best evidence of all, so a relaxation piece's defaults rest on it and its craft choices are labelled as craft.
 
 ## Responsibilities
 
@@ -81,7 +81,7 @@ Answer, short: music is the best supported (A): many trials show lower heart rat
 
 | Need | Delegate to | Hand over |
 |---|---|---|
-| The brief and its defaults | soundscape-director | design notes with grades |
+| The brief and its defaults | aura-studio | design notes with grades |
 | Which nature sounds, where | environment-designer | water, birdsong, what to exclude (urban, mechanical) |
 | Layers, tempo, evolution | composition-arranger | prefer/avoid list |
 | Relaxing before sleep | sleep-research | the brief |

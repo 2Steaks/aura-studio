@@ -51,7 +51,7 @@ Audio quality is the product's main differentiator, so it needs evidence, not op
 
 ## Workflow
 
-**Before a render goes to sign-off** (a person approves; see soundscape-director)
+**Before a render goes to sign-off** (a person approves; see aura-studio)
 1. `python -m soundscape render <m> -o r.wav --report r.json` (and `--binaural` if it will ship that way). All non-provisional checks pass, or each failure has a named owner and decision.
 2. Compare against references: `profile()` + `compare_to_references()` for the scene tag; list findings outside the real range.
 3. Endless pieces: `stream --seconds 3600 --report` → loudness, peaks, clicks, cycle-seam excess, near repeats.
@@ -102,5 +102,5 @@ Audio quality is the product's main differentiator, so it needs evidence, not op
 - Fix is balance/tone/space/loudness → **audio-mixing-mastering**.
 - Fix is timing/density/evolution → **composition-arranger**.
 - Engine behaviour (seams, determinism, scheduling) → **generative-audio-engineer**.
-- Thresholds or targets should change → **soundscape-director** (owns `quality`), with the evidence.
+- Thresholds or targets should change → **aura-studio** (owns `quality`), with the evidence.
 - Learning one listener's taste (not general quality) → **soundscape-preference-learner** (Phase 5).

@@ -84,7 +84,7 @@ Brief: shingle surf throughout; a piano layer from 3:00 to 10:00, slow (about 66
 
 | Need | Delegate to | Hand over |
 |---|---|---|
-| The brief, mood, sign-off | soundscape-director | the profile's sections, kinds of sound, loudness, `brief.reference` |
+| The brief, mood, sign-off | aura-studio | the profile's sections, kinds of sound, loudness, `brief.reference` |
 | Recordings of the kinds of sound | field-recording-curator | kinds per section; the `--asset` check to run on each candidate |
 | Layers, phases, mix from the section map | composition-arranger | section lengths and what enters and leaves; loudness curve |
 | A music layer | music-production skill, via the arranger's music-layer recipe | tempo, meter, mode, instrumentation, density per section; no melody or chords |

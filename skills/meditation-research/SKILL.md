@@ -7,7 +7,7 @@ description: What published research says about sound during meditation and mind
 
 ## Purpose
 
-Give the soundscape-director an honest account of a thin evidence base: there is little research on which sounds help meditation, so most meditation defaults are craft. This skill says which few findings exist, keeps them in proportion, and stops weak or commercial claims from becoming design reasons.
+Give the aura-studio an honest account of a thin evidence base: there is little research on which sounds help meditation, so most meditation defaults are craft. This skill says which few findings exist, keeps them in proportion, and stops weak or commercial claims from becoming design reasons.
 
 ## Responsibilities
 
@@ -78,6 +78,6 @@ Answer, short: the research is thin. A couple of studies find music without a st
 
 | Need | Delegate to | Hand over |
 |---|---|---|
-| The brief and its defaults | soundscape-director | design notes, grades and craft labels |
+| The brief and its defaults | aura-studio | design notes, grades and craft labels |
 | Tempo, nature sounds | relaxation-research | the brief |
 | Meditating into sleep | sleep-research | the brief |

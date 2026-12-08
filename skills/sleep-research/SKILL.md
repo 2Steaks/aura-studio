@@ -7,7 +7,7 @@ description: What published research says about sound for falling and staying as
 
 ## Purpose
 
-Give the soundscape-director and the arranger an honest account of what is known about sound during sleep, so a sleep piece's defaults rest on evidence where there is some and are labelled as craft where there isn't. Sleep is where a wrong default costs most: a piece plays for hours into a sleeping brain that can't turn it down.
+Give the aura-studio and the arranger an honest account of what is known about sound during sleep, so a sleep piece's defaults rest on evidence where there is some and are labelled as craft where there isn't. Sleep is where a wrong default costs most: a piece plays for hours into a sleeping brain that can't turn it down.
 
 ## Responsibilities
 
@@ -84,7 +84,7 @@ Answer, short: as an all-night background, the evidence is very weak (D), and a 
 
 | Need | Delegate to | Hand over |
 |---|---|---|
-| The brief and its defaults | soundscape-director | design notes with grades |
+| The brief and its defaults | aura-studio | design notes with grades |
 | Layers, levels, fades | composition-arranger | prefer/avoid list, fade or timer |
 | Transient and loudness checks | audio-quality-engineer | the sleep checks to run |
 | Focus, relaxation or meditation contexts | focus-research, relaxation-research, meditation-research | the brief |

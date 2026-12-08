@@ -61,7 +61,7 @@ Listeners say what they want in a few words after each test: "gentle, with the o
 
 **Personalising a manifest**
 5. `python -m soundscape prefs apply <manifest> --listener <id> [-o new.json]` (reads the asset catalogue so avoid rules reach pinned recordings). Active rules apply; tentative and note rules come back as suggestions. Don't go further than the rules by hand (swapping a bed recording is the arranger's call): report it as a suggestion.
-6. Hand the change list to soundscape-director. Applied changes bump the revision and set `status: review`: the listener signs off, not you.
+6. Hand the change list to aura-studio. Applied changes bump the revision and set `status: review`: the listener signs off, not you.
 
 **Feedback in chat** ("quieter please") is evidence too: record it with `test: "chat"` and the date.
 
@@ -103,7 +103,7 @@ On the standard woodland the same file applies `max-loudness-lufs` (-24 → -27)
 
 ## Delegation guidance
 
-- Turning changes into a revised piece and getting sign-off → **soundscape-director**.
+- Turning changes into a revised piece and getting sign-off → **aura-studio**.
 - Comments that point at a recording fault (hum, whirring, static, clicks) → **field-recording-curator** / **audio-quality-engineer**.
 - New listening tests to settle a tentative preference → **audio-quality-engineer** (a `prefer` trial isolating that one change).
 - Layer cuts and level changes beyond what a rule does → **composition-arranger** / **audio-mixing-mastering**.

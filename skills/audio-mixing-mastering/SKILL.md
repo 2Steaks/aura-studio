@@ -96,4 +96,4 @@ Woodland rev 2 → rev 4 (see its review notes):
 - An event is inaudible because there are too many things at once → **composition-arranger** (density/timing), not more gain.
 - A layer sounds fake at any level → **procedural-audio-designer** / **field-recording-curator** / **generative-audio-designer**, depending on its source.
 - The space itself is wrong (forest sounds like a hall) → **environment-designer** (acoustic_space values).
-- Thresholds themselves look wrong after listening → **soundscape-director** (it owns `quality`).
+- Thresholds themselves look wrong after listening → **aura-studio** (it owns `quality`).
