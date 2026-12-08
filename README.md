@@ -23,6 +23,7 @@ AI sound-design system: portable agent skills that turn a natural-language reque
 | `evaluations/` | Reference library, benchmark baselines, listening tests |
 | `skills/audio-mixing-mastering` | Balance, tone, depth, loudness via the render-and-measure loop |
 | `skills/focus-research`, `sleep-research`, `relaxation-research`, `meditation-research` | What research says about sound for each use context, graded A-D, as design notes for the director; never claims (ADR-030) |
+| `tools/aura/` | Tools that make material for AURA's built-in engine (the beat's hits, recorded sets) and write it into an AURA checkout (ADR-033) |
 | `skills/soundscape-preference-learner` | Listener tastes from test results and feedback, stored in `~/.soundscape/preferences`, applied to manifests |
 | `schemas/preferences.schema.json` | Listener preferences: statement, rule, evidence for/against, status |
 | `examples/` | Woodland after rain (reference), rain on a tent (endless/sleep), shingle beach (focus) |

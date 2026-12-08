@@ -1,0 +1,118 @@
+{
+  "$schema": "https://aura.local/schema/composition-manifest.schema.json",
+  "manifestVersion": "1.0.0",
+  "id": "night-crickets",
+  "title": "Crickets on a warm summer night",
+  "brief": "A warm, still summer night by a brook at the edge of a meadow: the water close, crickets singing softly around it, the air barely moving.",
+  "seed": 20261130,
+  "environment": {
+    "biome": "temperate-grassland",
+    "region": "GB",
+    "season": "summer",
+    "month": 8,
+    "timeOfDay": "night",
+    "weather": {
+      "condition": "clear",
+      "windBeaufort": 1,
+      "temperatureC": 18,
+      "groundState": "dry"
+    },
+    "acoustics": {
+      "space": "open-field",
+      "airAbsorption": true
+    }
+  },
+  "mood": {
+    "descriptors": ["still", "warm", "hushed"],
+    "useCase": "sleep"
+  },
+  "listener": {
+    "format": "stereo"
+  },
+  "master": {
+    "targetLufs": -20,
+    "truePeakDbtp": -1,
+    "limiter": true,
+    "sampleRate": 48000
+  },
+  "layers": [
+    {
+      "id": "crickets",
+      "name": "Crickets in the meadow",
+      "role": "texture",
+      "plane": "midground",
+      "source": {
+        "type": "procedural",
+        "generator": "insect-chorus",
+        "rationale": "Synthesised by AURA: never repeats."
+      },
+      "gainDb": -16,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    },
+    {
+      "id": "far-brook",
+      "name": "Brook nearby",
+      "role": "bed",
+      "plane": "midground",
+      "source": {
+        "type": "procedural",
+        "generator": "stream",
+        "rationale": "Synthesised by AURA: never repeats."
+      },
+      "gainDb": -8,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    },
+    {
+      "id": "night-air",
+      "name": "Night air barely moving",
+      "role": "texture",
+      "plane": "background",
+      "source": {
+        "type": "procedural",
+        "generator": "wind",
+        "rationale": "Synthesised by AURA: never repeats."
+      },
+      "gainDb": -18,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    }
+  ],
+  "ecology": {
+    "assumptions": ["Late summer, lowland meadow: crickets sing through the night."],
+    "excluded": [
+      {
+        "sound": "birdsong",
+        "reason": "Night: songbirds are quiet."
+      }
+    ]
+  },
+  "extensions": {
+    "aura": {
+      "category": "sleep",
+      "title": "Night Crickets",
+      "icon": "crickets",
+      "description": "A brook running softly through a warm, still night, crickets singing around it and the air barely moving.",
+      "gainDb": 3.2
+    }
+  }
+}

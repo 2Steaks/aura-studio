@@ -1,0 +1,536 @@
+{
+  "$schema": "https://aura.local/schema/composition-manifest.schema.json",
+  "manifestVersion": "1.0.0",
+  "id": "humpback-song",
+  "title": "Humpback whales singing, heard underwater",
+  "brief": "Whale sounds. Interpreted as humpback whale song heard as a hydrophone hears it: a few metres down in warm, clear water off Maui in winter, one singer a few hundred metres away, another far off, the reef's crackle all around.",
+  "seed": 20261201,
+  "environment": {
+    "biome": "tropical-coastal-ocean",
+    "region": "US-HI",
+    "habitatDetail": "Auau Channel between Maui and Lanai: 50-100 m deep, sandy bottom with patch reef; the listener (hydrophone) 5 m down, 1 km offshore.",
+    "season": "winter",
+    "month": 2,
+    "timeOfDay": "midday",
+    "weather": {
+      "condition": "clear",
+      "windBeaufort": 2,
+      "temperatureC": 24
+    },
+    "acoustics": {
+      "space": "open-beach",
+      "reverb": {
+        "preset": "underwater-shallow",
+        "rt60Seconds": 2.5,
+        "preDelayMs": 4,
+        "highFrequencyDampingHz": 6000,
+        "earlyReflections": "dense"
+      },
+      "airAbsorption": false,
+      "backgroundNoiseFloorDb": 45
+    }
+  },
+  "mood": {
+    "descriptors": ["vast", "slow", "enveloping", "calm"],
+    "energy": 0.2,
+    "density": 0.35,
+    "intimacy": 0.4,
+    "useCase": "sleep"
+  },
+  "listener": {
+    "format": "stereo",
+    "headingDeg": 0
+  },
+  "master": {
+    "targetLufs": -24,
+    "truePeakDbtp": -2,
+    "loudnessRangeLu": 12,
+    "limiter": true,
+    "sampleRate": 48000
+  },
+  "controls": [
+    {
+      "id": "song-intensity",
+      "description": "How strongly the near singer is singing: rises through a theme, falls between songs. Drives its level and rate.",
+      "generator": "perlin",
+      "range": [0.4, 1],
+      "params": {
+        "periodSeconds": 240,
+        "octaves": 2
+      }
+    },
+    {
+      "id": "swell",
+      "description": "Slow sea-state swell: the surface surge and the distant surf rumble rise and fall together.",
+      "generator": "random-walk",
+      "range": [0.2, 0.6],
+      "params": {
+        "stepPerSecond": 0.004
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "ocean-bed-gen",
+      "kind": "generated",
+      "status": "placeholder"
+    },
+    {
+      "id": "humpback-near-rec",
+      "kind": "recorded",
+      "status": "placeholder",
+      "searchHints": {
+        "query": "humpback whale song hydrophone Hawaii Maui",
+        "species": "Megaptera novaeangliae",
+        "libraries": [
+          "NOAA / US National Park Service hydrophone recordings (US government work: public domain, check each)",
+          "Watkins Marine Mammal Sound Database (check terms: not cleared for commercial use by default)",
+          "freesound:license=cc0",
+          "own-library"
+        ],
+        "mustHave": [
+          "a full song cycle (10-20 min) or at least several themes",
+          "units separable: moans, whoops, grunts, upsweeps",
+          "single dominant singer",
+          "no clipping"
+        ],
+        "mustAvoid": [
+          "boat engines or propeller noise",
+          "voices or divers' breathing",
+          "music beds",
+          "heavy processing or added reverb",
+          "pitch-shifted 'relaxation' edits"
+        ]
+      },
+      "slices": []
+    },
+    {
+      "id": "humpback-far-rec",
+      "kind": "recorded",
+      "status": "placeholder",
+      "searchHints": {
+        "query": "distant humpback chorus hydrophone multiple singers",
+        "species": "Megaptera novaeangliae",
+        "libraries": ["NOAA / NPS hydrophone recordings", "freesound:license=cc0", "own-library"],
+        "mustHave": ["several faint singers overlapping", "long take (5+ min)"],
+        "mustAvoid": ["engines", "one loud singer dominating"]
+      }
+    },
+    {
+      "id": "spinner-dolphins-rec",
+      "kind": "recorded",
+      "status": "placeholder",
+      "searchHints": {
+        "query": "spinner dolphin whistles hydrophone Hawaii",
+        "species": "Stenella longirostris",
+        "libraries": ["NOAA / NPS hydrophone recordings", "freesound:license=cc0"],
+        "mustHave": ["whistles separable", "at least 8 distinct whistles"],
+        "mustAvoid": ["engines", "clicks only (echolocation trains are harsh)"]
+      }
+    }
+  ],
+  "generationRequests": [
+    {
+      "id": "ocean-bed-prompt",
+      "task": "text-to-audio",
+      "prompt": "Underwater ambience recorded with a hydrophone a few metres down in warm open ocean: a soft, deep, even rumble of distant water movement, very slow swells, muffled and enveloping, no distinct events.",
+      "negativePrompt": "whales, dolphins, clicks, boat engines, propellers, bubbles from a diver, breathing, music, surface waves breaking, wind, gulls",
+      "durationSeconds": 120,
+      "loopable": true,
+      "variations": 3,
+      "seed": 3101,
+      "outputAssetId": "ocean-bed-gen",
+      "requirements": {
+        "commercialUse": true,
+        "stereo": true,
+        "minSampleRate": 44100
+      },
+      "providerHints": [
+        {
+          "provider": "stability",
+          "model": "stable-audio-3",
+          "params": {
+            "duration": 120
+          },
+          "reason": "a long, featureless bed in one take keeps seams rare"
+        }
+      ],
+      "acceptance": {
+        "mustHear": ["continuous low rumble", "slow undulation"],
+        "mustNotHear": ["animal calls", "engines", "audible loop seam"],
+        "maxEventsPerMinute": 1,
+        "maxSpectralCentroidHz": 500
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "ocean-bed",
+      "name": "Open water",
+      "description": "The floor: the deep, even rumble of the ocean around the hydrophone. Without it the song floats in nothing.",
+      "role": "bed",
+      "plane": "background",
+      "source": {
+        "type": "hybrid",
+        "layers": [
+          {
+            "type": "generated",
+            "requestIds": ["ocean-bed-prompt"],
+            "rationale": "Featureless underwater room tone is hard to record without a boat or a call in it; generators do this well and it has no motifs to betray a loop."
+          },
+          {
+            "type": "procedural",
+            "generator": "custom",
+            "customRef": "underwater-rumble",
+            "params": {
+              "noise": "brown",
+              "lowpassHz": 400
+            },
+            "rationale": "A filtered-noise layer under the generated bed, moved by the swell control, so the bed never repeats."
+          }
+        ],
+        "rationale": "Generated texture for realism, procedural noise underneath for endless variation and the swell."
+      },
+      "x-aura-source": "none",
+      "gainDb": -12,
+      "eq": [
+        {
+          "type": "highpass",
+          "frequencyHz": 25,
+          "slopeDbPerOct": 12
+        },
+        {
+          "type": "lowpass",
+          "frequencyHz": 1500
+        }
+      ],
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 360
+      },
+      "playback": {
+        "mode": "loop",
+        "loop": {
+          "strategy": "crossfade-segments",
+          "crossfadeSeconds": 8,
+          "segmentSeconds": [40, 90],
+          "randomStartOffset": true,
+          "assetOrder": "shuffle-no-repeat"
+        },
+        "fadeInSeconds": 10
+      },
+      "variation": {
+        "modulators": [
+          {
+            "target": "gainDb",
+            "source": "swell",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "snapping-shrimp",
+      "name": "Reef crackle (snapping shrimp)",
+      "description": "The constant fizzing crackle every tropical hydrophone hears: thousands of snapping shrimp on the reef.",
+      "role": "texture",
+      "plane": "midground",
+      "species": "Alpheidae",
+      "source": {
+        "type": "procedural",
+        "generator": "custom",
+        "customRef": "crackle",
+        "params": {
+          "clicksPerSecond": [300, 900],
+          "clickMs": [0.2, 1],
+          "bandpassHz": [2000, 9000]
+        },
+        "rationale": "Dense random clicks are trivially synthesised and never repeat; a recording would need a long take and carry boats."
+      },
+      "x-aura-source": "none",
+      "gainDb": -22,
+      "eq": [
+        {
+          "type": "highshelf",
+          "frequencyHz": 6000,
+          "gainDb": -4
+        }
+      ],
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 360
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      },
+      "variation": {
+        "modulators": [
+          {
+            "target": "gainDb",
+            "source": "swell",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "surf-rumble",
+      "name": "Surf on the reef, far off, through the water",
+      "role": "texture",
+      "plane": "background",
+      "source": {
+        "type": "procedural",
+        "generator": "surf",
+        "params": {
+          "lowpassHz": 300,
+          "breakPeriodSeconds": [8, 14]
+        },
+        "rationale": "Breaking surf heard underwater is only its low rumble; synthesis following the swell control is enough."
+      },
+      "x-aura-source": "none",
+      "gainDb": -24,
+      "eq": [
+        {
+          "type": "lowpass",
+          "frequencyHz": 300
+        }
+      ],
+      "spatial": {
+        "mode": "region",
+        "region": {
+          "azimuthDeg": [60, 120],
+          "distanceM": [800, 1500]
+        }
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 12
+      },
+      "variation": {
+        "modulators": [
+          {
+            "target": "gainDb",
+            "source": "swell",
+            "amount": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "humpback-near",
+      "name": "Humpback singer, a few hundred metres off",
+      "description": "The heart of the scene: one male's song, its themes of moans, whoops and upsweeps repeating and slowly changing.",
+      "role": "event",
+      "plane": "midground",
+      "species": "Megaptera novaeangliae",
+      "source": {
+        "type": "recorded",
+        "assetIds": ["humpback-near-rec"],
+        "rationale": "Humpback song is the most recognisable sound here; no generator or synth gets its structure (units into phrases into themes) or timbre right. Long takes, segment-crossfaded, keep the song's own order within a theme."
+      },
+      "gainDb": -8,
+      "eq": [
+        {
+          "type": "highpass",
+          "frequencyHz": 40
+        }
+      ],
+      "reverbSend": 0.35,
+      "spatial": {
+        "mode": "path",
+        "path": [
+          {
+            "timeSeconds": 0,
+            "azimuthDeg": -30,
+            "distanceM": 300
+          },
+          {
+            "timeSeconds": 900,
+            "azimuthDeg": 10,
+            "distanceM": 450
+          },
+          {
+            "timeSeconds": 1800,
+            "azimuthDeg": -20,
+            "distanceM": 350
+          }
+        ]
+      },
+      "playback": {
+        "mode": "loop",
+        "loop": {
+          "strategy": "crossfade-segments",
+          "crossfadeSeconds": 6,
+          "segmentSeconds": [60, 180],
+          "randomStartOffset": true,
+          "assetOrder": "sequential"
+        },
+        "fadeInSeconds": 20
+      },
+      "variation": {
+        "gainDb": [-3, 1],
+        "modulators": [
+          {
+            "target": "gainDb",
+            "source": "song-intensity",
+            "amount": 6
+          }
+        ]
+      },
+      "priority": 10
+    },
+    {
+      "id": "humpback-far",
+      "name": "Other singers, far away",
+      "role": "texture",
+      "plane": "background",
+      "species": "Megaptera novaeangliae",
+      "source": {
+        "type": "recorded",
+        "assetIds": ["humpback-far-rec"],
+        "rationale": "In the breeding season the channel is full of distant song; a recorded chorus gives the depth a single singer can't."
+      },
+      "gainDb": -20,
+      "eq": [
+        {
+          "type": "lowpass",
+          "frequencyHz": 2500
+        }
+      ],
+      "reverbSend": 0.6,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "loop",
+        "loop": {
+          "strategy": "crossfade-segments",
+          "crossfadeSeconds": 10,
+          "segmentSeconds": [90, 240],
+          "randomStartOffset": true,
+          "assetOrder": "shuffle-no-repeat"
+        },
+        "fadeInSeconds": 30
+      }
+    },
+    {
+      "id": "dolphins",
+      "name": "Spinner dolphins passing",
+      "description": "Now and then, a pod's whistles drift past, then fade.",
+      "role": "event",
+      "plane": "background",
+      "species": "Stenella longirostris",
+      "source": {
+        "type": "recorded",
+        "assetIds": ["spinner-dolphins-rec"],
+        "rationale": "Whistles are identifiable; recordings."
+      },
+      "gainDb": -22,
+      "eq": [
+        {
+          "type": "lowpass",
+          "frequencyHz": 8000
+        }
+      ],
+      "reverbSend": 0.5,
+      "spatial": {
+        "mode": "region",
+        "region": {
+          "azimuthDeg": [-150, 150],
+          "distanceM": [200, 600]
+        }
+      },
+      "playback": {
+        "mode": "events",
+        "schedule": {
+          "process": "bursty",
+          "ratePerMinute": 0.15,
+          "minIntervalSeconds": 300,
+          "burst": {
+            "probability": 0.8,
+            "count": [3, 9],
+            "intervalSeconds": [0.5, 4]
+          }
+        },
+        "maxVoices": 2
+      },
+      "variation": {
+        "pitchSemitones": [-0.5, 0.5],
+        "gainDb": [-4, 2],
+        "selection": "shuffle-no-repeat",
+        "noRepeatWindow": 4
+      }
+    }
+  ],
+  "timeline": {
+    "mode": "endless",
+    "phases": [
+      {
+        "id": "song",
+        "label": "The near singer in full song",
+        "startSeconds": 0,
+        "transitionSeconds": 60
+      },
+      {
+        "id": "pause",
+        "label": "Between songs: the singer surfaces to breathe; the distant chorus carries",
+        "startSeconds": 1500,
+        "transitionSeconds": 90,
+        "layerOverrides": {
+          "humpback-near": {
+            "gainDbOffset": -18
+          },
+          "humpback-far": {
+            "gainDbOffset": 3
+          }
+        }
+      },
+      {
+        "id": "return",
+        "label": "The song returns",
+        "startSeconds": 1800,
+        "transitionSeconds": 90
+      }
+    ]
+  },
+  "ecology": {
+    "assumptions": [
+      "'Whale sounds' read as humpback song, heard underwater: above water only blows and splashes carry.",
+      "Maui's Auau Channel in February, the peak of the humpback breeding season, when males sing for hours.",
+      "Only males sing, one song shared across the population that season, its themes in a fixed order; a singer stops to breathe every 10-20 minutes."
+    ],
+    "excluded": [
+      {
+        "sound": "gulls, wind, waves breaking",
+        "reason": "Above-water sounds don't carry to a hydrophone except as low rumble."
+      },
+      {
+        "sound": "orca calls",
+        "reason": "Orcas are rare in Hawaiian waters and would not share a scene with a singing humpback."
+      },
+      {
+        "sound": "blue whale calls",
+        "reason": "Mostly infrasonic, and not in this channel in winter."
+      },
+      {
+        "sound": "boat engines",
+        "reason": "Real, but the brief asks for whales; add as an intrusion only if wanted."
+      }
+    ],
+    "verifyWith": [
+      "NOAA Hawaiian Islands Humpback Whale National Marine Sanctuary",
+      "Au et al. (2006), Acoustic properties of humpback whale songs, JASA"
+    ]
+  },
+  "extensions": {
+    "aura": {
+      "category": "sleep",
+      "title": "Whale Song",
+      "icon": "waves",
+      "description": "Humpback whales singing in warm water, heard from just below the surface, the reef crackling softly all around.",
+      "gainDb": 0
+    }
+  }
+}

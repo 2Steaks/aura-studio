@@ -1,0 +1,159 @@
+{
+  "$schema": "https://aura.local/schema/composition-manifest.schema.json",
+  "manifestVersion": "1.0.0",
+  "id": "rain-on-leaves",
+  "title": "Steady rain on a broadleaf canopy",
+  "brief": "Steady, unhurried rain falling on a broadleaf wood in late summer. A soft breeze moves the leaves now and then, and thunder rolls very far off.",
+  "seed": 20261130,
+  "environment": {
+    "biome": "temperate-broadleaf-woodland",
+    "region": "GB",
+    "habitatDetail": "Oak and beech canopy over a leaf-litter floor, the listener under the trees.",
+    "season": "summer",
+    "month": 8,
+    "timeOfDay": "afternoon",
+    "weather": {
+      "condition": "rain",
+      "windBeaufort": 2,
+      "temperatureC": 17,
+      "groundState": "wet"
+    },
+    "acoustics": {
+      "space": "open-forest",
+      "reverb": {
+        "preset": "forest-damp",
+        "rt60Seconds": 1.2,
+        "earlyReflections": "sparse"
+      },
+      "airAbsorption": true
+    }
+  },
+  "mood": {
+    "descriptors": ["steady", "enclosed", "soft"],
+    "energy": 0.3,
+    "density": 0.6,
+    "intimacy": 0.7,
+    "useCase": "immersion"
+  },
+  "listener": {
+    "format": "stereo"
+  },
+  "master": {
+    "targetLufs": -20,
+    "truePeakDbtp": -1,
+    "limiter": true,
+    "sampleRate": 48000
+  },
+  "layers": [
+    {
+      "id": "rain-bed",
+      "name": "Rain on the canopy",
+      "description": "The floor of the mix: a dense, even hiss of drops on leaves overhead.",
+      "role": "bed",
+      "plane": "background",
+      "source": {
+        "type": "procedural",
+        "generator": "rain",
+        "rationale": "Rain is dense noise with no motifs: synthesis never repeats where a loop would."
+      },
+      "gainDb": -8,
+      "spatial": {
+        "mode": "diffuse",
+        "elevationDeg": 30,
+        "widthDeg": 360
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 6
+      }
+    },
+    {
+      "id": "leaves",
+      "name": "Wet leaves moving",
+      "role": "texture",
+      "plane": "midground",
+      "source": {
+        "type": "procedural",
+        "generator": "leaf-rustle",
+        "rationale": "Follows the breeze, which a recording can't."
+      },
+      "gainDb": -16,
+      "spatial": {
+        "mode": "diffuse",
+        "elevationDeg": 20,
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze under the canopy",
+      "role": "texture",
+      "plane": "background",
+      "source": {
+        "type": "procedural",
+        "generator": "wind",
+        "rationale": "Filtered-noise wind never repeats."
+      },
+      "gainDb": -20,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 360
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 10
+      }
+    },
+    {
+      "id": "far-thunder",
+      "name": "Thunder very far off",
+      "role": "event",
+      "plane": "background",
+      "x-aura-source": "thunder",
+      "source": {
+        "type": "procedural",
+        "generator": "custom",
+        "customRef": "aura:thunder",
+        "rationale": "AURA's own synthesised thunder, rare and distant."
+      },
+      "gainDb": -24,
+      "spatial": {
+        "mode": "region",
+        "region": {
+          "distanceM": [3000, 8000]
+        }
+      },
+      "playback": {
+        "mode": "events",
+        "schedule": {
+          "process": "poisson",
+          "ratePerMinute": 0.3,
+          "minIntervalSeconds": 90
+        }
+      }
+    }
+  ],
+  "ecology": {
+    "assumptions": ["Summer rain in a lowland British wood; birds fall quiet in steady rain."],
+    "excluded": [
+      {
+        "sound": "birdsong",
+        "reason": "Birds sing little in steady rain."
+      }
+    ]
+  },
+  "extensions": {
+    "aura": {
+      "category": "relax",
+      "title": "Rain on Leaves",
+      "icon": "rain",
+      "description": "Steady rain on a broadleaf canopy, wet leaves moving in a soft breeze and thunder rolling very far off.",
+      "level": 0.6,
+      "gainDb": 3.6
+    }
+  }
+}

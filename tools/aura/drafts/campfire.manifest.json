@@ -1,0 +1,114 @@
+{
+  "$schema": "https://aura.local/schema/composition-manifest.schema.json",
+  "manifestVersion": "1.0.0",
+  "id": "campfire",
+  "title": "A campfire at dusk",
+  "brief": "A crackling campfire close by at dusk, crickets starting up in the grass around it and a light wind through the trees.",
+  "seed": 20261130,
+  "environment": {
+    "biome": "temperate-broadleaf-woodland",
+    "region": "GB",
+    "season": "summer",
+    "month": 7,
+    "timeOfDay": "dusk",
+    "weather": {
+      "condition": "clear",
+      "windBeaufort": 2,
+      "temperatureC": 16,
+      "groundState": "dry"
+    },
+    "acoustics": {
+      "space": "clearing",
+      "airAbsorption": true
+    }
+  },
+  "mood": {
+    "descriptors": ["close", "crackling", "alive"],
+    "useCase": "focus"
+  },
+  "listener": {
+    "format": "stereo"
+  },
+  "master": {
+    "targetLufs": -20,
+    "truePeakDbtp": -1,
+    "limiter": true,
+    "sampleRate": 48000
+  },
+  "layers": [
+    {
+      "id": "fire",
+      "name": "Campfire, close",
+      "role": "bed",
+      "plane": "foreground",
+      "source": {
+        "type": "procedural",
+        "generator": "custom",
+        "customRef": "aura:bonfire",
+        "rationale": "AURA's own synthesised source."
+      },
+      "gainDb": -10,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      },
+      "x-aura-source": "bonfire"
+    },
+    {
+      "id": "crickets",
+      "name": "Crickets in the grass",
+      "role": "texture",
+      "plane": "midground",
+      "source": {
+        "type": "procedural",
+        "generator": "insect-chorus",
+        "rationale": "Synthesised by AURA: never repeats."
+      },
+      "gainDb": -12,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    },
+    {
+      "id": "breeze",
+      "name": "Light wind in the trees",
+      "role": "texture",
+      "plane": "background",
+      "source": {
+        "type": "procedural",
+        "generator": "wind",
+        "rationale": "Synthesised by AURA: never repeats."
+      },
+      "gainDb": -12,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    }
+  ],
+  "ecology": {
+    "assumptions": ["A summer clearing at dusk: crickets begin as the light goes."]
+  },
+  "extensions": {
+    "aura": {
+      "category": "adhd",
+      "title": "Campfire",
+      "icon": "bonfire",
+      "description": "A crackling campfire close by, the odd pop and hiss, crickets starting up around it and a light wind in the trees.",
+      "gainDb": 6
+    }
+  }
+}

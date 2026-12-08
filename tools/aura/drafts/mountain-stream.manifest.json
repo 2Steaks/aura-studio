@@ -1,0 +1,117 @@
+{
+  "$schema": "https://aura.local/schema/composition-manifest.schema.json",
+  "manifestVersion": "1.0.0",
+  "id": "mountain-stream",
+  "title": "A stream in a pine wood",
+  "brief": "A clear stream running over stones in a high pine wood on a cool morning, wind in the tops of the pines, a bird calling now and then far off.",
+  "seed": 20261130,
+  "environment": {
+    "biome": "temperate-coniferous-forest",
+    "region": "GB",
+    "season": "spring",
+    "month": 5,
+    "timeOfDay": "morning",
+    "weather": {
+      "condition": "clear",
+      "windBeaufort": 3,
+      "temperatureC": 9,
+      "groundState": "damp"
+    },
+    "acoustics": {
+      "space": "riverbank",
+      "airAbsorption": true
+    }
+  },
+  "mood": {
+    "descriptors": ["clear", "steady", "cool"],
+    "useCase": "focus"
+  },
+  "listener": {
+    "format": "stereo"
+  },
+  "master": {
+    "targetLufs": -20,
+    "truePeakDbtp": -1,
+    "limiter": true,
+    "sampleRate": 48000
+  },
+  "layers": [
+    {
+      "id": "stream",
+      "name": "Stream over stones",
+      "role": "bed",
+      "plane": "midground",
+      "source": {
+        "type": "procedural",
+        "generator": "stream",
+        "rationale": "Synthesised by AURA: never repeats."
+      },
+      "gainDb": -8,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    },
+    {
+      "id": "pine-wind",
+      "name": "Wind in the pine tops",
+      "role": "texture",
+      "plane": "background",
+      "source": {
+        "type": "procedural",
+        "generator": "wind",
+        "rationale": "Synthesised by AURA: never repeats."
+      },
+      "gainDb": -11,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "continuous",
+        "fadeInSeconds": 8
+      }
+    },
+    {
+      "id": "far-birds",
+      "name": "A bird calling far off",
+      "role": "event",
+      "plane": "background",
+      "source": {
+        "type": "procedural",
+        "generator": "custom",
+        "customRef": "aura:birds",
+        "rationale": "AURA's own synthesised source."
+      },
+      "gainDb": -24,
+      "spatial": {
+        "mode": "diffuse",
+        "widthDeg": 300
+      },
+      "playback": {
+        "mode": "events",
+        "schedule": {
+          "process": "poisson",
+          "ratePerMinute": 2
+        }
+      },
+      "x-aura-source": "birds"
+    }
+  ],
+  "ecology": {
+    "assumptions": ["Upland conifer wood in spring; birds sparse at this height."]
+  },
+  "extensions": {
+    "aura": {
+      "category": "focus",
+      "title": "Mountain Stream",
+      "icon": "brook",
+      "description": "A clear stream running over stones, wind high in the pines and a bird calling now and then, far off.",
+      "gainDb": 4.7
+    }
+  }
+}
