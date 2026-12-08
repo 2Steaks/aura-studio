@@ -17,3 +17,6 @@ evaluations/listening-tests/*/clips/
 .env
 .venv/
 .DS_Store
+
+# AURA packages are built outputs: `python -m soundscape aura export`
+dist/

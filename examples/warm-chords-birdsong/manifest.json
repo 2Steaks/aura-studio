@@ -113,6 +113,19 @@
       }
     ]
   },
+  "aura": {
+    "category": "relax",
+    "soundscape": "warm-chords-birdsong",
+    "title": "Warm Chords and Birdsong",
+    "description": "Warm, slow chords with no drums, and songbirds in a spring garden behind them.",
+    "icon": "birds",
+    "icon_brief": "a songbird",
+    "labels": {
+      "bed-warm-chords": "Warm chords",
+      "texture-garden-birds": "Garden birds"
+    },
+    "bed": "silent"
+  },
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-06T17:00:00Z",

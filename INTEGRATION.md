@@ -4,10 +4,11 @@ For a Claude Code session opened in the app's repository (e.g. Aura). Read this,
 
 ## What this repo is
 
-- **11 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `aura-studio`.
+- **AURA's studio** (ADR-031): AURA plays what is made and signed off here, and only imports it. The hand-over is one zip per piece, `python -m soundscape aura export <manifest>` (ADR-032): manifest, lossless recordings, catalogue entries, engine plans, a reference render and the `aura` block (category, title, description, icon, slider labels).
+- **15 skills** (`skills/`) that design, produce, check and personalise soundscapes. Start with `aura-studio`.
 - **A Python engine** (`soundscape/`): manifests in, audio out. One-shot render, endless streaming player (stateless windows, resume, transitions), quality analysis, blind listening tests, listener preferences.
-- **Pieces signed off by a person after blind tests:** `examples/woodland`, `examples/woodland-endless`, `examples/rainfall`. `examples/ocean` is not reworked yet (still synthesised).
-- **Decisions and limits:** `documentation/architecture.md` (ADRs 001-027, known limitations). **Open work:** `documentation/tickets.md`.
+- **Pieces signed off by a person:** `examples/woodland`, `examples/woodland-endless`, `examples/rainfall` (after blind tests), `examples/warm-chords-birdsong`, `examples/conveyor-garland`. `examples/ocean` is not reworked yet (still synthesised).
+- **Decisions and limits:** `documentation/architecture.md` (ADRs 001-032, known limitations). **Open work:** `documentation/tickets.md`.
 
 ```bash
 pip install -e .                       # dependencies from pyproject.toml

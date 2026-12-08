@@ -359,6 +359,39 @@ def _check_aura(m: dict, r: Report) -> None:
                 warn(path, f"{mod['layer']}: reverb sends aren't supported")
             elif mod["parameter"] == "width" and mod["to"] < 1:
                 warn(path, f"{mod['layer']}: width below 1 isn't supported")
+    _check_aura_block(m, r)
+
+
+# AURA's CLAIM_WORDS (src/app/copy.ts there): copy that names any of these claims an effect.
+# Kept in step by hand; AURA's import checks again with its own list.
+AURA_CLAIM_WORDS = ("brain", "cognitive", "concentrat", "productiv", "scien", "clinical", "therap", "heal",
+                    "anxiety", "stress", "insomnia", "proven", "boost", "improve", "wave", "binaural", "hz", "neuro")
+AURA_CATEGORY = {"focus": "focus", "adhd": "adhd", "relaxation": "relax", "sleep": "sleep"}
+
+
+def aura_claim(text: str) -> str | None:
+    """The first claim word in a piece of AURA copy, or None."""
+    return next((w for w in AURA_CLAIM_WORDS if w in text.lower()), None)
+
+
+def _check_aura_block(m: dict, r: Report) -> None:
+    a = m.get("aura")
+    if a is None:
+        r.warn("$.aura", "aura: no aura block (category, title, description, icon, slider labels): "
+               "aura-studio asks the owner for them at sign-off (ADR-032)")
+        return
+    for key in ("title", "description", "icon_brief"):
+        if key in a and (w := aura_claim(a[key])):
+            r.warn(f"$.aura.{key}", f"aura: says '{w}': describe the sound, never what it does")
+    continuous = {l["id"] for l in m.get("layers", []) if l.get("behaviour") == "continuous"}
+    for lid, label in a.get("labels", {}).items():
+        if lid not in continuous:
+            r.warn(f"$.aura.labels.{lid}", f"aura: {lid} is not a continuous layer of this piece (only those get sliders)")
+        elif w := aura_claim(label):
+            r.warn(f"$.aura.labels.{lid}", f"aura: says '{w}': describe the sound")
+    want = AURA_CATEGORY.get(m.get("brief", {}).get("use_context"))
+    if want and a["category"] != want:
+        r.warn("$.aura.category", f"aura: category {a['category']} but the brief's use context maps to {want}")
 
 
 PROFILES = {"aura": _check_aura}

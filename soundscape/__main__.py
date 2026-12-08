@@ -347,6 +347,21 @@ def _prefs(args) -> int:
     return 1
 
 
+def _aura(args) -> int:
+    from .aura import Refused, check, export
+    if args.action == "check":
+        problems = check(json.loads(Path(args.manifest).read_text()), args.draft)
+        print("\n".join(f"  {p}" for p in problems) or "ready for AURA")
+        return 1 if problems else 0
+    try:
+        export(Path(args.manifest), Path(args.output) if args.output else None, args.draft,
+               args.reference_start, args.reference_seconds)
+    except Refused as err:
+        print(f"not packaged:{err}", file=sys.stderr)
+        return 1
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="soundscape")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -443,6 +458,15 @@ def main(argv: list[str] | None = None) -> int:
     mu.add_argument("loop", help="one period of the loop, as rendered (e.g. music-production's loop.wav)")
     mu.add_argument("-o", "--output", required=True, help="the take: the loop at a whole multiple of 60 s plus its first 10 s")
     mu.set_defaults(fn=_music)
+
+    au = sub.add_parser("aura", help="package a signed-off piece for the AURA app to import (ADR-032)")
+    au.add_argument("action", choices=["export", "check"])
+    au.add_argument("manifest")
+    au.add_argument("-o", "--output", help="default: dist/<id>.aura.zip")
+    au.add_argument("--draft", action="store_true", help="a piece still in review, for development only (AURA never ships it)")
+    au.add_argument("--reference-start", type=float, default=1000.0, help="the reference render's start (s)")
+    au.add_argument("--reference-seconds", type=float, default=120.0, help="the reference render's length (s)")
+    au.set_defaults(fn=_aura)
 
     c = sub.add_parser("catalogue", help="add recordings to / check the asset catalogue")
     c.add_argument("action", choices=["add", "check", "fetch"],

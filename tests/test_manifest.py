@@ -165,9 +165,11 @@ def test_ready_for_sign_off_does_not_approve():
 
 
 def test_aura_profile_warns_only_about_what_aura_cant_play():
-    for name in ("rainfall", "woodland-endless"):        # the two pieces AURA plays
+    def playable(m):   # what AURA can't play, leaving out the missing `aura` block (its words, ADR-032)
+        return [i for i in validate(m, profile="aura").issues if "no aura block" not in i.message]
+    for name in ("rainfall", "woodland-endless"):        # pieces AURA's player has played
         m = json.loads((ROOT / "examples" / name / "manifest.json").read_text())
-        assert not validate(m, profile="aura").issues
+        assert not playable(m)
     m = json.loads((ROOT / "examples" / "ocean" / "manifest.json").read_text())
     msgs = [i.message for i in validate(m, profile="aura").warnings if i.message.startswith("aura:")]
     assert not validate(m).errors and not [i for i in validate(m).warnings if i.message.startswith("aura:")]
@@ -177,4 +179,4 @@ def test_aura_profile_warns_only_about_what_aura_cant_play():
     assert not any("width" in s for s in msgs)                     # ocean's narrow layers are events: point sources
     m = json.loads((ROOT / "examples" / "rainfall" / "manifest.json").read_text())
     m["layers"][0]["spatial"]["width"] = 0.5
-    assert [i.path for i in validate(m, profile="aura").warnings] == ["$.layers[0].spatial.width"]
+    assert [i.path for i in playable(m)] == ["$.layers[0].spatial.width"]

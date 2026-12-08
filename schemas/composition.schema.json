@@ -35,6 +35,20 @@
     "evolution": { "$ref": "#/$defs/evolution" },
     "mix": { "$ref": "#/$defs/mix" },
     "quality": { "$ref": "#/$defs/quality" },
+    "aura": {
+      "description": "How the AURA app shows this piece, chosen with its owner at sign-off (aura-studio, ADR-032). The export packs it; AURA's import reads it.",
+      "type": "object", "additionalProperties": false, "required": ["category", "title", "description", "icon"],
+      "properties": {
+        "category": { "enum": ["focus", "adhd", "relax", "sleep"], "description": "AURA's home-screen category." },
+        "soundscape": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "AURA's id for the Soundscape (default: the manifest's id)." },
+        "title": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 240, "description": "How it sounds, never what it does." },
+        "icon": { "type": "string", "pattern": "^[a-z]+$", "description": "One of AURA's icon names; AURA's import checks it." },
+        "icon_brief": { "type": "string", "description": "The owner's words for the icon, so it can be redrawn." },
+        "labels": { "type": "object", "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 32 }, "description": "Slider label per continuous layer id." },
+        "bed": { "enum": ["silent", "flagship"], "description": "Over silence or the category's music (default: silent when the piece brings composed music, ADR 0028 in AURA)." }
+      }
+    },
     "provenance": { "$ref": "#/$defs/provenance" }
   },
 

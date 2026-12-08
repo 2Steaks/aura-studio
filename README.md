@@ -44,6 +44,7 @@ python -m soundscape benchmark                          # audio regression check
 python -m soundscape abtest build evaluations/listening-tests/ab-001/spec.json
 FREESOUND_API_KEY=... python -m soundscape freesound fetch examples/woodland/manifest.json --layer event-robin --ids 725323
 python -m soundscape validate draft.json --partial      # in-progress manifest
+python -m soundscape aura export examples/conveyor-garland/manifest.json   # an approved piece as dist/<id>.aura.zip, for AURA's import (ADR-032)
 python -m soundscape catalogue add robin.wav --id robin-01 --tags robin,erithacus-rubecula,birdsong --licence CC0 --segments auto
 pytest
 ```
