@@ -91,7 +91,7 @@
       "properties": {
         "request": { "type": "string", "minLength": 1, "description": "User's words, verbatim." },
         "interpretation": { "type": "string", "minLength": 1, "description": "Director's reading of intent, including any assumptions made." },
-        "use_context": { "enum": ["sleep", "relaxation", "focus", "meditation", "background", "immersion"] },
+        "use_context": { "enum": ["sleep", "relaxation", "focus", "adhd", "meditation", "background", "immersion"], "description": "The category, given by the person (asked or stated), never inferred: it decides the research skill and the defaults (ADR-030)." },
         "must_include": { "type": "array", "items": { "type": "string" } },
         "must_avoid": { "type": "array", "items": { "type": "string" } },
         "assumptions": { "type": "array", "items": { "type": "string" } },
