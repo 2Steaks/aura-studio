@@ -3,7 +3,7 @@
   "manifest_version": "0.1.0",
   "id": "quiet-orbit-endless",
   "title": "Quiet Orbit: a steady, warm drift (endless)",
-  "status": "review",
+  "status": "approved",
   "brief": {
     "request": "I want a soundscape that is scientifically proven to relax the ADHD mind in the endel app they moved the audio from left speaker to right speaker see if that comes up in the results",
     "interpretation": "A pure vocal piece, no place: a real Serbian Orthodox choir and a real three-voice ohm, mixed and looped, swinging from side to side. No synthesized pad, no synthesized noise, no added instruments. The voice is the whole soundscape.",
@@ -372,6 +372,12 @@
         "verdict": "changes-requested",
         "revision": 6,
         "notes": "Chose the Serbian Orthodox choir as the official replacement; get official audio pieces, not previews."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "approved",
+        "revision": 7,
+        "notes": "Approved Quiet Orbit on 2026-12-09: the official voice-only piece - Serbian Orthodox choir (CC0) and three-voice ohm (CC BY 4.0), 6 s swing (3 s each way, width 0.9), no previews. AURA's player matches the studio render 0.00 LU, correlation 1.000."
       }
     ]
   },
