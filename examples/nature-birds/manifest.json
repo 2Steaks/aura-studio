@@ -3,7 +3,7 @@
   "manifest_version": "0.1.0",
   "id": "nature-birds",
   "title": "Birds, for AURA's Nature grid",
-  "status": "review",
+  "status": "approved",
   "brief": {
     "request": "AURA's Nature grid: the 'birds' cell from real recordings that keep changing as they play (recorded-nature ticket 05; owner, 2026-12-07/08).",
     "interpretation": "A woodland edge at dawn in late spring: an airy, distant chorus under everything, and individual songbirds singing from their own territories around the listener — blackbird, song thrush, robin and wren. The birds come in phrases and bouts with quiet air between them. Nothing else: no wind, rain, traffic, people or music.",
@@ -840,6 +840,12 @@
         "verdict": "ready-for-sign-off",
         "revision": 1,
         "notes": "Rev 1, ticket 05. One loved country-morning chorus (fs-341635, BY, 485 s) played straight through with a slow 1 dB drift; a second take was dropped to fit AURA's 30 MB Nature download budget, so the chorus returns about every eight minutes (the A/B must judge whether that is audible). Species layers: blackbird (fs-771263, CC0), song thrush (fs-250863, BY), robin (fs-350594, BY), wren (wren-first215, a 215 s trim of fs-57059 by inchadney, BY, keeping 32 of its 97 phrases). A thrush nightingale layer (fs-243807) was built and dropped from rev 1: its encoded phrase at 139 s has a peaky crest that MP3 raised 0.7 dB, so after peak-normalisation AURA played it 0.6 LU quieter than the studio's lossless reference, outside the import's 0.5 LU conformance bar. Rev 2 can add the nightingale with an asset whose encoded crest is stable. The whole piece is low-passed at 4 kHz (layer and master) to sit under the Nature bus's 15% high-band ceiling. 3600 s stream (final build): -26.48 LUFS, true peak -2.3, cycle seam 0.0, no near repeats (0 within 120 s; the bed's windows match at long lags, the chorus's own recurrence). 180 s render after the low-pass and bed swap: loudness error 0.04 LU, true peak -2.3, transient 9.65 <=12, loudness range 8.45 <=11; high band 13.5% of energy (the Nature ceiling is 15%); mono fold-down within the 2 dB ceiling. Audibility over the bed: blackbird +0.6 dB, song thrush -1.0, robin +2.7, wren -3.3 (the 4 kHz low-pass removes the events' upper band; the A/B must judge whether they still read as individual birds). Rejected: fs-571473 and fs-70892 (machine tone); fs-350594's stale lossy preview (re-catalogued from its 24-bit WAV). Open: the owner's blind A/B against AURA's synthesised birds (ab-015) and sign-off."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "approved",
+        "revision": 1,
+        "notes": "2026-12-09. Blind A/B ab-015 (four trials, through AURA in Relax, level-matched, FLAC): the recorded chorus chosen in 4 of 4; fidelity 5 against 2-3, listening comfort 5 against 1-3. Signed off to ship: the birds cell plays the recording, and the synthesised birds are deleted."
       }
     ]
   }
