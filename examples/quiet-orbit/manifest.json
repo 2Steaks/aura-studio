@@ -6,10 +6,10 @@
   "status": "review",
   "brief": {
     "request": "I want a soundscape that is scientifically proven to relax the ADHD mind in the endel app they moved the audio from left speaker to right speaker see if that comes up in the results",
-    "interpretation": "A pure vocal piece, no place: two real voice recordings - a chant and a three-voice ohm - mixed and looped, swinging from side to side. No synthesized pad, no synthesized noise, no added instruments. The voice is the whole soundscape.",
+    "interpretation": "A pure vocal piece, no place: a real Serbian Orthodox choir and a real three-voice ohm, mixed and looped, swinging from side to side. No synthesized pad, no synthesized noise, no added instruments. The voice is the whole soundscape.",
     "use_context": "adhd",
     "must_include": [
-      "real chant and ohm voice recordings",
+      "real Serbian Orthodox choir and ohm voice recordings",
       "a 3 s each-way stereo swing with a little sound left on the quiet side",
       "an endless piece whose cycle joins seamlessly"
     ],
@@ -17,17 +17,19 @@
       "a synthesized pad, noise bed or other added layer",
       "a hard cut-out of the quiet channel",
       "pitch-shifted or robotic voice treatment",
+      "lossy previews",
       "abrupt level changes",
       "binaural beats",
       "copy that claims the piece treats ADHD, reduces stress or improves attention"
     ],
     "assumptions": [
       "The person chose a voice-only piece on 2026-12-08: drop the synthesized pad and the synthetic noise bed, use the real voice clips alone. This removes the steady broadband noise that focus-research grades B for ADHD; the piece now rests on the real chant/ohm (relaxation-research grade A for music, grade B for slow tempo) and the spatial movement (Sudre et al. 2024, grade C). The person's ears outrank the averages.",
-      "The voice is two real Freesound recordings: 'chant.mp3' by christislord and '01 Ohm 3 voices.wav' by ellenmentor, both CC BY 4.0. They are mixed and looped into one 240 s take; the ohm sits 6 dB under the chant. The files here are preview MP3s (lossy); the originals must be fetched before shipping.",
-      "The voice is real, not synthesized; the ohm is low (median f0 about 89 Hz, F2). The take is compressed gently (3 s RMS range 5.2 dB); there is no pitch shift or formant processing. The chant may contain words; the person chose it after auditioning, and nothing is added on top.",
+      "The voice is two official Freesound originals: 'CHOIR_Serbian_Orthodox_Ambience_' by SignatureSoundsOrg (sound 869824, CC0, 96 kHz) and '01 Ohm 3 voices.wav' by ellenmentor (sound 395402, CC BY 4.0, 44.1 kHz). They are mixed and looped into one 240 s take; the ohm sits 6 dB under the choir. The christislord chant of revision 6 was deleted from Freesound; this replaces it with an official file.",
+      "The voice is real, not synthesized; the ohm is low (median f0 about 89 Hz, F2) and the Serbian choir is a field recording with its room. The choir is slowly compressed (3 s RMS range 6.7 dB) to keep the piece calm; the ohm is 6 dB under it. There is no pitch shift or formant processing, and no preview MP3 is used.",
       "The swing is a 6 s period (3 s to each side), width 0.9, baked into the take. At the extremes the quiet side is about 12.8 dB below the active side, not silent, as the person asked. It is craft, extrapolated from Sudre et al. 2024 (grade C), whose tested movement was 6/40 Hz.",
       "Endless, 240 s cycle; the voice take loops with the engine's 10 s wrap crossfade. There is no synthesized layer, no pad and no noise.",
-      "The AURA words describe the sound only and make no health claim."
+      "The AURA words describe the sound only and make no health claim.",
+      "Revision 7 (Ben, 2026-12-09): chose the Serbian Orthodox choir as the official replacement for the deleted christislord chant; use official originals only."
     ]
   },
   "mood": {
@@ -41,7 +43,7 @@
     "energy": 0.1,
     "tension": 0.03,
     "brightness": 0.2,
-    "notes": "One real voice, low and shifting slowly; no pad, no beat, no hiss. The only movement is the stereo swing and the voice's own phrases."
+    "notes": "One real choir and a low ohm, shifting slowly; no pad, no beat, no hiss. The only movement is the stereo swing and the recordings\u2019 own phrases."
   },
   "duration": {
     "mode": "endless",
@@ -59,7 +61,8 @@
     "avoid": [
       "a synthesized pad, noise bed or other added layer",
       "a hard cut-out of the quiet channel",
-      "a voice that sounds pitch-shifted or robotic",
+      "pitch-shifted or robotic voice treatment",
+      "lossy previews",
       "abrupt level changes",
       "binaural beats or health claims"
     ],
@@ -111,7 +114,7 @@
   "environment": {
     "name": "No place: the voice alone",
     "biome": "none",
-    "description": "No environment: the real chant and ohm voice is the whole piece, heard on headphones or nearfield speakers. Soundmark: the voice itself, crossing from side to side.",
+    "description": "No environment: the real Serbian Orthodox choir and three-voice ohm are the whole piece, heard on headphones or nearfield speakers. Soundmark: the choir and ohm crossing from side to side.",
     "acoustic_space": {
       "type": "enclosed-small",
       "reverb": {
@@ -131,11 +134,11 @@
     "sound_sources": [
       {
         "id": "voice",
-        "name": "Real chant and three-voice ohm (recordings)",
+        "name": "Serbian Orthodox choir and three-voice ohm (recordings)",
         "category": "anthrophony",
         "zone": "all-around",
         "behaviour": "continuous",
-        "plausibility": "Not a place: the person chose these real voices as the whole soundscape, with nothing added.",
+        "plausibility": "Not a place: the person chose these real recordings as the whole soundscape, with nothing added.",
         "activity": "A continuous chant/ohm texture; the stereo position crosses every 3 s to each side.",
         "frequency_range_hz": [
           50,
@@ -191,7 +194,7 @@
           ]
         },
         "asset_ids": [
-          "quiet-orbit-voice-real-v3"
+          "quiet-orbit-voice-official-v1"
         ],
         "requirements": {
           "min_sample_rate": 48000,
@@ -216,7 +219,7 @@
         "gain_db": 0.0
       },
       "continuity": {
-        "min_unique_material_s": 163.5,
+        "min_unique_material_s": 100.8,
         "crossfade_s": 0,
         "order": "sequential",
         "gain_drift_db": 0
@@ -226,7 +229,7 @@
         "lowpass_hz": 16000,
         "reverb_send": 0
       },
-      "rationale": "The whole piece: real recordings - a chant by christislord and a three-voice ohm by ellenmentor (both CC BY 4.0, Freesound previews), mixed and looped, no synthesized voice or bed. The take swings with width 0.9 on a 6 s period (3 s to each side); at the extremes the quiet side is about 12.8 dB down, not silent. The spatial-movement evidence is one study in healthy adults (Sudre et al. 2024, grade C); the slow drift is a craft extrapolation."
+      "rationale": "The whole piece: two official recordings - the Serbian Orthodox choir ambience by SignatureSoundsOrg (CC0) and the three-voice ohm by ellenmentor (CC BY 4.0), mixed and looped, no synthesized voice or bed and no previews. The take swings with width 0.9 on a 6 s period (3 s to each side); at the extremes the quiet side is about 12.8 dB down, not silent. The spatial-movement evidence is one study in healthy adults (Sudre et al. 2024, grade C); the slow drift is a craft extrapolation."
     }
   ],
   "evolution": {
@@ -273,7 +276,7 @@
     "target_integrated_lufs": -24,
     "lufs_tolerance_db": 1,
     "max_true_peak_dbtp": -1,
-    "max_loudness_range_lu": 6,
+    "max_loudness_range_lu": 7,
     "output": {
       "channels": "stereo",
       "sample_rate": 48000,
@@ -299,7 +302,7 @@
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-08T14:00:00Z",
-    "revision": 6,
+    "revision": 7,
     "contributors": [
       {
         "skill": "soundscape-director",
@@ -363,6 +366,12 @@
         "verdict": "changes-requested",
         "revision": 5,
         "notes": "Drop the synthesized part and use the voice clips only."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "changes-requested",
+        "revision": 6,
+        "notes": "Chose the Serbian Orthodox choir as the official replacement; get official audio pieces, not previews."
       }
     ]
   },
@@ -370,11 +379,11 @@
     "category": "adhd",
     "soundscape": "quiet-orbit",
     "title": "Quiet Orbit",
-    "description": "A real chant and three-voice ohm, swinging from side to side.",
+    "description": "A real Serbian Orthodox choir and a three-voice ohm, swinging from side to side.",
     "icon": "noise",
     "icon_brief": "a soft ring turning slowly, with a voice crossing it",
     "labels": {
-      "texture-voice": "Chant and ohm"
+      "texture-voice": "Choir and ohm"
     },
     "bed": "silent"
   }

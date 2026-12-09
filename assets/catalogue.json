@@ -3802,42 +3802,6 @@
       }
     },
     {
-      "id": "quiet-orbit-voice-real-v3",
-      "path": "library/quiet-orbit-voice-real-v3.wav",
-      "sha256": "f9664889391b05ba3329a3dc5bc033a00c34fdf2718ee287c59fb9c627fd61b5",
-      "origin": "library",
-      "description": "Quiet Orbit voice rev 3: real chant + 3-voice ohm, 6 s stereo swing width 0.9, 240 s",
-      "tags": [
-        "voice",
-        "vocal",
-        "chant",
-        "ohm",
-        "real",
-        "spatial"
-      ],
-      "licence": {
-        "type": "CC-BY",
-        "attribution": "chant.mp3 by christislord (https://freesound.org/s/482679/) and 01 Ohm 3 voices.wav by ellenmentor (https://freesound.org/s/395402/), CC BY 4.0",
-        "source_url": "https://freesound.org/s/482679/"
-      },
-      "technical": {
-        "duration_s": 240.0,
-        "sample_rate": 48000,
-        "channels": 2,
-        "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -1.61,
-        "noise_floor_dbfs": -23.3,
-        "integrated_lufs": -17.6
-      },
-      "quality": {
-        "issues": [
-          "looped-upload"
-        ],
-        "notes": "machine-tone is the sung ohm drone; looped-upload is the intended 240 s loop. Both sources are Freesound previews (lossy); fetch the originals before shipping."
-      }
-    },
-    {
       "id": "fs-462339",
       "path": "field-recording/fs-462339.wav",
       "sha256": "c4d3fdf62cdac7f6d62d0f75f752d93dbfa9c7c54980882ac8df5d2d946a277a",
@@ -7573,6 +7537,42 @@
           "end_s": 215.2
         }
       ]
+    },
+    {
+      "id": "quiet-orbit-voice-official-v1",
+      "path": "library/quiet-orbit-voice-official-v1.wav",
+      "sha256": "8eaaadd3981ae1a53444dd6bad59b62caac4efedcd61cad6dedc295a83126326",
+      "origin": "library",
+      "description": "Quiet Orbit voice: official Serbian Orthodox choir original (CC0) + official three-voice ohm original (CC BY 4.0), 6 s swing width 0.9, 240 s",
+      "tags": [
+        "voice",
+        "vocal",
+        "choir",
+        "ohm",
+        "official",
+        "spatial"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Serbian Orthodox choir ambience by SignatureSoundsOrg (https://freesound.org/s/869824/, CC0) and 01 Ohm 3 voices.wav by ellenmentor (https://freesound.org/s/395402/, CC BY 4.0); mixed and processed.",
+        "source_url": "https://freesound.org/s/395402/"
+      },
+      "technical": {
+        "duration_s": 240.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -1.88,
+        "noise_floor_dbfs": -23.9,
+        "integrated_lufs": -17.6
+      },
+      "quality": {
+        "issues": [
+          "looped-upload"
+        ],
+        "notes": "machine-tone was the sung ohm drone; looped-upload is the intended 240 s loop. No preview is used: the choir is the official 96 kHz CC0 original and the ohm the official 44.1 kHz CC BY original. The choir is slowly compressed; the ohm sits 6 dB under it."
+      }
     }
   ]
 }

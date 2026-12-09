@@ -1,7 +1,6 @@
-"""Build the Quiet Orbit voice take from the two Freesound sources (see README.md).
+"""Build the Quiet Orbit voice take from the two official Freesound sources (see README.md).
 
-Usage: python process.py <chant.mp3> <ohm3.mp3> <out.wav>
-The sources are previews; use the originals when they are fetched.
+Usage: python process.py <serbian-choir.wav> <ohm.wav> <out.wav>
 """
 import subprocess
 import sys
@@ -9,6 +8,7 @@ import tempfile
 
 import numpy as np
 import soundfile as sf
+from scipy.ndimage import uniform_filter1d
 from scipy.signal import butter, sosfilt
 
 SR = 48000
@@ -46,11 +46,19 @@ def norm(x: np.ndarray, db: float = -20) -> np.ndarray:
     return x * (10 ** (db / 20) / max(1e-12, float(np.sqrt(np.mean(x.astype(np.float64) ** 2)))))
 
 
+def slow_compress(x: np.ndarray, strength: float = 0.7) -> np.ndarray:
+    """A one-second RMS ride toward -20 dBFS, partially (strength < 1), to calm the choir without flattening it."""
+    env = np.sqrt(uniform_filter1d(x.astype(np.float64) ** 2, size=SR, mode="nearest") + 1e-12)
+    gain = (0.1 / env) ** strength
+    gain = uniform_filter1d(gain, size=int(0.25 * SR), mode="nearest")
+    return norm((x * np.clip(gain, 0.05, 20)).astype(np.float32))
+
+
 def main() -> None:
-    chant, ohm, out = sys.argv[1:4]
-    chant = norm(loop_into(mono(chant), TARGET, XF))
-    ohm = norm(loop_into(mono(ohm), TARGET, XF), -26)  # 6 dB under the chant
-    mix = sosfilt(butter(2, 40, "hp", fs=SR, output="sos"), chant + ohm).astype(np.float32)
+    serbian, ohm, out = sys.argv[1:4]
+    choir = slow_compress(loop_into(mono(serbian), TARGET, XF))
+    low = norm(loop_into(mono(ohm), TARGET, XF), -26)  # 6 dB under the choir
+    mix = sosfilt(butter(2, 40, "hp", fs=SR, output="sos"), choir + low).astype(np.float32)
     mix = norm(mix)
     t = np.arange(TARGET, dtype=np.float32) / SR
     p = 0.9 * np.sin(2 * np.pi * t / 6.0, dtype=np.float32)  # 3 s each way, width 0.9
