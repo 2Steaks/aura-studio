@@ -1,0 +1,344 @@
+{
+  "schema": "music-production/v1",
+  "title": "Pelagic Drift Pad",
+  "version": "1.0",
+  "clock": {
+    "bars": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "tail_seconds": 8,
+    "tempo": [
+      [
+        0,
+        72.0
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "boardwalk",
+      "start_bar": 0,
+      "bars": 9,
+      "intent": "the surface: a warm Dmaj9 opens, wide and slow"
+    },
+    {
+      "id": "blackout",
+      "start_bar": 9,
+      "bars": 9,
+      "intent": "the light goes: Bm9, darker, the voices sink a step"
+    },
+    {
+      "id": "pour",
+      "start_bar": 18,
+      "bars": 9,
+      "intent": "the rain: Gmaj9, the warmest colour, held still"
+    },
+    {
+      "id": "climb",
+      "start_bar": 27,
+      "bars": 9,
+      "intent": "the swell lifts: Em9, the upper voice reaching"
+    },
+    {
+      "id": "cot",
+      "start_bar": 36,
+      "bars": 9,
+      "intent": "suspended: Gmaj9 again, softer, the motion inside the patch"
+    },
+    {
+      "id": "return",
+      "start_bar": 45,
+      "bars": 9,
+      "intent": "back to the loop: A7sus4, open, leaning home to Dmaj9"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "pad",
+      "role": "pad",
+      "engine": "surge",
+      "notes": [
+        {
+          "id": "pad_b001_t000_p52",
+          "on": 0.0,
+          "duration": 36.0,
+          "pitch": 52
+        },
+        {
+          "id": "pad_b001_t000_p54",
+          "on": 0.0,
+          "duration": 36.0,
+          "pitch": 54
+        },
+        {
+          "id": "pad_b001_t000_p61",
+          "on": 0.0,
+          "duration": 72.0,
+          "pitch": 61
+        },
+        {
+          "id": "pad_b001_t000_p57",
+          "on": 0.0,
+          "duration": 108.0,
+          "pitch": 57
+        },
+        {
+          "id": "pad_b010_t000_p59",
+          "on": 36.0,
+          "duration": 72.0,
+          "pitch": 59
+        },
+        {
+          "id": "pad_b028_t000_p55",
+          "on": 108.0,
+          "duration": 36.0,
+          "pitch": 55
+        },
+        {
+          "id": "pad_b028_t000_p64",
+          "on": 108.0,
+          "duration": 36.0,
+          "pitch": 64
+        },
+        {
+          "id": "pad_b019_t000_p66",
+          "on": 72.0,
+          "duration": 108,
+          "pitch": 66
+        },
+        {
+          "id": "pad_b037_t000_p59",
+          "on": 144.0,
+          "duration": 36,
+          "pitch": 59
+        },
+        {
+          "id": "pad_b010_t000_p50",
+          "on": 36.0,
+          "duration": 180,
+          "pitch": 50
+        },
+        {
+          "id": "pad_b037_t000_p57",
+          "on": 144.0,
+          "duration": 72,
+          "pitch": 57
+        },
+        {
+          "id": "pad_b046_t000_p64",
+          "on": 180.0,
+          "duration": 36,
+          "pitch": 64
+        },
+        {
+          "id": "pad_b046_t000_p67",
+          "on": 180.0,
+          "duration": 36,
+          "pitch": 67
+        }
+      ],
+      "performance": {
+        "notes": {
+          "pad_b001_t000_p52": {
+            "velocity": 56
+          },
+          "pad_b001_t000_p54": {
+            "velocity": 56
+          },
+          "pad_b001_t000_p61": {
+            "velocity": 56
+          },
+          "pad_b001_t000_p57": {
+            "velocity": 56
+          },
+          "pad_b010_t000_p59": {
+            "velocity": 50
+          },
+          "pad_b028_t000_p55": {
+            "velocity": 54
+          },
+          "pad_b028_t000_p64": {
+            "velocity": 54
+          },
+          "pad_b019_t000_p66": {
+            "velocity": 57
+          },
+          "pad_b037_t000_p59": {
+            "velocity": 54
+          },
+          "pad_b010_t000_p50": {
+            "velocity": 50
+          },
+          "pad_b037_t000_p57": {
+            "velocity": 54
+          },
+          "pad_b046_t000_p64": {
+            "velocity": 50
+          },
+          "pad_b046_t000_p67": {
+            "velocity": 50
+          }
+        },
+        "cc": []
+      },
+      "mix": {
+        "level_dbfs": -14,
+        "reverb_db": -18,
+        "highpass": 40,
+        "lowpass": 2600,
+        "width": 1
+      },
+      "surge": {
+        "preset": "vospi/pads/stillness_in_time"
+      }
+    }
+  ],
+  "mix": {
+    "chain": "bus",
+    "rules": 2,
+    "target_lufs": -18,
+    "mono_below_hz": 250
+  },
+  "harmony": [
+    {
+      "bar": 1,
+      "symbol": "Dmaj9"
+    },
+    {
+      "bar": 10,
+      "symbol": "Bm9"
+    },
+    {
+      "bar": 19,
+      "symbol": "Gmaj9"
+    },
+    {
+      "bar": 28,
+      "symbol": "Em9"
+    },
+    {
+      "bar": 37,
+      "symbol": "Gmaj9"
+    },
+    {
+      "bar": 46,
+      "symbol": "A7sus4"
+    }
+  ],
+  "style": {
+    "primary": "electronic/ambient"
+  },
+  "loop": {
+    "start_bar": 0
+  },
+  "association": {
+    "source": "draw",
+    "seed": 2958723537,
+    "words": [
+      "boardwalk",
+      "bagel",
+      "golf",
+      "stripe",
+      "pour",
+      "vest",
+      "scaffold",
+      "cot",
+      "climb",
+      "blackout",
+      "cream",
+      "urchin"
+    ],
+    "whole": "At the end of a boardwalk, after the blackout, someone in a striped vest finishes a bagel with cream and pours coffee from a thermos. A golf ball climbs over the water and disappears; a scaffold creaks beside a canvas cot. Below, a sea urchin drifts through the dark, its spines turning slowly.",
+    "gives": [
+      {
+        "level": "harmony",
+        "what": "cream: Dmaj9, the warmest chord, opens and closes the loop; blackout: Bm9, the darkest area, in the middle",
+        "where": "boardwalk/return and blackout"
+      },
+      {
+        "level": "form",
+        "what": "the climb and the pour: six 30 s areas, one chord each, rising to Gmaj9/Em9 and settling back; nothing hurries",
+        "where": "all 54 bars"
+      },
+      {
+        "level": "sounds",
+        "what": "the cot: the Stillness In Time patch, a slow swell with a long tail; the urchin: four low voices turning by step; no bright edge (the blackout)",
+        "where": "pad"
+      },
+      {
+        "level": "mix",
+        "what": "low and wide, under the rain: high-pass 40 Hz, low-pass 2600 Hz, no lead register",
+        "where": "pad"
+      }
+    ]
+  },
+  "plan": {
+    "identity": "A slow warm pad that changes colour every 30 s and never asks for attention.",
+    "high_point": {
+      "section": "pour",
+      "means": "Gmaj9 at the loudest velocity: the warmest colour, still under the rain"
+    },
+    "sections": [
+      {
+        "section": "boardwalk",
+        "sounds": [
+          "pad"
+        ],
+        "leads": "pad"
+      },
+      {
+        "section": "blackout",
+        "sounds": [
+          "pad"
+        ],
+        "leads": "pad",
+        "differs": "Bm9, darker and a touch softer"
+      },
+      {
+        "section": "pour",
+        "sounds": [
+          "pad"
+        ],
+        "leads": "pad",
+        "differs": "Gmaj9, the warmest and fullest"
+      },
+      {
+        "section": "climb",
+        "sounds": [
+          "pad"
+        ],
+        "leads": "pad",
+        "differs": "Em9, the upper voice reaches"
+      },
+      {
+        "section": "cot",
+        "sounds": [
+          "pad"
+        ],
+        "leads": "pad",
+        "differs": "Gmaj9, softer, suspended"
+      },
+      {
+        "section": "return",
+        "sounds": [
+          "pad"
+        ],
+        "leads": "pad",
+        "differs": "A7sus4, open, leaning home"
+      }
+    ]
+  },
+  "decisions": [
+    "treatment pad: high-pass 40 Hz and low-pass 2600 Hz, reverb send -18 dB, full width. The pad lives under the rain and above the ocean sub; it must not mask the humpback (80-3000 Hz), so its energy stays in the 100-500 Hz body.",
+    "patch: Vospi Stillness In Time, chosen for warm, slow swell, long tail, wide and moving; one patch only, no second layer: the recipe asks for one warm pad at 10 %.",
+    "voicing: four voices, voice-led, low 48-69 (C3-A4). Common tones are held across the 30 s changes, so the pad breathes rather than restrikes.",
+    "no melody, no bass line, no beat: the pad is musical glue, not a part to follow.",
+    "loop: the last chord A7sus4 leans into Dmaj9 at bar 1; the pad is the only part, so the seam is the harmony, not a level change.",
+    "expression: none; the patch has its own slow movement and the soundscape supplies the evolution.",
+    "loop_seam.pitch: A7sus4 (A D E G) resolves to Dmaj9 (D F# A C# E) at the loop; F# and C# are the new colour and A, D and E are held, so the seam is a resolution, not a jump.",
+    "low_intervals: notes meet at the chord change with no added overlap; the patch release is the only overlap, so the D3/E3 major second of the earlier draft is gone.",
+    "tonal_balance: dark by design. The pad is low-passed at 2600 Hz because it sits at 10 % under rain and ocean; the air in the finished soundscape comes from the rain, not the pad."
+  ]
+}

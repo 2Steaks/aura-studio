@@ -1902,92 +1902,6 @@
       }
     },
     {
-      "id": "fs-797762",
-      "path": "field-recording/fs-797762.ogg",
-      "sha256": "8c2cfe884f39fa86f5da402356589911e7c3823fe8e1c19c1d836761b4828cdc",
-      "origin": "field-recording",
-      "description": "humpback_whales_and_orcas_ambient_underwater_recording",
-      "tags": [
-        "freesound",
-        "freesound-preview",
-        "humpback",
-        "hydrophone",
-        "megaptera-novaeangliae",
-        "underwater",
-        "whale"
-      ],
-      "licence": {
-        "type": "CC-BY",
-        "attribution": "raiden04 (Freesound)",
-        "source_url": "https://freesound.org/s/797762/"
-      },
-      "technical": {
-        "duration_s": 414.525,
-        "sample_rate": 48000,
-        "channels": 2,
-        "channel_layout": "stereo",
-        "bit_depth": 24,
-        "true_peak_dbtp": -2.45,
-        "noise_floor_dbfs": -41.1,
-        "integrated_lufs": -21.1
-      },
-      "quality": {
-        "issues": [
-          "artefacts",
-          "lossy-preview"
-        ],
-        "notes": "Usable 145.5-414 s only (hand-cut song phrases at quiet points, 80-3500 Hz). 0-145 s: little song, 498 Hz tone 7.5 dB over neighbours. Broadband vertical clicks throughout (orca echolocation or snapping shrimp?): listen before sign-off. 93 % energy below 400 Hz (hydrophone low end). 275 Hz peak (4.6 dB) in the song region reads as song units, not a flat line."
-      },
-      "segments": [
-        {
-          "start_s": 145.5,
-          "end_s": 175.5,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 175.5,
-          "end_s": 198.0,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 198.0,
-          "end_s": 224.5,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 224.5,
-          "end_s": 259.5,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 259.5,
-          "end_s": 294.5,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 294.5,
-          "end_s": 326.0,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 326.0,
-          "end_s": 357.75,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 357.75,
-          "end_s": 384.5,
-          "label": "song phrase"
-        },
-        {
-          "start_s": 384.5,
-          "end_s": 414.0,
-          "label": "song phrase"
-        }
-      ],
-      "species": "Megaptera novaeangliae"
-    },
-    {
       "id": "fs-82325",
       "path": "field-recording/fs-82325.ogg",
       "sha256": "0914a44deb85b0f497f5ad08701c867855fe7681897813acb223569617ab092b",
@@ -7572,6 +7486,225 @@
           "looped-upload"
         ],
         "notes": "machine-tone was the sung ohm drone; looped-upload is the intended 240 s loop. No preview is used: the choir is the official 96 kHz CC0 original and the ohm the official 44.1 kHz CC BY original. The choir is slowly compressed; the ohm sits 6 dB under it."
+      }
+    },
+    {
+      "id": "pelagic-pad",
+      "path": "composed/pelagic-pad.wav",
+      "sha256": "4f0b6a04a77f00aa0c3522fe7209cd75cc84081d11e7ffd7e0ace9894cbf502a",
+      "origin": "composed",
+      "description": "Pelagic Drift Pad: a warm drumless chord bed, D major, one chord every 30 s at 72 BPM, 180 s seamless loop plus its first 10 s (pad layer for pelagic-drift-endless)",
+      "tags": [
+        "music",
+        "composed",
+        "pad",
+        "72-bpm",
+        "54-bars",
+        "d-major"
+      ],
+      "licence": {
+        "type": "owned"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -6.21,
+        "noise_floor_dbfs": -27.2,
+        "integrated_lufs": -18.0
+      },
+      "quality": {
+        "issues": []
+      },
+      "composition": {
+        "project": "assets/composed/pelagic-pad",
+        "loop_seconds": 180.0,
+        "tool": "music-production 0.11.0",
+        "bars": 54,
+        "bpm": 72.0
+      }
+    },
+    {
+      "id": "pelagic-ocean-v1",
+      "path": "library/pelagic-ocean-v1.wav",
+      "sha256": "a6ff4ea9f5439763b267efbc3e106877e9afec2f879c462e22644a651ae50e94",
+      "origin": "library",
+      "description": "Pelagic Drift ocean bed: North Sea at night, low-passed to an underwater swell with a slow 8-10 s breathing envelope; 180 s loop plus 10 s head",
+      "tags": [
+        "ocean",
+        "swell",
+        "underwater",
+        "night",
+        "library"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "pulswelle (Freesound)",
+        "source_url": "https://freesound.org/s/352058/"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -5.99,
+        "noise_floor_dbfs": -32.5,
+        "integrated_lufs": -27.6
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "pelagic-shore-v1",
+      "path": "library/pelagic-shore-v1.wav",
+      "sha256": "6d80c685ba481a63397e90fc7612586ec9d9a0af511c44d783e79346d2e60b2a",
+      "origin": "library",
+      "description": "Pelagic Drift shore bed: Gulf of Mexico waves coming in and out on the shore, high-passed and looped; 180 s loop plus 10 s head",
+      "tags": [
+        "shore",
+        "waves",
+        "sea",
+        "swash",
+        "water",
+        "library"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/511009/"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -5.99,
+        "noise_floor_dbfs": -28.1,
+        "integrated_lufs": -20.5
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-797762",
+      "path": "field-recording/fs-797762.wav",
+      "sha256": "094c1a6b856600bec8ef4dd534877ec3ecbd720b39fda8ed56ddcca90abfb7ce",
+      "origin": "field-recording",
+      "description": "humpback_whales_and_orcas_ambient_underwater_recording",
+      "tags": [
+        "freesound",
+        "humpback",
+        "hydrophone",
+        "megaptera-novaeangliae",
+        "underwater",
+        "whale"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "raiden04 (Freesound)",
+        "source_url": "https://freesound.org/s/797762/"
+      },
+      "technical": {
+        "duration_s": 414.525,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 32,
+        "true_peak_dbtp": -2.43,
+        "noise_floor_dbfs": -41.0,
+        "integrated_lufs": -21.2
+      },
+      "quality": {
+        "issues": [],
+        "notes": "Official original (32-bit 48 kHz WAV), not the preview. Usable 145.5-414 s only (hand-cut song phrases at quiet points, 80-3500 Hz). 0-145 s: little song, 498 Hz tone 7.5 dB over neighbours. Broadband vertical clicks throughout (orca echolocation or snapping shrimp?): listen before sign-off. 93 % energy below 400 Hz (hydrophone low end). 275 Hz peak (4.6 dB) in the song region reads as song units, not a flat line."
+      },
+      "species": "Megaptera novaeangliae",
+      "segments": [
+        {
+          "start_s": 145.5,
+          "end_s": 175.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 175.5,
+          "end_s": 198.0,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 198.0,
+          "end_s": 224.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 224.5,
+          "end_s": 259.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 259.5,
+          "end_s": 294.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 294.5,
+          "end_s": 326.0,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 326.0,
+          "end_s": 357.75,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 357.75,
+          "end_s": 384.5,
+          "label": "song phrase"
+        },
+        {
+          "start_s": 384.5,
+          "end_s": 414.0,
+          "label": "song phrase"
+        }
+      ]
+    },
+    {
+      "id": "pelagic-whales-v1",
+      "path": "library/pelagic-whales-v1.wav",
+      "sha256": "7e2a4ce16aebfeb582446edd04b46dbac33ab11c9eb348387ae2fc627a098bf9",
+      "origin": "library",
+      "description": "Pelagic Drift whale take: two clean humpback phrases from the official original, with a 2.2 s reverb tail, across a 180 s loop plus 10 s head",
+      "tags": [
+        "humpback",
+        "whale",
+        "song",
+        "underwater",
+        "library"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "raiden04 (Freesound)",
+        "source_url": "https://freesound.org/s/797762/"
+      },
+      "technical": {
+        "duration_s": 190.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -5.99,
+        "noise_floor_dbfs": -200.0,
+        "integrated_lufs": -26.4
+      },
+      "quality": {
+        "issues": [
+          "looped-upload"
+        ],
+        "notes": "Revision 2 rebuilt from the official Freesound original (32-bit 48 kHz WAV), not the preview. looped-upload is by design: the take is a 180 s loop plus its 10 s head for an endless continuous layer."
       }
     }
   ]

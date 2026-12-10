@@ -1,0 +1,656 @@
+{
+  "$schema": "../../schemas/composition.schema.json",
+  "manifest_version": "0.1.0",
+  "id": "pelagic-drift-endless",
+  "title": "Pelagic Drift (endless)",
+  "status": "approved",
+  "brief": {
+    "request": "The \"Pelagic Drift\" Relax Recipe\n\nIf you are using an interactive mixer (like myNoise, Noisli, or A Soft Murmur) or blending tracks manually, aim for these exact proportions:\n\u2022  Deep Ocean Swells (50%): Slow, rolling underwater waves that rise and fall every 8\u201310 seconds to naturally pace your breathing.\n\u2022  Melodic Humpback Songs (25%): Choose calls with long, echoing reverb so they sound vast and distant rather than sharp.\n\u2022  Soft Rain on Water (15%): Adds a gentle, comforting sizzle on the surface that keeps your mind lightly engaged and blocks out room noise.\n\u2022  Warm Ambient Pad / Drone (10%): A low, slow-shifting synth chord (like a warm cello or Rhodes swell) to give the ocean sounds a dreamy, musical glue.",
+    "interpretation": "A quiet sandy shore at night. Gentle sea water comes in and out over the sand, a low swell rolls beyond, a humpback sings far offshore, and a warm synth pad glows underneath. The listener stands at the waterline; there is no rain.",
+    "use_context": "relaxation",
+    "must_include": [
+      "a low ocean-swell bed with a slow rise and fall about every 8\u201310 s",
+      "distant, melodic humpback song phrases with a long, echoing tail, not ghostly",
+      "sea water coming in and out on the shore",
+      "a low, warm synth pad that shifts slowly",
+      "the recipe's default balance: swells 50%, humpback 25%, shore wash 15%, pad 10%"
+    ],
+    "must_avoid": [
+      "sharp or close whale calls; the whales must sound vast and distant, not haunting",
+      "thunder, heavy surf, storm waves, boats or engines",
+      "rain: the person preferred sea water coming in and out on the shore",
+      "a beat, drums, lyrics or a lead tune that draws attention",
+      "a synthetic hiss or noise bed",
+      "abrupt level changes or startling transients",
+      "copy that claims the piece treats stress, anxiety or any condition"
+    ],
+    "assumptions": [
+      "Use context is relaxation: the person titled it a 'Relax Recipe'.",
+      "The four percentages are mixer fader positions with each source normalised first. Relative to the swells at 0 dB the gains are -6.0 dB (humpback), -10.5 dB (rain) and -14.0 dB (pad). This is a balance target to verify by listening, not an SPL measurement.",
+      "Revision 2 (Ben, 2026-12-10): the whales sounded a bit too haunting, so their reverb is shorter and quieter with more dry signal; the rain was not pleasant, so it is replaced by sea water coming in and out on the shore at the same 15 % balance.",
+      "The scene is a quiet shore at night: the listener stands at the waterline, the sea comes in and out, the swell is beyond, and a humpback sings far offshore. The pad is musical glue, not a sound of the place.",
+      "Humpback song is a winter night sound on tropical breeding grounds; no other animals and no boats.",
+      "The humpback, ocean and shore takes are all built from official originals; no Freesound previews are used.",
+      "The 180 s cycle is the longest four-stereo-layer cycle that fits AURA's 15 MB piece budget at 160 kbps, and it leaves room for two or three whale phrases.",
+      "Per relaxation-research: a music bed (grade A), water sounds (grade B) and a slow tempo with room to breathe (grade B); the pad is the music bed, the ocean and rain are the water, and nothing in the copy claims an effect."
+    ]
+  },
+  "mood": {
+    "descriptors": [
+      "warm",
+      "weightless",
+      "slow",
+      "blue",
+      "dreamy"
+    ],
+    "energy": 0.15,
+    "tension": 0.02,
+    "brightness": 0.3,
+    "notes": "No sharp edges: the highs are rain and whale breath, the lows are swell and pad. Movement is slow, and the phrases leave silence between them."
+  },
+  "duration": {
+    "mode": "endless",
+    "cycle_seconds": 180
+  },
+  "seed": 20261210,
+  "quality": {
+    "dimension_targets": {
+      "fidelity": 4,
+      "coherence": 4,
+      "spatial_realism": 4,
+      "temporal_realism": 4,
+      "listening_comfort": 5
+    },
+    "avoid": [
+      "sharp or close whale calls",
+      "thunder, boats or other place cues",
+      "a beat, drums or lyrics",
+      "synthetic hiss or noise",
+      "abrupt level changes",
+      "health claims"
+    ],
+    "checks": [
+      {
+        "id": "integrated-loudness",
+        "description": "Relaxation loudness (-24 LUFS)",
+        "metric": "integrated_lufs_abs_error",
+        "threshold": 1,
+        "comparison": "<="
+      },
+      {
+        "id": "true-peak",
+        "description": "No true-peak overs",
+        "metric": "true_peak_dbtp",
+        "threshold": -1,
+        "comparison": "<="
+      },
+      {
+        "id": "no-abrupt-level",
+        "description": "No abrupt volume changes",
+        "metric": "max_short_term_lufs_delta_10s",
+        "threshold": 3,
+        "comparison": "<="
+      },
+      {
+        "id": "transient-ceiling",
+        "description": "No startling transients",
+        "metric": "max_momentary_minus_short_term_lu",
+        "threshold": 8,
+        "comparison": "<="
+      },
+      {
+        "id": "no-clicks",
+        "description": "No clicks at loop or crossfade points",
+        "metric": "click_count",
+        "threshold": 0,
+        "comparison": "=="
+      },
+      {
+        "id": "cycle-seam",
+        "description": "Cycle boundary no louder or quieter than ordinary moments (streams only)",
+        "metric": "cycle_seam_excess_lu",
+        "threshold": 0.5,
+        "comparison": "<="
+      }
+    ]
+  },
+  "environment": {
+    "name": "Quiet shore at night",
+    "biome": "subtropical-coastline-sand",
+    "description": "A quiet sandy shore at night. The listener stands at the waterline; gentle waves come in and out. Beyond, a low swell rolls, and a humpback sings far offshore. The warm pad is musical glue, not a sound of the place.",
+    "acoustic_space": {
+      "type": "coastline",
+      "reverb": {
+        "rt60_s": 0.6,
+        "pre_delay_ms": 10,
+        "early_reflections": "none",
+        "diffuseness": 0.6
+      },
+      "absorption": "low",
+      "ground": "wet sand",
+      "notes": "Essentially free field; the recordings carry their own space. No reverb send (AURA plays none)."
+    },
+    "listener": {
+      "position": "at the waterline, on wet sand",
+      "height_m": 1.2,
+      "orientation": "facing the sea"
+    },
+    "sound_sources": [
+      {
+        "id": "ocean-swell",
+        "name": "Low swell beyond the shore",
+        "category": "geophony",
+        "zone": "far",
+        "behaviour": "continuous",
+        "plausibility": "A long low swell offshore at night; through the water it reads as a slow rise and fall rather than breaking surf.",
+        "activity": "Continuous, in sets about every 8\u201310 s.",
+        "frequency_range_hz": [
+          25,
+          500
+        ]
+      },
+      {
+        "id": "humpback-song",
+        "name": "Humpback whale song, distant (Megaptera novaeangliae)",
+        "category": "biophony",
+        "zone": "far",
+        "behaviour": "intermittent",
+        "plausibility": "Humpbacks sing on tropical winter breeding grounds at night; a distant singer heard through the water, with long gaps between phrases.",
+        "activity": "Phrases of 20\u201345 s, separated by quiet minutes.",
+        "frequency_range_hz": [
+          80,
+          3000
+        ]
+      },
+      {
+        "id": "shore-wash",
+        "name": "Gentle shore wash, sea water coming in and out",
+        "category": "geophony",
+        "zone": "near",
+        "behaviour": "intermittent",
+        "plausibility": "Calm waves run up the sand and draw back every 6\u201310 s on a quiet shore at night, with no storm or wind.",
+        "activity": "Sets every 6\u201310 s, irregular.",
+        "frequency_range_hz": [
+          150,
+          12000
+        ]
+      },
+      {
+        "id": "warm-pad",
+        "name": "Warm synth pad (music)",
+        "category": "anthrophony",
+        "zone": "all-around",
+        "behaviour": "continuous",
+        "plausibility": "A deliberate music layer, not a place sound: a low warm chord bed like a cello or Rhodes swell, the recipe's musical glue.",
+        "activity": "Continuous, with slow chord changes.",
+        "frequency_range_hz": [
+          40,
+          2000
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "sound": "thunder, heavy surf or storm waves",
+        "reason": "The recipe asks for calm water; heavy surf would startle and break the comfort."
+      },
+      {
+        "sound": "rain",
+        "reason": "The person preferred sea water coming in and out on the shore to rain (revision 2)."
+      },
+      {
+        "sound": "boats, engines or sonar",
+        "reason": "No human machinery in this place; it would read as a signal and pull attention."
+      },
+      {
+        "sound": "gulls, dolphins or other animals",
+        "reason": "The scene is a quiet shore at night; the humpback is the only voice."
+      },
+      {
+        "sound": "a beat, drums, lyrics or a lead melody",
+        "reason": "Relaxation default: no driving pulse and nothing speech-like to track (relaxation-research; focus-research A for lyrics)."
+      },
+      {
+        "sound": "sharp, close whale calls",
+        "reason": "The recipe wants the song vast and distant; close calls would sound like a signal."
+      },
+      {
+        "sound": "a synthetic hiss or noise bed",
+        "reason": "The only synthetic element is the musical pad; the ocean, shore and whale are recordings."
+      }
+    ]
+  },
+  "time_and_weather": {
+    "time_of_day": "night",
+    "season": "winter",
+    "region": "subtropical shore at night (humpback breeding season)",
+    "weather": {
+      "condition": "clear",
+      "precipitation_intensity": 0,
+      "ground_wetness": 0.8,
+      "wind": {
+        "mean_speed_ms": 2,
+        "gustiness": 0.1
+      },
+      "temperature_c": 22
+    }
+  },
+  "layers": [
+    {
+      "id": "bed-swells",
+      "name": "Low swell beyond the shore",
+      "role": "bed",
+      "behaviour": "continuous",
+      "source_ref": "ocean-swell",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "North Sea at night low underwater swell",
+          "tags": [
+            "ocean",
+            "swell",
+            "underwater",
+            "night"
+          ]
+        },
+        "asset_ids": [
+          "pelagic-ocean-v1"
+        ],
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "stereo",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 190
+        }
+      },
+      "spatial": {
+        "zone": "near",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": 0.0
+      },
+      "continuity": {
+        "min_unique_material_s": 180,
+        "crossfade_s": 0,
+        "order": "sequential",
+        "gain_drift_db": 0
+      },
+      "processing": {
+        "highpass_hz": 20,
+        "lowpass_hz": 16000,
+        "reverb_send": 0
+      },
+      "rationale": "The 50 % bed: a North Sea night recording low-passed to 400 Hz and given two slow, incommensurate breathing envelopes (8.6 s and 10.4 s) so it rises and falls about every 8\u201310 s beyond the shore. The whole take is a 180 s loop plus its first 10 s, so the cycle joins sample-exactly."
+    },
+    {
+      "id": "texture-humpback",
+      "name": "Distant humpback song, long tail",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "humpback-song",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "humpback whale song hydrophone distant",
+          "tags": [
+            "humpback",
+            "whale",
+            "underwater",
+            "hydrophone"
+          ]
+        },
+        "asset_ids": [
+          "pelagic-whales-v1"
+        ],
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "stereo",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 190
+        }
+      },
+      "spatial": {
+        "zone": "near",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -11.7
+      },
+      "continuity": {
+        "min_unique_material_s": 180,
+        "crossfade_s": 0,
+        "order": "sequential",
+        "gain_drift_db": 0
+      },
+      "processing": {
+        "highpass_hz": 20,
+        "lowpass_hz": 16000,
+        "reverb_send": 0
+      },
+      "rationale": "The 25 % fader. Two clean phrases from fs-797762 sit at 18 s and 105 s in the 180 s take. Revision 2 dropped the reverb to 2.2 s (wet 0.55, dry 0.6) after the first mix sounded too haunting; the phrases now sit about 6 dB under the swells while singing. The take is silent between phrases; the engine normalises the whole take, so the layer gain is -11.7 dB. Built from the official Freesound original (32-bit 48 kHz WAV)."
+    },
+    {
+      "id": "texture-shore",
+      "name": "Gentle shore wash, in and out",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "shore-wash",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "gentle waves shore swash sand",
+          "tags": [
+            "shore",
+            "waves",
+            "sea",
+            "swash"
+          ]
+        },
+        "asset_ids": [
+          "pelagic-shore-v1"
+        ],
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "stereo",
+          "licence": [
+            "CC0",
+            "CC-BY",
+            "owned"
+          ],
+          "min_duration_s": 190
+        }
+      },
+      "spatial": {
+        "zone": "near",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -10.5
+      },
+      "continuity": {
+        "min_unique_material_s": 180,
+        "crossfade_s": 0,
+        "order": "sequential",
+        "gain_drift_db": 0
+      },
+      "processing": {
+        "highpass_hz": 20,
+        "lowpass_hz": 16000,
+        "reverb_send": 0
+      },
+      "rationale": "The 15 % fader: Gulf of Mexico shore wash (fs-511009, CC0) high-passed at 250 Hz and low-passed at 12 kHz, cut from a steady 190 s stretch with a regular in-and-out cycle of about 8 s. The ocean keeps the lows; the shore supplies the coming-in-and-out the person asked for in place of rain."
+    },
+    {
+      "id": "texture-pad",
+      "name": "Warm pad, slow chord changes",
+      "role": "texture",
+      "behaviour": "continuous",
+      "source_ref": "warm-pad",
+      "source": {
+        "type": "recording",
+        "search": {
+          "text": "warm slow synth pad composed",
+          "tags": [
+            "music",
+            "composed",
+            "pad"
+          ]
+        },
+        "asset_ids": [
+          "pelagic-pad"
+        ],
+        "requirements": {
+          "min_sample_rate": 48000,
+          "channels": "stereo",
+          "licence": [
+            "owned"
+          ],
+          "min_duration_s": 190
+        }
+      },
+      "spatial": {
+        "zone": "near",
+        "azimuth_deg": 0,
+        "width": 1,
+        "movement": {
+          "type": "static"
+        }
+      },
+      "level": {
+        "gain_db": -14.0
+      },
+      "continuity": {
+        "min_unique_material_s": 180,
+        "crossfade_s": 0,
+        "order": "sequential",
+        "gain_drift_db": 0
+      },
+      "processing": {
+        "highpass_hz": 20,
+        "lowpass_hz": 16000,
+        "reverb_send": 0
+      },
+      "rationale": "The 10 % fader: a composed 54-bar warm chord bed at 72 BPM (Vospi Stillness In Time, four voice-led parts held for 30 s each), one chord every 30 s, D major. It is the recipe's musical glue, kept low and dark under the rain. Composed with music-production; the take is a 180 s loop plus its 10 s head."
+    }
+  ],
+  "evolution": {
+    "phases": [
+      {
+        "id": "drift",
+        "start_s": 0,
+        "end_s": 60,
+        "description": "The four layers at their balance; the ocean breathes on its own."
+      },
+      {
+        "id": "song",
+        "start_s": 60,
+        "end_s": 120,
+        "description": "A slow lift: the humpback comes half a dB closer and the pad opens half a dB.",
+        "modulations": [
+          {
+            "layer": "texture-humpback",
+            "parameter": "gain_db",
+            "to": -11.2,
+            "ramp_s": 40,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "texture-pad",
+            "parameter": "gain_db",
+            "to": -13.5,
+            "ramp_s": 40,
+            "curve": "s-curve"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "start_s": 120,
+        "end_s": 180,
+        "description": "Back to the opening balance so the cycle joins.",
+        "modulations": [
+          {
+            "layer": "texture-humpback",
+            "parameter": "gain_db",
+            "to": -11.7,
+            "ramp_s": 40,
+            "curve": "s-curve"
+          },
+          {
+            "layer": "texture-pad",
+            "parameter": "gain_db",
+            "to": -14.0,
+            "ramp_s": 40,
+            "curve": "s-curve"
+          }
+        ]
+      }
+    ]
+  },
+  "mix": {
+    "target_integrated_lufs": -24,
+    "lufs_tolerance_db": 1,
+    "max_true_peak_dbtp": -1,
+    "max_loudness_range_lu": 7,
+    "output": {
+      "channels": "stereo",
+      "sample_rate": 48000,
+      "bit_depth": 24
+    },
+    "master": {
+      "highpass_hz": 20,
+      "lowpass_hz": 16000
+    },
+    "frequency_plan": [
+      {
+        "band_hz": [
+          20,
+          200
+        ],
+        "owners": [
+          "bed-swells",
+          "texture-pad"
+        ],
+        "notes": "The ocean's body and the pad's low root; the pad stays above the swell."
+      },
+      {
+        "band_hz": [
+          200,
+          800
+        ],
+        "owners": [
+          "texture-pad",
+          "texture-humpback"
+        ],
+        "notes": "Warm pad body and the whale's low song."
+      },
+      {
+        "band_hz": [
+          800,
+          4000
+        ],
+        "owners": [
+          "texture-humpback",
+          "texture-shore"
+        ],
+        "notes": "Whale phrases and shore detail."
+      },
+      {
+        "band_hz": [
+          4000,
+          16000
+        ],
+        "owners": [
+          "texture-shore"
+        ],
+        "notes": "Shore air; the ocean and pad are dark by design."
+      }
+    ]
+  },
+  "aura": {
+    "category": "relax",
+    "soundscape": "pelagic-drift",
+    "title": "Pelagic Drift",
+    "description": "Slow ocean swells, a distant humpback, gentle shore water and a warm pad.",
+    "icon": "waves",
+    "icon_brief": "a slow ring of water with a whale tail turning below it",
+    "labels": {
+      "bed-swells": "Ocean swells",
+      "texture-humpback": "Humpback song",
+      "texture-pad": "Warm pad",
+      "texture-shore": "Shore wash"
+    },
+    "bed": "silent"
+  },
+  "provenance": {
+    "created_by": "soundscape-director",
+    "created_at": "2026-12-10T10:00:00Z",
+    "revision": 2,
+    "contributors": [
+      {
+        "skill": "soundscape-director",
+        "sections": [
+          "brief",
+          "mood",
+          "duration",
+          "seed",
+          "quality"
+        ]
+      },
+      {
+        "skill": "environment-designer",
+        "sections": [
+          "environment",
+          "time_and_weather"
+        ]
+      },
+      {
+        "skill": "composition-arranger",
+        "sections": [
+          "layers",
+          "evolution",
+          "mix"
+        ]
+      },
+      {
+        "skill": "field-recording-curator",
+        "sections": [
+          "layers"
+        ]
+      },
+      {
+        "skill": "music-production",
+        "sections": [
+          "layers"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "reviewer": "aura-studio",
+        "verdict": "ready-for-sign-off",
+        "revision": 1,
+        "notes": "First full mix, 2026-12-10. 180 s render: -24.0 LUFS (target -24), true peak -3.2 dBTP, LRA 2.87, max 10 s jump 1.69 LU, transient 5.07 LU, 0 clicks; all checks pass. 1-hour stream: -23.9 LUFS, cycle seam 0.0, no clicks, no abrupt levels; repetition max 1.0 by design (the four 180 s takes loop exactly, inside AURA's 15 MB piece budget). Stem balance against the swells: humpback phrases -25.4 to -25.7 dBFS (target about -26, the 25 % fader), rain -30.6 (the 15 % fader), pad -33.8 (the 10 % fader); the ocean bed is -20.0. Listening preview: dist/pelagic-drift-preview.mp3 (180 s) and dist/pelagic-drift-seam-60s.mp3 (the cycle seam at 180 s). Open: the humpback and rain takes are built from Freesound previews and must be rebuilt from the originals before sign-off; the Freesound OAuth token has expired. Exact 3-minute repetition is inherent to the 180 s cycle. Ben has not listened yet."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "changes-requested",
+        "revision": 1,
+        "notes": "The whales sound a bit too haunting; the rain isn't very pleasant; would rather have sea water coming in and out of shore."
+      },
+      {
+        "reviewer": "aura-studio",
+        "verdict": "ready-for-sign-off",
+        "revision": 2,
+        "notes": "Revision 2, 2026-12-10, after Ben: whales less haunting (reverb 4.5 s -> 2.2 s, wet 1.0 -> 0.55, dry 0.25 -> 0.6, IR opened to 6 kHz) and the rain replaced by gentle shore wash (fs-511009, CC0 original) at the same 15 % balance. 180 s render: -24.0 LUFS, true peak -2.84 dBTP, LRA 3.03, max 10 s jump 1.71 LU, transient 5.85 LU, 0 clicks; all checks pass. 1-hour stream: -23.91 LUFS, cycle seam 0.0, no clicks, no abrupt levels; repetition 1.0 by design. Stem balance: humpback phrases -25.4 to -26.0 dBFS (target about -26), shore -30.5 (15 %), pad -33.8 (10 %), ocean -20.0 (50 %). Previews: dist/pelagic-drift-preview-r2.mp3 (180 s) and dist/pelagic-drift-seam-60s-r2.mp3. Source upgrade: the humpback take was rebuilt from the official Freesound original on 2026-12-10; the balance is unchanged. Ben approved revision 2 after this."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "approved",
+        "revision": 2,
+        "notes": "Approved the revision 2 balance on 2026-12-10: whales less haunting, and sea water coming in and out on the shore in place of rain. The humpback take will be rebuilt from the Freesound original before AURA export; the approved balance is unchanged."
+      }
+    ]
+  }
+}
