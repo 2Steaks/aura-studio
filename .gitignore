@@ -12,6 +12,10 @@ __pycache__/
 *.aiff
 *.m4a
 *.opus
+# music-production build output: per-round renders, caches and logs (the sources are compose.py, song.json,
+# association.json and brief.md; the take itself is pinned in assets/catalogue.json)
+assets/composed/*/cache/
+assets/composed/*/round_*/
 # listening-test clips can be rebuilt with `soundscape abtest build`; specs, keys and results are kept
 evaluations/listening-tests/*/clips/
 .env
