@@ -3,7 +3,7 @@
   "manifest_version": "0.1.0",
   "id": "nature-bonfire",
   "title": "Bonfire, for AURA's Nature grid",
-  "status": "review",
+  "status": "draft",
   "brief": {
     "request": "AURA's Nature grid: the 'bonfire' cell from real recordings that keep changing as they play (recorded-nature ticket 10; owner, 2026-12-07/08).",
     "interpretation": "A small campfire in a clearing at dusk, heard from a couple of metres away: a low roar with a fine hiss under it, and crackles and pops in little bursts, some heavier as the wood shifts. Nothing else — no music, voices, wind, rain or crickets.",
@@ -463,6 +463,12 @@
         "verdict": "ready-for-sign-off",
         "revision": 1,
         "notes": "Rev 1, ticket 10. Bed: CRAFTCREST's campfire in the woods, rear mic (fs-213804 BY, 420 s) played sequentially; crackle bursts from Yle's campfire (fs-299272 BY) and fs-809834 (CC0). A separate settling-log layer was dropped from rev 1: its single event drifted 1.0 LU after MP3 encoding (crest effect), so the fire's own heavier crackles carry it. 3600 s stream (final build): -26.48 LUFS, true peak -2.3, cycle seam 0.0, no near repeats (0 within 120 s; the steady roar's windows match at long lags, which is the texture itself, not an audible loop). 180 s render with the final width: loudness error 0.04 LU, true peak -2.3, transient 6.6 <=12, loudness range 2.69 <=10. Events: crackles -1.4 dB over the bed. The click metric counts the fire's own crackles (41 in 180 s). Rejected: fs-40699 and fs-213803 (wind and hum), fs-299266 and fs-347706 (wind and hum), fs-637524 (one segment). Open: the owner's blind A/B against AURA's synthesised bonfire (ab-016) and sign-off. Conformance: AURA's whole render is within tolerance (+0.27 LU, bands <=0.73 dB), but the solo bed layer's presence/high bands are +0.9-1.1 dB against the studio's lossless reference (MP3 encoding plus the continuous-layer render path), just over compare-piece's 1.0 dB bar. The draft is imported for listening; the approved import waits on resolving this."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "changes-requested",
+        "revision": 1,
+        "notes": "2026-12-10. Blind A/B ab-016: the recorded fire chosen in 2 of 4 trials. It read as realer throughout (fidelity 5 against 3), but listening comfort fell to 2 in both seed-2 trials: 'sounds like it has a voice in it, it's real but i dont want to hear someone working it', and 'the background noise sounds like wind' in the synthesised clip it was compared with. The recorded fire needs the human/work sounds (or the offending takes) removed before a re-test; the synthesised fire was preferred for comfort there (4 and 3)."
       }
     ]
   }
