@@ -469,6 +469,12 @@
         "verdict": "changes-requested",
         "revision": 1,
         "notes": "2026-12-10. Blind A/B ab-016: the recorded fire chosen in 2 of 4 trials. It read as realer throughout (fidelity 5 against 3), but listening comfort fell to 2 in both seed-2 trials: 'sounds like it has a voice in it, it's real but i dont want to hear someone working it', and 'the background noise sounds like wind' in the synthesised clip it was compared with. The recorded fire needs the human/work sounds (or the offending takes) removed before a re-test; the synthesised fire was preferred for comfort there (4 and 3)."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "changes-requested",
+        "revision": 1,
+        "notes": "2026-12-11. Shelved: AURA's Nature grid keeps its synthesised bonfire, chosen for comfort in ab-016. The recorded fire is not re-worked or re-tested, and AURA withdrew the draft import (aura 92c5650). This manifest stays a draft for reference only."
       }
     ]
   }
