@@ -3,7 +3,7 @@
   "manifest_version": "0.1.0",
   "id": "nature-crickets",
   "title": "Night, for AURA's Nature grid",
-  "status": "review",
+  "status": "approved",
   "brief": {
     "request": "AURA's Nature grid: the 'crickets' cell becomes Night: owls hooting over quiet night air with very faint crickets (recorded-nature ticket 11; owner, 2026-12-08 and 2026-12-10).",
     "interpretation": "A warm summer night at the edge of a wood: a soft, even chorus of night insects all around, and now and then a tawny owl calling from the trees, sometimes answered by a second, more distant owl. Long, quiet stretches between bouts. Nothing else: no frogs, no nightingale, no dogs, traffic or people.",
@@ -574,6 +574,12 @@
         "verdict": "ready-for-sign-off",
         "revision": 3,
         "notes": "Rev 3, ticket 11. Bed: a summer night's insects in Cortambert, France (fs-614513, nicotep, CC0; owner's pick by ear, 2026-12-11), side baked at 60% (night-fr-272), random regions with 10 s crossfades since the take is 272 s, low-passed at 3 kHz, gain -22. Owls: tawny owl phrases from fs-64544 and fs-72060 (BY), about one bout every 3 minutes, with a rarer distant answer; nine phrases holding another animal or low rumbles were dropped from the catalogue after the owner heard one in rev 1. Rev 2's North Carolina bed (fs-582264) was rejected by the owner for an animal in its background. Owner on rev 3: 'sounds good'. 5-min render: all checks pass (TP -5.2, transient 11.4 of 12, high band 0%, mono loss 1.5 dB, owls about 11 dB over the bed). 1 h stream: -26.73 LUFS, TP -2.3, seam 0.0; exact repeats of the short bed are expected, placed at random rather than on a 4.5-minute rhythm."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "approved",
+        "revision": 3,
+        "notes": "2026-12-11. Blind A/B ab-017 (four trials, through AURA in Relax, level-matched, FLAC): the recorded night chosen in 4 of 4; fidelity 5 against 3, listening comfort 5 against 3. Signed off to ship: the Night cell plays the recording, and the synthesised crickets are deleted."
       }
     ]
   }

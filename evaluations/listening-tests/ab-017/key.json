@@ -1,0 +1,109 @@
+{
+  "test": "ab-017",
+  "trials": {
+    "night-1-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/6de7075bd1.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-recorded-seed-1.wav",
+        "start_s": 30,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ],
+        "lufs": -23.0,
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 1, 30 s"
+      },
+      "b": {
+        "file": "clips/1cdca9d748.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-synthesised-seed-1.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA night, synthesised (ADR 0021), seed 1, 30 s"
+      }
+    },
+    "night-1-2": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/1cac6c9e9d.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-recorded-seed-1.wav",
+        "start_s": 100,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ],
+        "lufs": -23.0,
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 1, 100 s"
+      },
+      "b": {
+        "file": "clips/65a5a13a0f.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-synthesised-seed-1.wav",
+        "start_s": 100,
+        "lufs": -23.0,
+        "label": "AURA night, synthesised (ADR 0021), seed 1, 100 s"
+      }
+    },
+    "night-2-1": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/5cd249e056.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-recorded-seed-2.wav",
+        "start_s": 55,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ],
+        "lufs": -23.0,
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 2, 55 s"
+      },
+      "b": {
+        "file": "clips/499e0403e2.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-synthesised-seed-2.wav",
+        "start_s": 55,
+        "lufs": -23.0,
+        "label": "AURA night, synthesised (ADR 0021), seed 2, 55 s"
+      }
+    },
+    "night-2-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/c3b4baef94.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-recorded-seed-2.wav",
+        "start_s": 110,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ],
+        "lufs": -23.0,
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/2e255dece3.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-crickets-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA night, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}

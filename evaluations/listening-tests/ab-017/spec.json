@@ -1,0 +1,111 @@
+{
+  "id": "ab-017",
+  "title": "Soundscape listening test #17",
+  "intro": "AURA's 'Night' cell played two ways through AURA itself, in Relax: as it is now (synthesised crickets), and as a summer night with tawny owls from real recordings. About 30 seconds per clip, level-matched, in random order, lossless. Headphones if you can.",
+  "clip_seconds": 30,
+  "clip_format": "flac",
+  "loudness_lufs": -23,
+  "seed": 17,
+  "trials": [
+    {
+      "id": "night-1-1",
+      "kind": "prefer",
+      "question": "Which sounds more like a real night outdoors?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 1, 30 s",
+        "file": "../aura/renders/nature-ab-crickets-recorded-seed-1.wav",
+        "start_s": 30,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ]
+      },
+      "b": {
+        "label": "AURA night, synthesised (ADR 0021), seed 1, 30 s",
+        "file": "../aura/renders/nature-ab-crickets-synthesised-seed-1.wav",
+        "start_s": 30
+      }
+    },
+    {
+      "id": "night-1-2",
+      "kind": "prefer",
+      "question": "Which sounds more like a real night outdoors?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-crickets-recorded-seed-1.wav",
+        "start_s": 100,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ]
+      },
+      "b": {
+        "label": "AURA night, synthesised (ADR 0021), seed 1, 100 s",
+        "file": "../aura/renders/nature-ab-crickets-synthesised-seed-1.wav",
+        "start_s": 100
+      }
+    },
+    {
+      "id": "night-2-1",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 2, 55 s",
+        "file": "../aura/renders/nature-ab-crickets-recorded-seed-2.wav",
+        "start_s": 55,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ]
+      },
+      "b": {
+        "label": "AURA night, synthesised (ADR 0021), seed 2, 55 s",
+        "file": "../aura/renders/nature-ab-crickets-synthesised-seed-2.wav",
+        "start_s": 55
+      }
+    },
+    {
+      "id": "night-2-2",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA night, recorded (nature-crickets rev 3), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-crickets-recorded-seed-2.wav",
+        "start_s": 110,
+        "assets": [
+          "night-fr-272",
+          "fs-64544",
+          "fs-72060"
+        ]
+      },
+      "b": {
+        "label": "AURA night, synthesised (ADR 0021), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-crickets-synthesised-seed-2.wav",
+        "start_s": 110
+      }
+    }
+  ]
+}
