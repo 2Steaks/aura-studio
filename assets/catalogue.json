@@ -4612,7 +4612,8 @@
       "quality": {
         "issues": [
           "machine-tone"
-        ]
+        ],
+        "notes": "Phrases holding another animal (fs-72060 at 166 and 170 s) or low rumbles (fs-64544) were removed from the segments on 2026-12-10 after the owner heard one behind the night piece."
       },
       "segments": [
         {
@@ -4702,14 +4703,6 @@
         {
           "start_s": 157.4,
           "end_s": 161.85
-        },
-        {
-          "start_s": 166.05,
-          "end_s": 166.85
-        },
-        {
-          "start_s": 169.85,
-          "end_s": 170.5
         },
         {
           "start_s": 172.0,
@@ -4806,7 +4799,8 @@
       "quality": {
         "issues": [
           "machine-tone"
-        ]
+        ],
+        "notes": "Phrases holding another animal (fs-72060 at 166 and 170 s) or low rumbles (fs-64544) were removed from the segments on 2026-12-10 after the owner heard one behind the night piece."
       },
       "segments": [
         {
@@ -4850,26 +4844,6 @@
           "end_s": 76.85
         },
         {
-          "start_s": 77.6,
-          "end_s": 78.7
-        },
-        {
-          "start_s": 79.0,
-          "end_s": 80.4
-        },
-        {
-          "start_s": 81.95,
-          "end_s": 83.8
-        },
-        {
-          "start_s": 84.95,
-          "end_s": 86.15
-        },
-        {
-          "start_s": 86.45,
-          "end_s": 87.65
-        },
-        {
           "start_s": 91.0,
           "end_s": 93.1
         },
@@ -4910,20 +4884,12 @@
           "end_s": 157.85
         },
         {
-          "start_s": 158.05,
-          "end_s": 158.85
-        },
-        {
           "start_s": 160.4,
           "end_s": 171.25
         },
         {
           "start_s": 172.8,
           "end_s": 175.65
-        },
-        {
-          "start_s": 177.65,
-          "end_s": 178.5
         },
         {
           "start_s": 189.55,
@@ -4960,10 +4926,6 @@
         {
           "start_s": 238.85,
           "end_s": 241.85
-        },
-        {
-          "start_s": 251.6,
-          "end_s": 253.15
         },
         {
           "start_s": 253.25,
@@ -7705,6 +7667,201 @@
           "looped-upload"
         ],
         "notes": "Revision 2 rebuilt from the official Freesound original (32-bit 48 kHz WAV), not the preview. looped-upload is by design: the take is a 180 s loop plus its 10 s head for an endless continuous layer."
+      }
+    },
+    {
+      "id": "fs-405515",
+      "path": "field-recording/fs-405515.wav",
+      "sha256": "a471d90333dcb40cc0d7c5406e30fef02f32119cc58424c28040fb3763250670",
+      "origin": "field-recording",
+      "description": "NC Night Forest .wav",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "crickets"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Lasdimot (Freesound)",
+        "source_url": "https://freesound.org/s/405515/"
+      },
+      "technical": {
+        "duration_s": 600.0,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -24.68,
+        "noise_floor_dbfs": -43.0,
+        "integrated_lufs": -33.5
+      },
+      "quality": {
+        "issues": [
+          "looped-upload"
+        ]
+      }
+    },
+    {
+      "id": "fs-692908",
+      "path": "field-recording/fs-692908.wav",
+      "sha256": "8687a77009c135900f2e9bf0dbd5dd0b0bb04ed3397f59c976cbd9495bac49fc",
+      "origin": "field-recording",
+      "description": "NATURE_COUNTRY_NIGHT_CRICKETS_03.wav",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "crickets"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/692908/"
+      },
+      "technical": {
+        "duration_s": 1019.467,
+        "sample_rate": 96000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -7.21,
+        "noise_floor_dbfs": -42.5,
+        "integrated_lufs": -27.0
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      }
+    },
+    {
+      "id": "fs-582264",
+      "path": "field-recording/fs-582264.wav",
+      "sha256": "ff2d38a2bf711abdccefb271fae17c0ccbbbd5acae25805a373f3b31dc93f8f1",
+      "origin": "field-recording",
+      "description": "NC Night Forest 2 by Lasdimot.wav",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "crickets",
+        "insects"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Lasdimot (Freesound)",
+        "source_url": "https://freesound.org/s/582264/"
+      },
+      "technical": {
+        "duration_s": 1997.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -8.68,
+        "noise_floor_dbfs": -30.2,
+        "integrated_lufs": -20.1
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      }
+    },
+    {
+      "id": "night-nc-600",
+      "path": "field-recording/night-nc-600.wav",
+      "sha256": "d9572a8b503db92177b1f4758460a97f2d19086de7340b4453e343ddb5c7f677",
+      "origin": "field-recording",
+      "description": "NC Night Forest 2, 600-1200 s, side at 75% for mono fold-down: an excerpt of fs-582264 for AURA's Nature download budget",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "crickets",
+        "insects",
+        "trimmed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "Lasdimot (Freesound)",
+        "source_url": "https://freesound.org/s/582264/"
+      },
+      "technical": {
+        "duration_s": 600.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -9.83,
+        "noise_floor_dbfs": -30.2,
+        "integrated_lufs": -20.9
+      },
+      "quality": {
+        "issues": [
+          "machine-tone"
+        ]
+      }
+    },
+    {
+      "id": "fs-614513",
+      "path": "field-recording/fs-614513.wav",
+      "sha256": "bd32fefd6c3babdc8cc2cc85fc38ed565579a3b2de8b138c234a12bc6f8f47ec",
+      "origin": "field-recording",
+      "description": "AMB-nuit_\u00e9t\u00e9,Cortambert,insectesDeNuit.wav",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "insects"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/614513/"
+      },
+      "technical": {
+        "duration_s": 272.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -37.9,
+        "noise_floor_dbfs": -62.7,
+        "integrated_lufs": -49.3
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "night-fr-272",
+      "path": "field-recording/night-fr-272.wav",
+      "sha256": "55f51f25e217369cc96ee21645fa968658d0031e6255a4d879b539d5b450ba2e",
+      "origin": "field-recording",
+      "description": "Summer night insects, Cortambert, France (fs-614513, nicotep), side at 60% for mono fold-down",
+      "tags": [
+        "freesound",
+        "night",
+        "bed",
+        "insects",
+        "trimmed"
+      ],
+      "licence": {
+        "type": "CC0",
+        "source_url": "https://freesound.org/s/614513/"
+      },
+      "technical": {
+        "duration_s": 272.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -39.49,
+        "noise_floor_dbfs": -62.7,
+        "integrated_lufs": -50.5
+      },
+      "quality": {
+        "issues": []
       }
     }
   ]
