@@ -1,0 +1,101 @@
+{
+  "test": "ab-018",
+  "trials": {
+    "ocean-1-1": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/cb606aa5a6.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-recorded-seed-1.wav",
+        "start_s": 30,
+        "assets": [
+          "ocean-pac-512"
+        ],
+        "lufs": -23.0,
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 1, 30 s"
+      },
+      "b": {
+        "file": "clips/90d3a7cd49.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-synthesised-seed-1.wav",
+        "start_s": 30,
+        "lufs": -23.0,
+        "label": "AURA ocean, synthesised (ADR 0021), seed 1, 30 s"
+      }
+    },
+    "ocean-1-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/a387801ffb.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-recorded-seed-1.wav",
+        "start_s": 90,
+        "assets": [
+          "ocean-pac-512"
+        ],
+        "lufs": -23.0,
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 1, 90 s"
+      },
+      "b": {
+        "file": "clips/296907d9f4.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-synthesised-seed-1.wav",
+        "start_s": 90,
+        "lufs": -23.0,
+        "label": "AURA ocean, synthesised (ADR 0021), seed 1, 90 s"
+      }
+    },
+    "ocean-2-1": {
+      "clip1": "a",
+      "clip2": "b",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/22d4d6c0a0.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-recorded-seed-2.wav",
+        "start_s": 55,
+        "assets": [
+          "ocean-pac-512"
+        ],
+        "lufs": -23.0,
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 2, 55 s"
+      },
+      "b": {
+        "file": "clips/9ff552a7af.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-synthesised-seed-2.wav",
+        "start_s": 55,
+        "lufs": -23.0,
+        "label": "AURA ocean, synthesised (ADR 0021), seed 2, 55 s"
+      }
+    },
+    "ocean-2-2": {
+      "clip1": "b",
+      "clip2": "a",
+      "kind": "prefer",
+      "a": {
+        "file": "clips/4a21bc0bbb.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-recorded-seed-2.wav",
+        "start_s": 110,
+        "assets": [
+          "ocean-pac-512"
+        ],
+        "lufs": -23.0,
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 2, 110 s"
+      },
+      "b": {
+        "file": "clips/b94abadf47.flac",
+        "kind": "file",
+        "source_file": "../aura/renders/nature-ab-waves-synthesised-seed-2.wav",
+        "start_s": 110,
+        "lufs": -23.0,
+        "label": "AURA ocean, synthesised (ADR 0021), seed 2, 110 s"
+      }
+    }
+  }
+}

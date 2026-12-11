@@ -1,0 +1,103 @@
+{
+  "id": "ab-018",
+  "title": "Soundscape listening test #18",
+  "intro": "AURA's 'Ocean' cell played two ways through AURA itself, in Relax: as it is now (synthesised waves), and as a calm Pacific shore from a real recording. About 30 seconds per clip, level-matched, in random order, lossless. Headphones if you can.",
+  "clip_seconds": 30,
+  "clip_format": "flac",
+  "loudness_lufs": -23,
+  "seed": 18,
+  "trials": [
+    {
+      "id": "ocean-1-1",
+      "kind": "prefer",
+      "question": "Which sounds more like a real shore?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 1, 30 s",
+        "file": "../aura/renders/nature-ab-waves-recorded-seed-1.wav",
+        "start_s": 30,
+        "assets": [
+          "ocean-pac-512"
+        ]
+      },
+      "b": {
+        "label": "AURA ocean, synthesised (ADR 0021), seed 1, 30 s",
+        "file": "../aura/renders/nature-ab-waves-synthesised-seed-1.wav",
+        "start_s": 30
+      }
+    },
+    {
+      "id": "ocean-1-2",
+      "kind": "prefer",
+      "question": "Which sounds more like a real shore?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 1, 90 s",
+        "file": "../aura/renders/nature-ab-waves-recorded-seed-1.wav",
+        "start_s": 90,
+        "assets": [
+          "ocean-pac-512"
+        ]
+      },
+      "b": {
+        "label": "AURA ocean, synthesised (ADR 0021), seed 1, 90 s",
+        "file": "../aura/renders/nature-ab-waves-synthesised-seed-1.wav",
+        "start_s": 90
+      }
+    },
+    {
+      "id": "ocean-2-1",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 2, 55 s",
+        "file": "../aura/renders/nature-ab-waves-recorded-seed-2.wav",
+        "start_s": 55,
+        "assets": [
+          "ocean-pac-512"
+        ]
+      },
+      "b": {
+        "label": "AURA ocean, synthesised (ADR 0021), seed 2, 55 s",
+        "file": "../aura/renders/nature-ab-waves-synthesised-seed-2.wav",
+        "start_s": 55
+      }
+    },
+    {
+      "id": "ocean-2-2",
+      "kind": "prefer",
+      "question": "Which would you rather relax to?",
+      "context": "The cell on its own, as the Nature grid plays it.",
+      "rate": [
+        "fidelity",
+        "listening_comfort"
+      ],
+      "a": {
+        "label": "AURA ocean, recorded (nature-waves rev 1), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-waves-recorded-seed-2.wav",
+        "start_s": 110,
+        "assets": [
+          "ocean-pac-512"
+        ]
+      },
+      "b": {
+        "label": "AURA ocean, synthesised (ADR 0021), seed 2, 110 s",
+        "file": "../aura/renders/nature-ab-waves-synthesised-seed-2.wav",
+        "start_s": 110
+      }
+    }
+  ]
+}

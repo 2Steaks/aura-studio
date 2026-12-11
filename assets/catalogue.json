@@ -7863,6 +7863,39 @@
       "quality": {
         "issues": []
       }
+    },
+    {
+      "id": "ocean-pac-512",
+      "path": "field-recording/ocean-pac-512.wav",
+      "sha256": "6d880c08e2b943b5369ecfee0a018d19c545f8d586153c4d2101cb248ace32e1",
+      "origin": "field-recording",
+      "description": "Pacific Ocean surf (fs-174763, tim.kahn), side at 75% for mono fold-down",
+      "tags": [
+        "freesound",
+        "waves",
+        "shore",
+        "pacific",
+        "bed",
+        "trimmed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "tim.kahn (Freesound)",
+        "source_url": "https://freesound.org/s/174763/"
+      },
+      "technical": {
+        "duration_s": 511.547,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -12.58,
+        "noise_floor_dbfs": -33.7,
+        "integrated_lufs": -27.3
+      },
+      "quality": {
+        "issues": []
+      }
     }
   ]
 }
