@@ -161,7 +161,7 @@ def fetch_ids(manifest: dict, layer_id: str, ids: list[int], key: str, catalogue
     src = next(s for l, s in recording_sources(manifest) if l["id"] == layer_id)
     added = []
     for sid in ids:
-        r = json.loads(_get(f"{API}/sounds/{sid}/?fields={FIELDS}", key))
+        r = json.loads(_get(f"{API}/sounds/{sid}/?fields={FIELDS}", key, oauth=None if key else oauth))
         lic = licence_of(r["license"])
         if lic is None or lic not in set(src.get("requirements", {}).get("licence", ["CC0", "CC-BY"])):
             log(f"  - {sid}: licence {r['license']} not usable")
@@ -178,7 +178,7 @@ def fetch_reference(ids: list[int], scene_tags: list[str], key: str, catalogue_p
     Reference assets must never also be used as layer sources."""
     added = []
     for sid in ids:
-        r = json.loads(_get(f"{API}/sounds/{sid}/?fields={FIELDS}", key))
+        r = json.loads(_get(f"{API}/sounds/{sid}/?fields={FIELDS}", key, oauth=None if key else oauth))
         if licence_of(r["license"]) is None:
             log(f"  - {sid}: licence not usable")
             continue
@@ -319,8 +319,11 @@ def login(client_id: str, ask=input, log=print) -> dict:
     return exchange_code(client_id, code, verifier)
 
 
-def key_from_env() -> str:
+def key_from_env(oauth: str | None = None) -> str | None:
+    """The API key; None when only an OAuth token is set (it authorises every API call too)."""
     k = os.environ.get("FREESOUND_API_KEY")
+    if not k and oauth:
+        return None
     if not k:
         raise SystemExit("set FREESOUND_API_KEY (https://freesound.org/apiv2/apply)")
     return k

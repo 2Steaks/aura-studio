@@ -154,7 +154,7 @@ def _freesound(args) -> int:
         if not args.layer:
             raise SystemExit("--ids needs --layer")
         added = fetch_ids(_load_valid(args.manifest), args.layer, [int(i) for i in args.ids.split(",")],
-                          key_from_env(), oauth=oauth, **kw)
+                          key_from_env(oauth), oauth=oauth, **kw)
     else:
         added = fetch(_load_valid(args.manifest), key_from_env(), per_layer=args.per_layer,
                       oauth=oauth, dry_run=args.dry_run, **kw)
