@@ -5,17 +5,17 @@
   "title": "Ocean, for AURA's Nature grid",
   "status": "approved",
   "brief": {
-    "request": "AURA's Nature grid: Ocean, the bottom-right cell, from real recordings instead of the synthesised waves (ticket 09; owner's work order 2026-12-10: night, then ocean).",
-    "interpretation": "A calm Pacific shore heard from up the beach: soft surf rolling in and washing back, dark rather than bright, never a crash close by. The owner chose the take by ear from four level-matched shores (2026-12-11, A: the Pacific).",
+    "request": "AURA's Nature grid: Ocean, the bottom-right cell, from real recordings (ticket 09). Rev 2: the owner, after rev 1 shipped, \"ocean needs to just be waves, with not much bg noise … it conflicts with wind too much\"; \"I just want some gentle waves like nighttime waves. Not big, not crashing, just gentle\" (2026-12-11).",
+    "interpretation": "Small waves lapping on a calm shore at night, heard from close by: each wave arrives, laps and draws back, with quiet between them, not a continuous wash. The owner chose the take by ear from six level-matched gentle shores (2026-12-11, D: freekit's 'Waves Lapping On The Shore'). A second take from the same shore (fs-863051) alternates with it, at the owner's request.",
     "use_context": "relaxation",
     "must_include": [
-      "surf rolling in and washing back"
+      "small waves lapping and drawing back, with quiet between them"
     ],
     "must_avoid": [
+      "a continuous surf wash (it reads as wind, the neighbouring cell)",
+      "big or crashing waves",
       "gulls",
       "voices",
-      "wind blasts",
-      "a close crash",
       "an audible loop"
     ],
     "assumptions": [
@@ -25,9 +25,9 @@
     ]
   },
   "environment": {
-    "name": "A Pacific beach",
+    "name": "A calm shore at night",
     "biome": "coastal",
-    "description": "Surf on a sandy Pacific shore, heard from up the beach.",
+    "description": "Small waves lapping on a quiet North Sea shore, heard from a few metres away.",
     "acoustic_space": {
       "type": "open-field",
       "reverb": {
@@ -41,22 +41,22 @@
       "notes": "The recording carries its own space."
     },
     "listener": {
-      "position": "up the beach from the waterline",
+      "position": "a few metres from the waterline",
       "height_m": 1.6,
       "orientation": "facing the sea"
     },
     "sound_sources": [
       {
-        "id": "surf",
-        "name": "Pacific surf (field recording)",
+        "id": "lapping",
+        "name": "Lapping waves (field recording)",
         "category": "geophony",
-        "zone": "mid",
+        "zone": "near",
         "behaviour": "continuous",
-        "plausibility": "One recording of the Pacific shore by tim.kahn (fs-174763).",
-        "activity": "Constant, with the swell's own rise and fall.",
+        "plausibility": "Two recordings of gentle waves lapping on one North Sea shore by freekit (fs-808575, fs-863051).",
+        "activity": "Separate small waves, about 12 a minute, with quiet between them.",
         "frequency_range_hz": [
-          70,
-          6000
+          150,
+          8000
         ]
       }
     ],
@@ -72,7 +72,7 @@
     ]
   },
   "time_and_weather": {
-    "time_of_day": "afternoon",
+    "time_of_day": "night",
     "season": "summer",
     "region": "temperate",
     "weather": {
@@ -83,19 +83,19 @@
         "mean_speed_ms": 1,
         "gustiness": 0.1
       },
-      "temperature_c": 16
+      "temperature_c": 14
     }
   },
   "mood": {
     "descriptors": [
       "calm",
-      "rolling",
-      "spacious"
+      "gentle",
+      "close"
     ],
-    "energy": 0.3,
+    "energy": 0.2,
     "tension": 0,
-    "brightness": 0.3,
-    "notes": "Soft and dark: the swell, not the spray."
+    "brightness": 0.4,
+    "notes": "Gentle lapping, not surf: the quiet between waves matters as much as the waves."
   },
   "duration": {
     "mode": "endless",
@@ -104,15 +104,15 @@
   "seed": 2090,
   "layers": [
     {
-      "id": "bed-surf",
-      "name": "Pacific surf (recorded)",
+      "id": "bed-lap",
+      "name": "Lapping waves (recorded)",
       "role": "bed",
       "behaviour": "continuous",
-      "source_ref": "surf",
+      "source_ref": "lapping",
       "source": {
         "type": "recording",
         "search": {
-          "text": "pacific ocean waves shore",
+          "text": "gentle waves lapping shore",
           "tags": [
             "waves",
             "shore"
@@ -120,11 +120,12 @@
           "exclude_tags": [
             "gulls",
             "voices",
-            "boat"
+            "boat",
+            "storm"
           ]
         },
         "asset_ids": [
-          "ocean-pac-512"
+          "ocean-lap-190"
         ],
         "requirements": {
           "min_sample_rate": 44100,
@@ -134,11 +135,11 @@
             "CC-BY",
             "owned"
           ],
-          "min_duration_s": 480
+          "min_duration_s": 190
         }
       },
       "spatial": {
-        "zone": "mid",
+        "zone": "near",
         "azimuth_deg": 0,
         "width": 1,
         "movement": {
@@ -149,21 +150,21 @@
         "gain_db": -14
       },
       "continuity": {
-        "min_unique_material_s": 480,
-        "crossfade_s": 8,
+        "min_unique_material_s": 190,
+        "crossfade_s": 6,
         "gain_drift_db": 1,
         "drift_period_s": {
           "dist": "uniform",
           "min": 120,
           "max": 300
         },
-        "order": "random"
+        "order": "sequential"
       },
       "processing": {
         "highpass_hz": 70,
         "reverb_send": 0
       },
-      "rationale": "The Pacific shore (fs-174763, tim.kahn, CC BY), chosen by the owner by ear from four level-matched shores (2026-12-11). Screened whole: no gulls, voices, boats or hum; its largest peaks are about 17 dB over its loudness. At 8.5 minutes it is short, so its regions are picked at random with 8 s crossfades rather than played straight through. Its side signal is baked at 75% (ocean-pac-512) so it folds to mono within AURA's 2 dB; high-passed at 70 Hz. Dark already (about 1% above 4 kHz), so no low-pass."
+      "rationale": "Gentle waves lapping on a North Sea shore near Sunderland, two takes by freekit (CC BY): 'Waves Lapping On The Shore' (fs-808575), the owner's pick by ear from six level-matched gentle shores (2026-12-11) after rev 1's Pacific surf was heard as too much background wash next to Wind, and 'Waves Lapping On Seashore' (fs-863051), from the same shore, added at the owner's request so the take alternates. Both screened whole: no rumble, noise floors -46 and -58 dBFS (the Pacific's was -34). Derived bed ocean-lap-190 (192.7 s): 808575 to 102.9 s, a 1 s crossfade at a quiet moment in both, then 863051 from 1.5 s, its side kept at 55% (it folded to mono with 2.8 dB loss) and EQ-matched to 808575 (about -6 dB at 10 kHz, +6 dB at 300 Hz); 48 kHz, high-passed at 70 Hz, a slow 10 s level ride, peaks limited to 18 dB over loudness. It plays straight through in three 60 s slices and wraps with a crossfade: picked at random, a stretch of the single take came back 58 s after it was heard, and in sequential order the engine uses whole 60 s steps, so 190 s is what three slices cover. Material recurs once per 3-minute pass."
     }
   ],
   "evolution": {
@@ -172,7 +173,7 @@
         "id": "steady",
         "start_s": 0,
         "end_s": 1800,
-        "description": "The shore as recorded; stretches change at each crossfade."
+        "description": "The lapping as recorded; stretches change at each crossfade."
       }
     ]
   },
@@ -180,7 +181,7 @@
     "target_integrated_lufs": -26,
     "lufs_tolerance_db": 1,
     "max_true_peak_dbtp": -2,
-    "max_loudness_range_lu": 10,
+    "max_loudness_range_lu": 11,
     "output": {
       "channels": "stereo",
       "sample_rate": 48000,
@@ -193,11 +194,11 @@
     "frequency_plan": [
       {
         "band_hz": [
-          70,
-          6000
+          150,
+          8000
         ],
         "owners": [
-          "bed-surf"
+          "bed-lap"
         ],
         "notes": "One recorded bed."
       }
@@ -233,9 +234,9 @@
       },
       {
         "id": "transient-ceiling",
-        "description": "No startling transients",
+        "description": "No startling transients; 12 as for Night and Birds, since each lapping wave is its own small event over quiet (surf's 6 was set for a continuous wash)",
         "metric": "max_momentary_minus_short_term_lu",
-        "threshold": 6,
+        "threshold": 12,
         "comparison": "<="
       },
       {
@@ -254,7 +255,7 @@
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-11T18:00:00Z",
-    "revision": 1,
+    "revision": 2,
     "contributors": [
       {
         "skill": "soundscape-director",
@@ -300,6 +301,18 @@
         "verdict": "approved",
         "revision": 1,
         "notes": "2026-12-11. Blind A/B ab-018 (four trials, AURA's render, level-matched, FLAC): the recording chosen in 4 of 4 over AURA's synthesised waves; fidelity 5 against 1, listening comfort 5 against 1. Signed off to ship in AURA's Nature grid on that test."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "ready-for-sign-off",
+        "revision": 2,
+        "notes": "Rev 2, ticket 09 reopened. Owner on rev 1: 'ocean, needs to just be waves, with not much bg noise … it conflicts with wind too much'; then 'I just want some gentle waves like nighttime waves. Not big, not crashing, just gentle'. Surf takes (the Pacific, the Baltic, and both with the wash expanded down) were rejected in ocean-waves-audition; from six gentle shores (ocean-gentle-audition) the owner chose D, freekit's 'Waves Lapping On The Shore' (fs-808575), then asked for a second take to alternate: freekit's 'Waves Lapping On Seashore' (fs-863051), same shore. Bed ocean-lap-190 (192.7 s, details in the layer rationale), sequential, three 60 s slices, wrap crossfade. 360 s render: loudness error 0.0, true peak -6.5, transient 9.6 <=12, loudness range 10.5 <=11 (limits as Night and Birds: each lapping wave is its own small event). 3600 s stream: -25.64 LUFS, true peak -6.4, cycle seam 0.0, no clicks, closest repeat 180 s, largest window step 1.5 LU. Unused: about 55 s of the two takes, since sequential order steps in whole 60 s slices."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "approved",
+        "revision": 2,
+        "notes": "2026-12-12. Listened to the 6-minute preview (dist/ocean-rev2-preview.mp3): 'all good'. Signed off to ship without a blind A/B; the Ocean cell plays the two gentle freekit takes in place of rev 1's Pacific surf."
       }
     ]
   }

@@ -1199,7 +1199,7 @@
       "path": "field-recording/fs-326444.ogg",
       "sha256": "11ae68a260f110063f989d2991bf544962d1a2fb2128c33601f69e2ab50c9de7",
       "origin": "field-recording",
-      "description": "Mets\u00e4, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
+      "description": "Metsä, pisarat putoilevat, syksy / Forest in the autumn after the rain, drops falling on the ground, hum, some distant birds",
       "tags": [
         "after-rain",
         "ambience",
@@ -3940,7 +3940,7 @@
       "path": "field-recording/fs-243806.wav",
       "sha256": "09fdbdaec2ee2b3b2834ae7f57a8c1c6c3e8eb411f58f9fc2d08f661f6209d72",
       "origin": "field-recording",
-      "description": "Lehtop\u00f6ll\u00f6 huhuilee, p\u00f6ll\u00f6 / Tawny owl hooting in the spring",
+      "description": "Lehtopöllö huhuilee, pöllö / Tawny owl hooting in the spring",
       "tags": [
         "freesound",
         "owl",
@@ -5173,7 +5173,7 @@
       "path": "field-recording/fs-867131.wav",
       "sha256": "b02f87abb40b556181cd8b6f29064f26ef6e2cff4098b9e8d603286466d00547",
       "origin": "field-recording",
-      "description": "Tawny Owl Calling at Night \u2013 02:30, Estonia",
+      "description": "Tawny Owl Calling at Night – 02:30, Estonia",
       "tags": [
         "freesound",
         "owl",
@@ -5998,7 +5998,7 @@
       "path": "field-recording/fs-250863.wav",
       "sha256": "89d6329ebad418504d3fa7f8561c74475392986ad48d781f028ac3407300f834",
       "origin": "field-recording",
-      "description": "Laulurastas, laulu, kev\u00e4t / Song thrush singing early in the morning in the spring",
+      "description": "Laulurastas, laulu, kevät / Song thrush singing early in the morning in the spring",
       "tags": [
         "freesound",
         "song-thrush",
@@ -7808,7 +7808,7 @@
       "path": "field-recording/fs-614513.wav",
       "sha256": "bd32fefd6c3babdc8cc2cc85fc38ed565579a3b2de8b138c234a12bc6f8f47ec",
       "origin": "field-recording",
-      "description": "AMB-nuit_\u00e9t\u00e9,Cortambert,insectesDeNuit.wav",
+      "description": "AMB-nuit_été,Cortambert,insectesDeNuit.wav",
       "tags": [
         "freesound",
         "night",
@@ -7892,6 +7892,100 @@
         "true_peak_dbtp": -12.58,
         "noise_floor_dbfs": -33.7,
         "integrated_lufs": -27.3
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-808575",
+      "path": "field-recording/fs-808575.wav",
+      "sha256": "b9876dd5b66f9f2dce22728eb87de2b0c9c5676cc77e64e9467f0887d50050d3",
+      "origin": "field-recording",
+      "description": "Waves Lapping On The Shore",
+      "tags": [
+        "freesound",
+        "shore",
+        "waves"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "freekit (Freesound)",
+        "source_url": "https://freesound.org/s/808575/"
+      },
+      "technical": {
+        "duration_s": 156.294,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -4.63,
+        "noise_floor_dbfs": -46.4,
+        "integrated_lufs": -27.2
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "fs-863051",
+      "path": "field-recording/fs-863051.wav",
+      "sha256": "40d6502b7b6ea57e9b6b677c472e7dabb2d45b410976a1c88ffa372e40637603",
+      "origin": "field-recording",
+      "description": "Waves Lapping On Seashore",
+      "tags": [
+        "freesound",
+        "shore",
+        "waves"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "freekit (Freesound)",
+        "source_url": "https://freesound.org/s/863051/"
+      },
+      "technical": {
+        "duration_s": 91.26,
+        "sample_rate": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -13.28,
+        "noise_floor_dbfs": -57.7,
+        "integrated_lufs": -37.5
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "ocean-lap-190",
+      "path": "field-recording/ocean-lap-190.wav",
+      "sha256": "bf4faf5e8c1c23007883376ae2b19d6510c28d3d2492e64b7e08a7fdc4c3d7e2",
+      "origin": "field-recording",
+      "description": "Gentle waves lapping, two takes from one shore by freekit, joined at a quiet moment: fs-808575 0-102.9 s, then fs-863051 from 1.5 s (side at 55%, tone-matched to the first). 48 kHz, high-passed at 70 Hz, slow 10 s level ride, peaks limited to 18 dB over loudness",
+      "tags": [
+        "freesound",
+        "waves",
+        "shore",
+        "lapping",
+        "bed",
+        "trimmed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "freekit (Freesound): \"Waves Lapping On The Shore\" and \"Waves Lapping On Seashore\"",
+        "source_url": "https://freesound.org/s/808575/",
+        "terms_note": "Built from two CC BY 4.0 recordings by freekit: https://freesound.org/s/808575/ and https://freesound.org/s/863051/ (joined, tone-matched, level-ridden and peak-limited)."
+      },
+      "technical": {
+        "duration_s": 192.703,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -8.11,
+        "noise_floor_dbfs": -45.0,
+        "integrated_lufs": -27.0
       },
       "quality": {
         "issues": []
