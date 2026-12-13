@@ -7990,6 +7990,70 @@
       "quality": {
         "issues": []
       }
+    },
+    {
+      "id": "fs-253147",
+      "path": "field-recording/fs-253147.wav",
+      "sha256": "cff045daae540d1857ffed9e08f0f17ccead057a0069cdad70b7fbf29aa423fa",
+      "origin": "field-recording",
+      "description": "Tuuli puissa ja pensaissa, metsä / Light wind, breeze in the woods, leaves rustling in the trees and bushes",
+      "tags": [
+        "freesound",
+        "nature-wind",
+        "wind"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound)",
+        "source_url": "https://freesound.org/s/253147/"
+      },
+      "technical": {
+        "duration_s": 225.278,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 16,
+        "true_peak_dbtp": -7.24,
+        "noise_floor_dbfs": -35.9,
+        "integrated_lufs": -24.0
+      },
+      "quality": {
+        "issues": []
+      }
+    },
+    {
+      "id": "leaves-breeze-208",
+      "path": "field-recording/leaves-breeze-208.wav",
+      "sha256": "5da767cacf36f3e636545e792f9c6b8f4f8e4efcfae329cac15b4c9c12f7b9d4",
+      "origin": "field-recording",
+      "description": "Light breeze in a Finnish wood, leaves rustling in the trees and bushes: fs-253147 0-208 s (before the take fades out), 48 kHz, high-passed at 70 Hz, side at 60% for the mono fold-down, the deepest lulls lifted (3 s level more than 1 dB under the median raised by 90% of the excess, at most 6 dB, on a smooth 1 s curve), -27 LUFS",
+      "tags": [
+        "freesound",
+        "leaves",
+        "trees",
+        "breeze",
+        "bed",
+        "trimmed"
+      ],
+      "licence": {
+        "type": "CC-BY",
+        "attribution": "YleArkisto (Freesound): \"Tuuli puissa ja pensaissa, metsä / Light wind, breeze in the woods\"",
+        "source_url": "https://freesound.org/s/253147/",
+        "terms_note": "An excerpt of a CC BY recording by YleArkisto, https://freesound.org/s/253147/ (trimmed, high-passed, stereo narrowed, level set)."
+      },
+      "technical": {
+        "duration_s": 208.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_depth": 24,
+        "true_peak_dbtp": -10.14,
+        "noise_floor_dbfs": -36.3,
+        "integrated_lufs": -27.0
+      },
+      "quality": {
+        "issues": []
+      }
     }
   ]
 }

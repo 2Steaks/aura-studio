@@ -2,34 +2,35 @@
   "$schema": "../../schemas/composition.schema.json",
   "manifest_version": "0.1.0",
   "id": "nature-leaves",
-  "title": "Windy forest, for AURA's Nature grid",
+  "title": "Leaves in a light breeze, for AURA's Nature grid",
   "status": "approved",
   "brief": {
-    "request": "AURA's Nature grid: the 'leaves' cell sounded terrible synthesised; make it a windy forest, from real recordings that keep changing (owner, 2026-12-08).",
-    "interpretation": "Standing in a deciduous wood on a windy day: the wind moving through the canopy, rising and falling in its own gusts, the trees full of sound. Nothing added to the recordings' own movement: an earlier wind draft with an artificial gust swell was heard as 'a swarm of bees' (ab-013). No birds, rain or water.",
+    "request": "AURA's Nature grid, 'leaves' cell. Rev 3 (a windy forest, owner 2026-12-08) shipped, but on 2026-12-12 the owner said it 'tbh just sounds like wind': its bed (fs-104485) is one of the Wind cell's own recordings. Make the cell leaves rustling, distinct from Wind.",
+    "interpretation": "Standing among trees and bushes on a calm day with a light breeze: the leaves rustling close by, papery and high, rising and settling softly. No roar of strong wind, which is the Wind cell's sound; no birds, rain or water.",
     "use_context": "relaxation",
     "must_include": [
-      "wind through trees",
-      "natural gusts"
+      "leaves rustling",
+      "a light breeze"
     ],
     "must_avoid": [
-      "artificial level swells",
+      "the roar of strong wind",
       "wind noise on the microphone",
+      "artificial level swells",
       "birds",
       "rain",
       "an audible loop"
     ],
     "assumptions": [
-      "The cell keeps the id 'leaves' in AURA; the listener sees 'Windy forest'.",
-      "One cell of a 3x3 blender, beside bonfire, rain, wind and birds.",
+      "The cell keeps the id 'leaves' in AURA.",
+      "One cell of a 3x3 blender, beside Lake, Morning, Wind and Rain.",
       "Endless; a 30-minute cycle; AURA starts each session at a random point on it.",
-      "Rev 2: the bed is fs-104485 alone for now: fs-456411's clean stretches (95 s, 60 s) were re-used within two minutes 79 times an hour. fs-105272 (strong wind at a forest edge, 10 min) joins when Freesound's daily download limit allows."
+      "Rev 4: the owner chose take A in leaves-audition (YleArkisto's light breeze in a Finnish wood, fs-253147) over nine other leaf takes. It is 225 s and fades out after 208 s, so the bed is one 208 s excerpt played in order; a second take to alternate with can follow if it comes round too often."
     ]
   },
   "environment": {
-    "name": "A windy deciduous wood",
+    "name": "A wood in a light breeze",
     "biome": "temperate-broadleaf-forest",
-    "description": "Inside a deciduous wood, the canopy moving in a strong wind.",
+    "description": "Among trees and bushes on a calm day, a light breeze moving the leaves close by.",
     "acoustic_space": {
       "type": "open-forest",
       "reverb": {
@@ -39,26 +40,26 @@
         "diffuseness": 0.8
       },
       "absorption": "high",
-      "ground": "leaf litter",
+      "ground": "grass and leaf litter",
       "notes": "The recordings carry their own space."
     },
     "listener": {
-      "position": "standing among the trees",
+      "position": "standing among trees and bushes",
       "height_m": 1.6,
       "orientation": "any"
     },
     "sound_sources": [
       {
-        "id": "canopy",
-        "name": "Wind through a forest canopy (field recordings)",
+        "id": "foliage",
+        "name": "Leaves rustling in a light breeze (field recording)",
         "category": "geophony",
         "zone": "all-around",
         "behaviour": "continuous",
-        "plausibility": "Recordings of strong wind in a deciduous wood and wind in trees.",
-        "activity": "Constant, gusting as recorded.",
+        "plausibility": "A recording of a light breeze in a wood, leaves rustling in the trees and bushes.",
+        "activity": "Constant, softly rising and settling as recorded.",
         "frequency_range_hz": [
-          70,
-          14000
+          150,
+          16000
         ]
       }
     ],
@@ -68,6 +69,10 @@
         "reason": "Their own cell."
       },
       {
+        "sound": "strong wind",
+        "reason": "The Wind cell's sound; rev 3 played one of its recordings and was heard as wind."
+      },
+      {
         "sound": "artificial gusts",
         "reason": "Heard as a swarm of bees in ab-013."
       }
@@ -75,29 +80,29 @@
   },
   "time_and_weather": {
     "time_of_day": "afternoon",
-    "season": "autumn",
+    "season": "summer",
     "region": "northern Europe",
     "weather": {
       "condition": "clear",
       "precipitation_intensity": 0,
-      "ground_wetness": 0.3,
+      "ground_wetness": 0.1,
       "wind": {
-        "mean_speed_ms": 9,
-        "gustiness": 0.7
+        "mean_speed_ms": 3,
+        "gustiness": 0.3
       },
-      "temperature_c": 10
+      "temperature_c": 17
     }
   },
   "mood": {
     "descriptors": [
-      "alive",
-      "sweeping",
+      "airy",
+      "gentle",
       "restful"
     ],
-    "energy": 0.4,
+    "energy": 0.25,
     "tension": 0.1,
-    "brightness": 0.4,
-    "notes": "A big, moving sound that still lets you rest."
+    "brightness": 0.6,
+    "notes": "A soft, close rustle that lets you rest."
   },
   "duration": {
     "mode": "endless",
@@ -106,22 +111,22 @@
   "seed": 2032,
   "layers": [
     {
-      "id": "bed-forest",
-      "name": "Windy forest (recorded)",
+      "id": "bed-leaves",
+      "name": "Leaves in a light breeze (recorded)",
       "role": "bed",
       "behaviour": "continuous",
-      "source_ref": "canopy",
+      "source_ref": "foliage",
       "source": {
         "type": "recording",
         "search": {
-          "text": "wind trees forest",
+          "text": "leaves rustling light breeze",
           "tags": [
-            "wind",
-            "nature-wind"
+            "leaves",
+            "breeze"
           ]
         },
         "asset_ids": [
-          "fs-104485"
+          "leaves-breeze-208"
         ],
         "requirements": {
           "min_sample_rate": 44100,
@@ -146,13 +151,13 @@
         "gain_db": -14
       },
       "continuity": {
-        "min_unique_material_s": 400,
-        "crossfade_s": 10,
+        "min_unique_material_s": 190,
+        "crossfade_s": 6,
         "gain_drift_db": 1,
         "drift_period_s": {
           "dist": "uniform",
-          "min": 90,
-          "max": 240
+          "min": 120,
+          "max": 300
         },
         "order": "sequential"
       },
@@ -160,7 +165,7 @@
         "highpass_hz": 70,
         "reverb_send": 0
       },
-      "rationale": "Strong wind in a deciduous wood (NT4 in a blimp), played straight through as recorded, so its gusts come in their own order; it comes round every 7 minutes, never within two. The drift is a slow 1 dB. Rev 3: random slices of one 7-minute take came back within two minutes 53 times an hour."
+      "rationale": "YleArkisto's light breeze in a Finnish wood (fs-253147, CC BY), leaves rustling in the trees and bushes: bright and close, with none of the low roar the Wind cell has. Bed leaves-breeze-208: 0-208 s (the take fades out after that), 70 Hz high-pass, side at 60% so a mono fold-down loses 1.0 dB, and the deepest lulls lifted (the quietest 3 s, -31.7 LUFS against a -27.7 median, now -30.1) so a drag across the grid does not land in a hollow; the second-to-second rustle is untouched. Played in order, three 60 s slices, so it comes round about every 3 minutes; a slow 1 dB drift. Rev 3's strong-wind forest (fs-104485) was one of Wind's own recordings."
     }
   ],
   "evolution": {
@@ -190,11 +195,11 @@
     "frequency_plan": [
       {
         "band_hz": [
-          70,
-          14000
+          150,
+          16000
         ],
         "owners": [
-          "bed-forest"
+          "bed-leaves"
         ],
         "notes": "One recorded bed."
       }
@@ -209,6 +214,7 @@
       "listening_comfort": 4.5
     },
     "avoid": [
+      "the roar of strong wind",
       "artificial swells",
       "mic wind rumble",
       "birds",
@@ -252,7 +258,7 @@
   "provenance": {
     "created_by": "soundscape-director",
     "created_at": "2026-12-08T09:00:00Z",
-    "revision": 3,
+    "revision": 4,
     "contributors": [
       {
         "skill": "soundscape-director",
@@ -292,6 +298,18 @@
         "verdict": "approved",
         "revision": 3,
         "notes": "2026-12-08. Blind A/B ab-014 (four trials, AURA's render, level-matched, FLAC): the windy forest chosen in 4 of 4 over AURA's synthesised leaves; fidelity 5 against 1, listening comfort 5 against 1. Signed off to ship. Known: minute-to-minute loudness spans 5.4 dB played straight through; a second long take (fs-105272) is to even it out in a later revision."
+      },
+      {
+        "reviewer": "soundscape-director",
+        "verdict": "ready-for-sign-off",
+        "revision": 4,
+        "notes": "Rev 4. Owner on rev 3 (2026-12-12): the cell 'tbh just sounds like wind'; its bed fs-104485 is one of the Wind cell's recordings. From ten leaf takes (leaves-audition, all high-passed at 150 Hz, level-matched) the owner chose A, YleArkisto's light breeze in a Finnish wood (fs-253147). Bed leaves-breeze-208 (details in the layer rationale), sequential, three 60 s slices. 360 s render: loudness error 0.0, true peak -9.2, transient 4.9 <=6, loudness range 5.4 <=10. 3600 s stream: -25.92 LUFS, true peak -8.8, cycle seam 0.0, no clicks, largest window step 1.5 LU; material comes round every 180 s, plus one 12 s overlap 110 s apart where the third slice meets the first. Brighter than rev 3 (centroid 3.0 kHz against 1.8; Wind 0.8)."
+      },
+      {
+        "reviewer": "Ben Simpson",
+        "verdict": "approved",
+        "revision": 4,
+        "notes": "2026-12-13. Listened to leaves-vs-wind.wav and the 6-minute preview (dist/leaves-rev4-preview.mp3): 'sounds good'. Signed off to ship without a blind A/B; the Leaves cell plays leaves in a light breeze in place of rev 3's windy forest."
       }
     ]
   }
